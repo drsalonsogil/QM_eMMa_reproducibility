@@ -1,0 +1,20 @@
+{
+  "A": {
+    "first_product_index": 3597,
+    "cross_index": 26937,
+    "cross_time_ps": 269.36740377062057,
+    "last_positive_time_ps": 269.36,
+    "first_nonpositive_time_ps": 269.37,
+    "last_positive_xi_A": 0.15834,
+    "first_nonpositive_xi_A": -0.055524
+  },
+  "D": {
+    "first_product_index": 3436,
+    "cross_index": 25933,
+    "cross_time_ps": 259.3297415914684,
+    "last_positive_time_ps": 259.32,
+    "first_nonpositive_time_ps": 259.33,
+    "last_positive_xi_A": 0.1425,
+    "first_nonpositive_xi_A": -0.00378
+  }
+}

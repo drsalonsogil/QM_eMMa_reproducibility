@@ -1,0 +1,21 @@
+OPTIMIZED_SAFE_v3 versus supplied DMREUSE_SAFE_v1
+==================================================
+UNCHANGED (byte-identical): restart, mdin, prmtop, plumed.dat.
+UNCHANGED numerics: PBE/def2-SVP, DF, grid 3, conv_tol 1e-10, max_cycle 100, previous_dm + cold fallback.
+
+ENABLED in production:
+1. Persistent direct daemon: Python/NumPy/GPU4PySCF imported once per job.
+2. Fixed local FIFO transport: no TCP, HELLO, STATUS polling or per-poll logging.
+3. Minimal /bin/bash `terachem` shim per EXTERN invocation.
+4. No request_*.npz/request_*.json/result_*.json writes in production.
+5. Metrics retained in RAM; checkpoint every 100 requests; live status every 10.
+6. CPU PySCF Mole/basis cached; coordinates updated via set_geom_.
+7. Fresh MF/DF/QMMM every step to avoid stale GPU DF auxiliary geometry.
+8. Diagnostic CUDA synchronizations disabled in production.
+9. Amber environment sourcing protected from `set -u` / PERL5LIB failure.
+
+INCLUDED but NOT enabled in production:
+- linear two-density predictor
+- DIIS-space 12 experiment
+- direct (non-DF) experiment
+These are only available through benchmark_profile_frames.py.

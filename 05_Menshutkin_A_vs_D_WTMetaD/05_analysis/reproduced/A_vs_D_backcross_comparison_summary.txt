@@ -1,0 +1,24 @@
+Simulation A
+  return xi=0 crossing: 269.367404 ps
+  hills used: 1795
+  last retained hill: 269.25 ps
+  R:  xi=-1.465 A
+  TS: xi=-0.135 A
+  P:  xi=2.350 A
+  DeltaG^‡: 14.012 kcal/mol
+  DeltaG_0: -31.705 kcal/mol
+
+Simulation D
+  return xi=0 crossing: 259.329742 ps
+  hills used: 1728
+  last retained hill: 259.20 ps
+  R:  xi=-1.995 A
+  TS: xi=0.220 A
+  P:  xi=3.450 A
+  DeltaG^‡: 13.283 kcal/mol
+  DeltaG_0: -31.718 kcal/mol
+
+A vs D
+  RMSD(DeltaG), reactant aligned: 1.502 kcal/mol
+  DeltaDeltaG^‡ (A-D): 0.730 kcal/mol
+  DeltaDeltaG_0 (A-D): 0.013 kcal/mol

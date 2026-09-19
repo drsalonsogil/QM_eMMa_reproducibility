@@ -1,0 +1,13 @@
+NH3 + CH3Br in TIP3P: solvent minimization, solute restrained
+&cntrl
+  imin=1,
+  maxcyc=5000,
+  ncyc=2500,
+  ntb=1,
+  cut=9.0,
+  ntr=1,
+  restraint_wt=25.0,
+  restraintmask=':1-2',
+  ntpr=100,
+  ntwx=0,
+/

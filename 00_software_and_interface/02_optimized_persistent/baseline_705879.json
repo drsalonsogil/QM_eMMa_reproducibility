@@ -1,0 +1,23 @@
+{
+  "job_id": 705879,
+  "description": "Completed GH125 NVT1000 baseline with strict nMM-sensitive density reuse",
+  "steps": 1000,
+  "simulated_ps": 1.0,
+  "ps_day": 17.437,
+  "seconds_per_ps": 4954.94,
+  "qm_evaluations": 1001,
+  "scf_converged": 1001,
+  "modes": {
+    "NEW_CONDITION": 737,
+    "CONTINUE": 264
+  },
+  "n_mm_min": 869,
+  "n_mm_max": 909,
+  "median_scf_cycles": 13.0,
+  "median_compute_total_s": 3.6329992720857263,
+  "p95_compute_total_s": 3.7178589310497046,
+  "gpu_free_mb_first": 22959.875,
+  "gpu_free_mb_last": 22473.875,
+  "cupy_pool_mb_first": 211.03515625,
+  "cupy_pool_mb_last": 690.09765625
+}

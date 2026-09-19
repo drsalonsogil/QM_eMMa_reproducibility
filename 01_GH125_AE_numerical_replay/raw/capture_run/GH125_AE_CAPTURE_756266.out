@@ -1,0 +1,487 @@
+
+          -------------------------------------------------------
+          Amber 22 SANDER                              2022
+          -------------------------------------------------------
+
+| Run on 09/02/2026 at 14:23:22
+
+|   Executable path: /software/amber22/bin/sander
+| Working directory: /home/santi/tests_QMMM/gpu4pyscf_GH125_AE_SCF_GRID_STUDY_v1/AE_STUDY_756266/capture_run
+|          Hostname: methionine
+
+  [-O]verwriting output
+
+File Assignments:
+|  MDIN: /home/santi/tests_QMMM/gpu4pyscf_GH125_AE_SCF_GRID_STUDY_v1/GH125_AE_C
+| MDOUT: GH125_AE_CAPTURE_756266.out                                           
+|INPCRD: /home/santi/tests_QMMM/gpu4pyscf_GH125_AE_SCF_GRID_STUDY_v1/GH125_M2_f
+|  PARM: /home/santi/tests_QMMM/gpu4pyscf_GH125_AE_SCF_GRID_STUDY_v1/GH125_alph
+|RESTRT: GH125_AE_CAPTURE_756266.rst7                                          
+|  REFC: refc                                                                  
+| MDVEL: mdvel                                                                 
+| MDFRC: mdfrc                                                                 
+|  MDEN: mden                                                                  
+| MDCRD: GH125_AE_CAPTURE_756266.nc                                            
+|MDINFO: GH125_AE_CAPTURE_756266.mdinfo                                        
+|  MTMD: mtmd                                                                  
+|INPDIP: inpdip                                                                
+|RSTDIP: rstdip                                                                
+|INPTRA: inptraj                                                               
+
+
+ Here is the input file:
+
+GH125 A-E SCF/grid benchmark capture: 70-step NVT prefix                       
+&cntrl                                                                         
+  imin       = 0,                                                              
+  irest      = 0,                                                              
+  ntx        = 1,                                                              
+  ntxo       = 1,                                                              
+                                                                               
+  nstlim     = 70,                                                             
+  dt         = 0.001,                                                          
+                                                                               
+  ntpr       = 10,                                                             
+  ntwx       = 10,                                                             
+  ntwr       = 70,                                                             
+  ioutfm     = 1,                                                              
+                                                                               
+  ntb        = 1,                                                              
+  cut        = 12.0,                                                           
+                                                                               
+  ntc        = 1,                                                              
+  ntf        = 1,                                                              
+                                                                               
+  ntt        = 3,                                                              
+  tempi      = 300.0,                                                          
+  temp0      = 300.0,                                                          
+  gamma_ln   = 2.0,                                                            
+  ig         = 71277,                                                          
+                                                                               
+  ifqnt      = 1,                                                              
+                                                                               
+  plumed     = 1,                                                              
+  plumedfile = 'plumed.dat',                                                   
+/                                                                              
+&qmmm                                                                          
+  qmmask    = ':426-427',                                                      
+  qmcharge  = 0,                                                               
+  spin      = 1,                                                               
+  qm_theory = 'EXTERN',                                                        
+                                                                               
+  qmmm_int  = 1,                                                               
+  qmcut     = 10.0,                                                            
+  qm_ewald  = 0,                                                               
+                                                                               
+  qmshake   = 0,                                                               
+  writepdb  = 0,                                                               
+  verbosity = 0,                                                               
+/                                                                              
+&tc                                                                            
+  method = 'pbe',                                                              
+  basis  = 'def2-svp',                                                         
+  debug  = 0,                                                                  
+/                                                                              
+ PLUMED is on
+
+ PLUMEDfile is plumed.dat                                                                                                                                                                                                                                                      
+
+
+--------------------------------------------------------------------------------
+   1.  RESOURCE   USE: 
+--------------------------------------------------------------------------------
+
+| Flags:                                                                        
+ getting new box info from bottom of inpcrd
+|  INFO: Old style inpcrd file read
+
+| peek_ewald_inpcrd: Box info found
+|Largest sphere to fit in unit cell has radius =    32.169
+| New format PARM file being parsed.
+| Version =    1.000 Date = 05/05/26 Time = 09:12:52
+ NATOM  =   38311 NTYPES =      22 NBONH =   34785 MBONA  =    3599
+ NTHETH =    7678 MTHETA =    4871 NPHIH =   15641 MPHIA  =   15354
+ NHPARM =       0 NPARM  =       0 NNB   =   79920 NRES   =   10919
+ NBONA  =    3599 NTHETA =    4871 NPHIA =   15354 NUMBND =      82
+ NUMANG =     191 NPTRA  =     220 NATYP =      43 NPHB   =       1
+ IFBOX  =       2 NMXRS  =      24 IFCAP =       0 NEXTRA =       0
+ NCOPY  =       0
+
+| CMAP information read from topology file: 
+
+|     Memory Use     Allocated
+|     Real             3114682
+|     Hollerith         125854
+|     Integer          2379557
+|     Max Pairs       35041794
+|     nblistReal        459732
+|     nblist Int       1187754
+|       Total           179233 kbytes
+
+| Note: 1-4 EEL scale factors are being read from the topology file.
+
+| Note: 1-4 VDW scale factors are being read from the topology file.
+| Duplicated    0 dihedrals
+| Duplicated    0 dihedrals
+|CMAP: Reticulating splines.
+LOADING THE QUANTUM ATOMS AS GROUPS
+     Mask :426-427; matches    24 atoms
+
+     BOX TYPE: TRUNCATED OCTAHEDRON
+
+--------------------------------------------------------------------------------
+   2.  CONTROL  DATA  FOR  THE  RUN
+--------------------------------------------------------------------------------
+
+default_name                                                                    
+
+General flags:
+     imin    =       0, nmropt  =       0
+
+Nature and format of input:
+     ntx     =       1, irest   =       0, ntrx    =       1
+
+Nature and format of output:
+     ntxo    =       1, ntpr    =      10, ntrx    =       1, ntwr    =      70
+     iwrap   =       0, ntwx    =      10, ntwv    =       0, ntwe    =       0
+     ioutfm  =       1, ntwprt  =       0, idecomp =       0, rbornstat=      0
+
+Potential function:
+     ntf     =       1, ntb     =       1, igb     =       0, nsnb    =      25
+     ipol    =       0, gbsa    =       0, iesp    =       0
+     dielc   =   1.00000, cut     =  12.00000, intdiel =   1.00000
+
+Frozen or restrained atoms:
+     ibelly  =       0, ntr     =       0
+
+Molecular dynamics:
+     nstlim  =        70, nscm    =      1000, nrespa  =         1
+     t       =   0.00000, dt      =   0.00100, vlimit  =  20.00000
+
+Langevin dynamics temperature regulation:
+     ig      =   71277
+     temp0   = 300.00000, tempi   = 300.00000, gamma_ln=   2.00000
+
+Ewald parameters:
+     verbose =       0, ew_type =       0, nbflag  =       1, use_pme =       1
+     vdwmeth =       1, eedmeth =       1, netfrc  =       1
+     Box X =   78.798   Box Y =   78.798   Box Z =   78.798
+     Alpha =  109.471   Beta  =  109.471   Gamma =  109.471
+     NFFT1 =   80       NFFT2 =   80       NFFT3 =   80
+     Cutoff=   12.000   Tol   =0.100E-04
+     Ewald Coefficient =  0.22664
+     Interpolation order =    4
+
+QMMM options:
+             ifqnt = True       nquant =       24
+              qmgb =        0  qmcharge =        0   adjust_q =        2
+              spin =        1     qmcut =  10.0000    qmshake =        0
+          qmmm_int =        1
+     lnk_atomic_no =        1   lnk_dis =   1.0900 lnk_method =        1
+          qm_theory =     EXTERN verbosity =        0
+            qmqmdx = Analytical
+          qm_ewald =        0 qm_pme = False 
+
+--------------------------------------------------------------------------------
+   3.  ATOMIC COORDINATES AND VELOCITIES
+--------------------------------------------------------------------------------
+
+GH125 alpha-mannose M2.2b frame 0 (1121 ps) for M3.1a TCPB                      
+ begin time read from input coords =     0.000 ps
+
+ Number of triangulated 3-point waters found:    10473
+
+     Sum of charges from parm topology file =  -0.00000020
+     Forcing neutrality...
+QMMM: ADJUSTING CHARGES
+QMMM: ----------------------------------------------------------------------
+QMMM: adjust_q = 2
+QMMM: Uniformly adjusting the charge of MM atoms to conserve total charge.
+QMMM:                             qm_charge =    0
+QMMM: QM atom RESP charge sum (inc MM link) =    0.000
+QMMM: Adjusting each MM atom resp charge by =    0.000
+QMMM:          Sum of MM + QM region is now =    0.000
+QMMM: ----------------------------------------------------------------------
+|  # of SOLUTE  degrees of freedom (RNDFP):  114933.
+|  # of SOLVENT degrees of freedom (RNDFS):       0.
+|  QMSHAKE_NOSHAKEMASK_OVERLAP =      0
+|  NDFMIN =  114933.     NUM_NOSHAKE =      0     CORRECTED RNDFP =  114933.
+|  TOTAL # of degrees of freedom (RNDF) =  114933.
+ ---------------------------------------------------
+ APPROXIMATING switch and d/dx switch using CUBIC SPLINE INTERPOLATION
+ using   5000.0 points per unit in tabled values
+ TESTING RELATIVE ERROR over r ranging from 0.0 to cutoff
+| CHECK switch(x): max rel err =   0.2738E-14   at   2.422500
+| CHECK d/dx switch(x): max rel err =   0.7967E-11   at   2.716640
+ ---------------------------------------------------
+| Local SIZE OF NONBOND LIST =   22332850
+| TOTAL SIZE OF NONBOND LIST =   22332850
+
+QMMM: Link Atom Information
+QMMM: ------------------------------------------------------------------------
+QMMM: nlink =     0
+QMMM: ------------------------------------------------------------------------
+
+  QMMM: QM Region Cartesian Coordinates (*=link atom) 
+  QMMM: QM_NO.   MM_NO.  ATOM         X         Y         Z
+  QMMM:     1     6850      H       -0.8228   -1.1402    2.8677
+  QMMM:     2     6851      O       -1.6058   -1.4904    2.4365
+  QMMM:     3     6852      C       -1.4756   -1.0927    1.0097
+  QMMM:     4     6853      H       -2.3688   -1.2868    0.4159
+  QMMM:     5     6854      C       -0.3245   -1.7918    0.2908
+  QMMM:     6     6855      H        0.5438   -1.8545    0.9468
+  QMMM:     7     6856      C        0.1671   -1.0586   -1.0214
+  QMMM:     8     6857      H        0.9803   -1.6597   -1.4282
+  QMMM:     9     6858      C        0.5113    0.4181   -0.8613
+  QMMM:    10     6859      H        0.2367    1.0140   -1.7316
+  QMMM:    11     6860      C       -0.0607    0.9842    0.5365
+  QMMM:    12     6861      H        0.7071    0.8088    1.2900
+  QMMM:    13     6862      C       -0.2895    2.5165    0.4552
+  QMMM:    14     6863      H       -0.6184    2.9110    1.4166
+  QMMM:    15     6864      H        0.6903    2.8949    0.1639
+  QMMM:    16     6865      O       -1.2570    2.9229   -0.5392
+  QMMM:    17     6866      H       -0.7554    3.2940   -1.2688
+  QMMM:    18     6867      O       -1.3433    0.3664    0.9381
+  QMMM:    19     6868      O        1.9105    0.4337   -0.7941
+  QMMM:    20     6869      H        2.3688    1.2245   -1.0878
+  QMMM:    21     6870      O       -0.8394   -1.1374   -2.0746
+  QMMM:    22     6871      H       -0.4080   -1.4638   -2.8677
+  QMMM:    23     6872      O       -0.7410   -3.1451   -0.1033
+  QMMM:    24     6873      H       -0.6042   -3.2940   -1.0418
+
+--------------------------------------------------------------------------------
+  3.1 QM CALCULATION INFO
+--------------------------------------------------------------------------------
+
+| Please also cite the following work for the use of the QM/MM interface:
+
+| A. W. G"otz, M. A. Clark, R. C. Walker
+| "An extensible interface for ab initio QM/MM molecular dynamics simulations
+|  with AMBER"
+| J. Comput. Chem. 35 (2014) 95-108.
+| DOI: 10.1002/jcc.23444
+
+| C. M. Isborn , A. W. G"otz , M. A. Clark , R. C. Walker, T. J. Martinez
+| "Electronic Absorption Spectra from MM and ab initio QM/MM Molecular Dynamics:
+|  Environmental Effects on the Absorption Spectrum of Photoactive Yellow Protein"
+| J. Chem. Theory Comput. 8 (2012) 5092-5106
+| DOI: 10.1021/ct3006826
+
+ Constants for unit conversion taken from
+ Mohr, Taylor, Newell, Rev. Mod. Phys. 80 (2008) 633-730
+ and using the thermochemical calorie (1 cal = 4.184 J):
+
+ A_TO_BOHRS  =  1.889726132873E+00
+ AU_TO_KCAL  =  6.2750946943E+02
+ AU_TO_DEBYE =  2.54174623E+00
+
+   >>> Running QM calculation with TeraChem <<<
+
+| Program terachem found!
+| Executable location: /home/santi/tests_QMMM/gpu4pyscf_GH125_AE_SCF_GRID_STUDY_v1/terachem
+
+
+| &tc
+|   basis           = DEF2-SVP            
+|   method          = pbe                 
+|   dftd            = no                  
+|   precision       = mixed               
+|   executable      = terachem            
+|   guess           = scr/c0                                                                                                                                                
+|   scrdir          = scr                                                                                                                                                   
+|   keep_scr        = yes                 
+|   cis             = no                  
+|   charge_analysis = NONE                
+|   threall         =   1.00E-11
+|   convthre        =   3.00E-05
+|   maxit           =  100
+|   dftgrid         =    1
+|   ngpus           =    0
+|   cisnumstates    =    1
+|   cistarget       =    1
+|   ntpr            = 10
+|   debug           =  0
+|   dipole          = F
+|   use_template    = F
+| /
+--------------------------------------------------------------------------------
+   4.  RESULTS
+--------------------------------------------------------------------------------
+
+ NSTEP =        0   TIME(PS) =       0.000  TEMP(K) =   300.92  PRESS =     0.0
+ Etot   =   -512485.4623  EKtot   =     34364.0534  EPtot      =   -546849.5158
+ BOND   =      1323.7389  ANGLE   =      3403.9319  DIHED      =      2398.9998
+ 1-4 NB =      1631.2657  1-4 EEL =     20288.5336  VDWAALS    =     10372.4281
+ EELEC  =   -156231.9404  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430451.3649
+ CMAP   =       414.8916
+ Ewald error estimate:   0.6237E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =       10   TIME(PS) =       0.010  TEMP(K) =   282.74  PRESS =     0.0
+ Etot   =   -511253.3706  EKtot   =     32288.5661  EPtot      =   -543541.9368
+ BOND   =     29397.3243  ANGLE   =      3428.2733  DIHED      =      2386.3571
+ 1-4 NB =      1618.5441  1-4 EEL =     20195.8552  VDWAALS    =     10505.0064
+ EELEC  =   -181035.3929  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430460.5708
+ CMAP   =       422.6665
+ Ewald error estimate:   0.7110E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =       20   TIME(PS) =       0.020  TEMP(K) =   296.36  PRESS =     0.0
+ Etot   =   -511788.5294  EKtot   =     33843.2421  EPtot      =   -545631.7715
+ BOND   =     16401.0163  ANGLE   =      3379.1732  DIHED      =      2341.2981
+ 1-4 NB =      1567.1107  1-4 EEL =     20277.2493  VDWAALS    =     10960.7979
+ EELEC  =   -170513.1791  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430471.7359
+ CMAP   =       426.4980
+ Ewald error estimate:   0.5774E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =       30   TIME(PS) =       0.030  TEMP(K) =   294.96  PRESS =     0.0
+ Etot   =   -511844.4336  EKtot   =     33683.0342  EPtot      =   -545527.4678
+ BOND   =     10244.6612  ANGLE   =      3382.4416  DIHED      =      2356.3805
+ 1-4 NB =      1586.5990  1-4 EEL =     20269.2250  VDWAALS    =     11555.3162
+ EELEC  =   -164871.9877  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430470.6081
+ CMAP   =       420.5045
+ Ewald error estimate:   0.4942E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =       40   TIME(PS) =       0.040  TEMP(K) =   280.29  PRESS =     0.0
+ Etot   =   -511260.0623  EKtot   =     32007.8656  EPtot      =   -543267.9279
+ BOND   =     30557.9793  ANGLE   =      3372.6613  DIHED      =      2413.4966
+ 1-4 NB =      1595.7357  1-4 EEL =     20250.0186  VDWAALS    =     12130.3651
+ EELEC  =   -183525.0376  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430479.3190
+ CMAP   =       416.1721
+ Ewald error estimate:   0.6284E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =       50   TIME(PS) =       0.050  TEMP(K) =   292.44  PRESS =     0.0
+ Etot   =   -510913.3678  EKtot   =     33396.1756  EPtot      =   -544309.5434
+ BOND   =     14523.6099  ANGLE   =      3439.8177  DIHED      =      2375.8167
+ 1-4 NB =      1584.4685  1-4 EEL =     20173.1323  VDWAALS    =     12623.1839
+ EELEC  =   -168976.2500  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430472.0841
+ CMAP   =       418.7618
+ Ewald error estimate:   0.5512E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =       60   TIME(PS) =       0.060  TEMP(K) =   298.84  PRESS =     0.0
+ Etot   =   -511242.7142  EKtot   =     34126.8811  EPtot      =   -545369.5953
+ BOND   =     12647.1298  ANGLE   =      3355.5013  DIHED      =      2413.7605
+ 1-4 NB =      1584.2076  1-4 EEL =     20250.3856  VDWAALS    =     13205.5092
+ EELEC  =   -168775.6853  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430467.9204
+ CMAP   =       417.5165
+ Ewald error estimate:   0.4432E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =       70   TIME(PS) =       0.070  TEMP(K) =   290.56  PRESS =     0.0
+ Etot   =   -511568.0866  EKtot   =     33181.3527  EPtot      =   -544749.4393
+ BOND   =     27236.4188  ANGLE   =      3360.6577  DIHED      =      2398.0741
+ 1-4 NB =      1586.7578  1-4 EEL =     20303.8231  VDWAALS    =     13642.3858
+ EELEC  =   -183235.7505  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430467.3748
+ CMAP   =       425.5688
+ Ewald error estimate:   0.1052E-03
+ ------------------------------------------------------------------------------
+
+
+      A V E R A G E S   O V E R      70 S T E P S
+
+
+ NSTEP =       70   TIME(PS) =       0.070  TEMP(K) =   290.16  PRESS =     0.0
+ Etot   =   -511412.3882  EKtot   =     33135.2852  EPtot      =   -544547.6734
+ BOND   =     18299.3571  ANGLE   =      3392.9471  DIHED      =      2384.1622
+ 1-4 NB =      1591.2638  1-4 EEL =     20244.7892  VDWAALS    =     11870.2946
+ EELEC  =   -172283.3534  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -430467.4847
+ CMAP   =       420.3507
+ Ewald error estimate:   0.6234E-04
+ ------------------------------------------------------------------------------
+
+
+      R M S  F L U C T U A T I O N S
+
+
+ NSTEP =       70   TIME(PS) =       0.070  TEMP(K) =    14.51  PRESS =     0.0
+ Etot   =       475.1222  EKtot   =      1656.5155  EPtot      =      2003.0843
+ BOND   =      8214.5765  ANGLE   =        34.0762  DIHED      =        26.2865
+ 1-4 NB =        17.1355  1-4 EEL =        37.6859  VDWAALS    =      1059.7421
+ EELEC  =      7752.9902  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=         7.2776
+ CMAP   =         3.6457
+ Ewald error estimate:   0.2850E-04
+ ------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+   5.  TIMINGS
+--------------------------------------------------------------------------------
+
+|    Read coords time           0.06 ( 0.02% of Total)
+|                Build the list             3.87 (99.52% of List )
+|                Other                      0.02 ( 0.48% of List )
+|             List time                  3.89 ( 9.91% of Nonbo)
+|                   Short_ene time            31.77 (99.46% of Direc)
+|                   Other                      0.17 ( 0.54% of Direc)
+|                Direct Ewald time         31.94 (90.34% of Ewald)
+|                Adjust Ewald time          0.17 ( 0.49% of Ewald)
+|                   Fill Bspline coeffs        0.11 ( 3.59% of Recip)
+|                   Fill charge grid           0.31 ( 9.67% of Recip)
+|                   Scalar sum                 1.29 (40.47% of Recip)
+|                   Grad sum                   0.64 (20.07% of Recip)
+|                   FFT time                   0.82 (25.66% of Recip)
+|                   Other                      0.02 ( 0.56% of Recip)
+|                Recip Ewald time           3.19 ( 9.02% of Ewald)
+|                Force Adjust               0.00 ( 0.01% of Ewald)
+|                Virial junk                0.01 ( 0.03% of Ewald)
+|                Other                      0.04 ( 0.10% of Ewald)
+|             Ewald time                35.36 (90.09% of Nonbo)
+|          Nonbond force             39.25 (15.08% of Force)
+|             QMMM list build            0.03 ( 0.01% of QMMM )
+|             QMMM prep coords           0.10 ( 0.05% of QMMM )
+|             Other                    220.46 (100.0% of QMMM )
+|          QMMM                     220.59 (84.78% of Force)
+|          Bond/Angle/Dihedral        0.36 ( 0.14% of Force)
+|       Force time               260.19 (99.43% of Runmd)
+|       Verlet update time         1.38 ( 0.53% of Runmd)
+|       Other                      0.10 ( 0.04% of Runmd)
+|    Runmd Time               261.68 (99.87% of Total)
+|    Other                      0.29 ( 0.11% of Total)
+| Total time               262.03 (100.0% of ALL  )
+
+| Number of list builds   :          5
+
+| Highest rstack allocated:    2130259
+| Highest istack allocated:      38311
+
+| Final Performance Info:
+| -----------------------------------------------------
+| Average timings for all steps:
+|     Elapsed(s) =     261.72 Per Step(ms) =    3738.90
+|         ps/day =     23.108   seconds/ps =    3738.90
+| -----------------------------------------------------
+
+|           Job began  at 14:23:22.325  on 09/02/2026
+|           Setup done at 14:23:22.675  on 09/02/2026
+|           Run   done at 14:27:44.350  on 09/02/2026
+|     wallclock() was called    3860 times
+
+|3D-RISM memory allocation summary
+|Type          Maximum        Current   
+|Integer       0.00000 GB     0.00000 GB
+|Real          0.00000 GB     0.00000 GB
+|Logical       0.00000 GB     0.00000 GB
+|Character     0.00000 GB     0.00000 GB
+|---------------------------------------
+|Total         0.00000 GB     0.00000 GB

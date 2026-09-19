@@ -1,0 +1,13 @@
+DIRECT_DAEMON_READY pid=1753257
+STEP    1 nMM= 905 dMM=None cycles=13 compute=6.294s request=6.302s
+STEP  100 nMM= 895 dMM=2 cycles=9 compute=2.811s request=2.851s
+STEP  200 nMM= 900 dMM=-2 cycles=9 compute=2.798s request=2.806s
+STEP  300 nMM= 888 dMM=0 cycles=10 compute=2.951s request=2.990s
+STEP  400 nMM= 883 dMM=0 cycles=10 compute=2.941s request=3.081s
+STEP  500 nMM= 880 dMM=0 cycles=9 compute=2.854s request=2.945s
+STEP  600 nMM= 890 dMM=0 cycles=10 compute=2.968s request=3.044s
+STEP  700 nMM= 898 dMM=1 cycles=9 compute=2.807s request=2.851s
+STEP  800 nMM= 895 dMM=0 cycles=9 compute=2.763s request=2.771s
+STEP  900 nMM= 890 dMM=-2 cycles=9 compute=2.841s request=2.851s
+STEP 1000 nMM= 886 dMM=1 cycles=9 compute=2.812s request=2.820s
+DIRECT_DAEMON_STOPPED requests=1001

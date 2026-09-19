@@ -1,0 +1,29 @@
+{
+  "requests": 1000,
+  "last": {
+    "request": 999,
+    "mode": "CONTINUE",
+    "n_qm": 24,
+    "n_mm": 886,
+    "delta_n_mm": 1,
+    "n_mm_changed": true,
+    "parse_input_s": 0.005037149880081415,
+    "molecule_update_s": 0.00012994976714253426,
+    "mf_setup_s": 0.002695542760193348,
+    "scf_s": 1.9803486540913582,
+    "scf_cycles": 9,
+    "qm_grad_s": 0.7684931717813015,
+    "mm_grad_s": 0.059962199069559574,
+    "d2h_s": 1.5301629900932312e-06,
+    "compute_total_s": 2.8122790441848338,
+    "format_output_s": 0.0021524368785321712,
+    "daemon_request_total_s": 2.8201592760160565,
+    "energy_Eh": -686.0041656152923,
+    "density_guess": "previous_dm",
+    "fallback_used": false,
+    "use_df": true,
+    "dm_predictor": "previous",
+    "diis_space": null,
+    "sync_timing": false
+  }
+}

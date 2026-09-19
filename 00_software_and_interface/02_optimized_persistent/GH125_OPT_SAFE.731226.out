@@ -1,0 +1,208 @@
+================================================================
+GH125 QM/MM NVT1000 OPTIMIZED_SAFE_v3
+================================================================
+Date: Tue Sep  1 19:53:09 CEST 2026
+Host: methionine.localdomain
+sander: /software/amber22/bin/sander
+Python daemon: /home/santi/venvs/gpu4pyscf-cu12/bin/python
+PLUMED_KERNEL=/software/PLUMED_2.8.0/lib/libplumedKernel.so
+MD: 1000 steps x 1 fs = 1 ps; NVT 300 K
+QM: :426-427, PBE/def2-SVP + SAME density fitting
+SCF: conv_tol=1e-10, max_cycle=100, grid level=3
+Density guess: previous converged dm (same as DMREUSE_SAFE)
+EXTERN transport: persistent Python/GPU daemon + local FIFOs
+Per-request TCP/HELLO/STATUS polling: REMOVED
+Per-request compressed NPZ/JSON diagnostics: REMOVED
+Explicit profiling CUDA synchronizations: REMOVED
+Fresh MF/DF/QMMM object each geometry: YES (DF auxmol-safe)
+CPU Mole/basis parsing cache: ENABLED
+================================================================
+GPU 0: NVIDIA GeForce RTX 3090 (UUID: GPU-5377f045-7ba7-b45a-7e8d-d37d2719385a)
+GPU 1: NVIDIA GeForce RTX 3090 (UUID: GPU-1ac912af-ebb6-1104-d853-8044c025df8f)
+GPU 2: NVIDIA GeForce RTX 3090 (UUID: GPU-19d06d85-6552-594a-4b2a-337905b4091f)
+GPU 3: NVIDIA GeForce RTX 3090 (UUID: GPU-c2c78ce6-1738-90a5-30ad-29553f39fbc1)
+GPU 4: NVIDIA GeForce RTX 3090 (UUID: GPU-3db60642-ad8a-06a0-d108-935217115c05)
+GPU 5: NVIDIA GeForce RTX 3090 (UUID: GPU-945ccc96-f760-ce6b-f333-110c67ee8a9b)
+GPU 6: NVIDIA GeForce RTX 3090 (UUID: GPU-ad320433-ac78-adfb-dcbf-879efc500e59)
+GPU 7: NVIDIA GeForce RTX 3090 (UUID: GPU-de30abc1-14af-de63-5d56-41073fbfdf39)
+GPU 8: NVIDIA GeForce RTX 3090 (UUID: GPU-e622428c-8c3c-6bc7-7424-feb41634ccb0)
+GPU 9: NVIDIA GeForce RTX 3090 (UUID: GPU-88a9c58f-8948-922d-96e3-3547ecedc5bf)
+=== Starting optimized production MD ===
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.8.0 (git: Unknown) compiled on May 23 2022 at 17:46:17
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /software/PLUMED_2.8.0/lib/plumed
+PLUMED: For installed feature, see /software/PLUMED_2.8.0/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: amber
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 38311
+PLUMED: File suffix: 
+PLUMED: FILE: plumed.dat
+PLUMED: Action UNITS
+PLUMED:   with label @0
+PLUMED:   length: A = 0.1 nm
+PLUMED:   energy: kcal/mol = 4.184 kj/mol
+PLUMED:   time: ps
+PLUMED:   charge: e
+PLUMED:   mass: amu
+PLUMED:   using physical units
+PLUMED:   inside PLUMED, Boltzmann constant is 0.0019872
+PLUMED: Action PUCKERING
+PLUMED:   with label puck
+PLUMED:   between atoms 6867 6852 6854 6856 6858 6860
+PLUMED:   added component to this action:  puck.qx 
+PLUMED:   added component to this action:  puck.qy 
+PLUMED:   added component to this action:  puck.qz 
+PLUMED:   added component to this action:  puck.phi 
+PLUMED:   added component to this action:  puck.theta 
+PLUMED:   added component to this action:  puck.amplitude 
+PLUMED:   Bibliography [3]
+PLUMED: Action DISTANCE
+PLUMED:   with label d_ASN219_OD1_ROH426_HO1
+PLUMED:   between atoms 3556 6850
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d_0MA427_C1_WAT482_O
+PLUMED:   between atoms 6852 6998
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d_GLU392_OE1_WAT482_H1
+PLUMED:   between atoms 6292 6999
+PLUMED:   using periodic boundary conditions
+PLUMED: Action PRINT
+PLUMED:   with label @5
+PLUMED:   with stride 1
+PLUMED:   with arguments puck.phi puck.theta puck.amplitude
+PLUMED:   on file PUCK_QMMM_NVT1000_DMREUSE
+PLUMED:   with format  %f
+PLUMED: Action PRINT
+PLUMED:   with label @6
+PLUMED:   with stride 1
+PLUMED:   with arguments d_ASN219_OD1_ROH426_HO1 d_0MA427_C1_WAT482_O d_GLU392_OE1_WAT482_H1
+PLUMED:   on file REACTION_QMMM_NVT1000_DMREUSE
+PLUMED:   with format  %f
+PLUMED: END FILE: plumed.dat
+PLUMED: Timestep: 0.001000
+PLUMED: KbT: 0.596158
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED:   [3] Cremer and Pople, J. Am. Chem. Soc. 97, 1354 (1975)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.329680     0.329680     0.329680     0.329680
+PLUMED: 1 Prepare dependencies                          1001     0.004446     0.000004     0.000004     0.000010
+PLUMED: 2 Sharing data                                  1001     0.138878     0.000139     0.000124     0.003759
+PLUMED: 3 Waiting for data                              1001     0.005749     0.000006     0.000005     0.000011
+PLUMED: 4 Calculating (forward loop)                    1001     0.032163     0.000032     0.000028     0.000041
+PLUMED: 5 Applying (backward loop)                      1001     0.094055     0.000094     0.000092     0.000125
+PLUMED: 6 Update                                        1001     0.029780     0.000030     0.000019     0.000770
+sander return code: 0
+measured sander wall: 3982.100554 s
+{
+  "benchmark": "GH125 NVT1000 OPTIMIZED_SAFE_v3",
+  "qm_evaluations": 1001,
+  "ps_day": 21.699,
+  "measured_sander_wall_s": 3982.100554,
+  "settings": {
+    "use_df": "1",
+    "dm_predictor": "previous",
+    "diis_space": "",
+    "sync_timing": "0"
+  },
+  "fallback_count": 0,
+  "n_mm_change_count": 736,
+  "n_mm_min": 869,
+  "n_mm_max": 909,
+  "median_scf_cycles": 9.0,
+  "median_compute_total_s": 2.917769460938871,
+  "p95_compute_total_s": 3.341504903975874,
+  "median_daemon_request_total_s": 2.954840263351798,
+  "median_parse_input_s": 0.04645939776673913,
+  "median_molecule_update_s": 9.246915578842163e-05,
+  "median_mf_setup_s": 0.0027601737529039383,
+  "median_scf_s": 2.0904713720083237,
+  "median_qm_grad_s": 0.7675805347971618,
+  "median_mm_grad_s": 0.0595669480971992,
+  "median_d2h_s": 1.8402934074401855e-06,
+  "median_format_output_s": 0.0021397569216787815,
+  "median_cycles_when_n_mm_changed": 9.0,
+  "median_cycles_when_n_mm_unchanged": 9.0,
+  "median_compute_when_n_mm_changed": 2.9185877435375005,
+  "median_compute_when_n_mm_unchanged": 2.911070829955861,
+  "sander_bomb": false,
+  "nan_in_mdout": false,
+  "puckering": {
+    "fields": [
+      "time",
+      "puck.phi",
+      "puck.theta",
+      "puck.amplitude"
+    ],
+    "rows": 1001,
+    "finite": true,
+    "first": [
+      0.0,
+      5.484718,
+      1.590531,
+      0.624866
+    ],
+    "last": [
+      0.999,
+      5.29837,
+      1.63705,
+      0.537338
+    ],
+    "time_start_ps": 0.0,
+    "time_end_ps": 0.999
+  },
+  "reaction_distances": {
+    "fields": [
+      "time",
+      "d_ASN219_OD1_ROH426_HO1",
+      "d_0MA427_C1_WAT482_O",
+      "d_GLU392_OE1_WAT482_H1"
+    ],
+    "rows": 1001,
+    "finite": true,
+    "first": [
+      0.0,
+      1.620392,
+      3.50898,
+      1.512957
+    ],
+    "last": [
+      0.999,
+      1.589147,
+      3.614332,
+      1.823133
+    ],
+    "time_start_ps": 0.0,
+    "time_end_ps": 0.999
+  },
+  "wall_s_per_qm_eval": 3.9781224315684316,
+  "wall_ps_day_from_timer": 21.718788570802122,
+  "outside_daemon_per_eval_s": 0.9830867383301312
+}
+
+=== Comparison to completed baseline 705879 ===
+GH125 NVT1000 OPTIMIZED_SAFE_v3 comparison
+==================================================
+baseline ps/day:              17.437
+optimized ps/day:             21.699
+throughput speedup:            1.244x
+baseline median SCF cycles:   13.0
+optimized median SCF cycles:  9.0
+baseline median QM eval:      3.6329992720857263 s
+optimized median compute:     2.917769460938871 s
+optimized daemon request:     2.954840263351798 s
+optimized outside daemon:     0.9830867383301312 s/eval
+fallbacks:                    0
+nMM changes:                  736
+Results bundle: GH125_QMMM_NVT1000_OPTIMIZED_SAFE_v3_results_731226.tar.gz
+GH125 QM/MM NVT1000 OPTIMIZED_SAFE_v3: COMPLETED

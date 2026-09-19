@@ -1,0 +1,77 @@
+{
+  "rx:HELLO": {
+    "count": 1001,
+    "seconds": 0.06219713902100921,
+    "bytes": 89089
+  },
+  "print_rx:HELLO": {
+    "count": 1001,
+    "seconds": 0.008698575664311647,
+    "bytes": 0
+  },
+  "tx:HELLO_REPLY": {
+    "count": 1001,
+    "seconds": 0.09349561808630824,
+    "bytes": 347348
+  },
+  "rx:SUBMIT": {
+    "count": 1001,
+    "seconds": 0.4093178268522024,
+    "bytes": 29811213
+  },
+  "print_rx:SUBMIT": {
+    "count": 1001,
+    "seconds": 0.012983339838683605,
+    "bytes": 0
+  },
+  "tx:SUBMIT_STATUS": {
+    "count": 1001,
+    "seconds": 0.05704091815277934,
+    "bytes": 433108
+  },
+  "rx:STATUS": {
+    "count": 61215,
+    "seconds": 3046.2499328050762,
+    "bytes": 3611685
+  },
+  "print_rx:STATUS": {
+    "count": 61215,
+    "seconds": 8.46626609005034,
+    "bytes": 0
+  },
+  "tx:POLL_STATUS": {
+    "count": 61215,
+    "seconds": 6.7672596937045455,
+    "bytes": 26412605
+  },
+  "rx:RESULT": {
+    "count": 1001,
+    "seconds": 0.18853776156902313,
+    "bytes": 59059
+  },
+  "print_rx:RESULT": {
+    "count": 1001,
+    "seconds": 0.015084822196513414,
+    "bytes": 0
+  },
+  "tx:RESULT": {
+    "count": 1001,
+    "seconds": 0.1849623080343008,
+    "bytes": 24000304
+  },
+  "rx:SHUTDOWN": {
+    "count": 1,
+    "seconds": 5.540996789932251e-05,
+    "bytes": 61
+  },
+  "print_rx:SHUTDOWN": {
+    "count": 1,
+    "seconds": 9.039882570505142e-06,
+    "bytes": 0
+  },
+  "tx:SHUTDOWN_OK": {
+    "count": 1,
+    "seconds": 7.568998262286186e-05,
+    "bytes": 82
+  }
+}

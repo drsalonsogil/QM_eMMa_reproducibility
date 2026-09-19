@@ -1,0 +1,373 @@
+========================================================================
+GH125 QM/MM NVT1000 — EXHAUSTIVE END-TO-END PROFILE
+========================================================================
+Date: Tue Sep  1 18:54:09 CEST 2026
+Host: methionine.localdomain
+Job:  731214
+sander: /software/amber22/bin/sander
+Python: /home/santi/venvs/gpu4pyscf-cu12/bin/python
+PLUMED_KERNEL=/software/PLUMED_2.8.0/lib/libplumedKernel.so
+EXTERN wrapper: /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_NVT1000_EXHAUSTIVE_PROFILE_v2/terachem
+
+PHYSICS: UNCHANGED from SAFE-DM-REUSE
+  1000 steps x 1 fs = 1 ps
+  NVT 300 K, Langevin gamma_ln=2 ps^-1
+  ntc=1 ntf=1 qmshake=0
+  QM :426-427, PBE/def2-SVP, EXTERN
+  qmmm_int=1 qmcut=10.0 A qm_ewald=0
+  PLUMED observables only, STRIDE=1
+  SAFE previous-density reuse + cold fallback only on nonconvergence
+
+PROFILING ADDED:
+  complete Amber->terachem process lifetime
+  client parsing/connect/HELLO/SUBMIT/poll/result/output
+  server request diagnostic I/O + orchestration
+  synchronized GPU4PySCF build/SCF/QM-grad/MM-grad/D2H
+  nMM-change correlation + GPU/CuPy memory
+  1-s GPU utilization/memory trace
+========================================================================
+GPU 0: NVIDIA GeForce RTX 3090 (UUID: GPU-5377f045-7ba7-b45a-7e8d-d37d2719385a)
+GPU 1: NVIDIA GeForce RTX 3090 (UUID: GPU-1ac912af-ebb6-1104-d853-8044c025df8f)
+GPU 2: NVIDIA GeForce RTX 3090 (UUID: GPU-19d06d85-6552-594a-4b2a-337905b4091f)
+GPU 3: NVIDIA GeForce RTX 3090 (UUID: GPU-c2c78ce6-1738-90a5-30ad-29553f39fbc1)
+GPU 4: NVIDIA GeForce RTX 3090 (UUID: GPU-3db60642-ad8a-06a0-d108-935217115c05)
+GPU 5: NVIDIA GeForce RTX 3090 (UUID: GPU-945ccc96-f760-ce6b-f333-110c67ee8a9b)
+GPU 6: NVIDIA GeForce RTX 3090 (UUID: GPU-ad320433-ac78-adfb-dcbf-879efc500e59)
+GPU 7: NVIDIA GeForce RTX 3090 (UUID: GPU-de30abc1-14af-de63-5d56-41073fbfdf39)
+GPU 8: NVIDIA GeForce RTX 3090 (UUID: GPU-e622428c-8c3c-6bc7-7424-feb41634ccb0)
+GPU 9: NVIDIA GeForce RTX 3090 (UUID: GPU-88a9c58f-8948-922d-96e3-3547ecedc5bf)
+
+=== Starting profiled production MD ===
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.8.0 (git: Unknown) compiled on May 23 2022 at 17:46:17
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /software/PLUMED_2.8.0/lib/plumed
+PLUMED: For installed feature, see /software/PLUMED_2.8.0/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: amber
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 38311
+PLUMED: File suffix: 
+PLUMED: FILE: plumed.dat
+PLUMED: Action UNITS
+PLUMED:   with label @0
+PLUMED:   length: A = 0.1 nm
+PLUMED:   energy: kcal/mol = 4.184 kj/mol
+PLUMED:   time: ps
+PLUMED:   charge: e
+PLUMED:   mass: amu
+PLUMED:   using physical units
+PLUMED:   inside PLUMED, Boltzmann constant is 0.0019872
+PLUMED: Action PUCKERING
+PLUMED:   with label puck
+PLUMED:   between atoms 6867 6852 6854 6856 6858 6860
+PLUMED:   added component to this action:  puck.qx 
+PLUMED:   added component to this action:  puck.qy 
+PLUMED:   added component to this action:  puck.qz 
+PLUMED:   added component to this action:  puck.phi 
+PLUMED:   added component to this action:  puck.theta 
+PLUMED:   added component to this action:  puck.amplitude 
+PLUMED:   Bibliography [3]
+PLUMED: Action DISTANCE
+PLUMED:   with label d_ASN219_OD1_ROH426_HO1
+PLUMED:   between atoms 3556 6850
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d_0MA427_C1_WAT482_O
+PLUMED:   between atoms 6852 6998
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d_GLU392_OE1_WAT482_H1
+PLUMED:   between atoms 6292 6999
+PLUMED:   using periodic boundary conditions
+PLUMED: Action PRINT
+PLUMED:   with label @5
+PLUMED:   with stride 1
+PLUMED:   with arguments puck.phi puck.theta puck.amplitude
+PLUMED:   on file PUCK_QMMM_NVT1000_DMREUSE
+PLUMED:   with format  %f
+PLUMED: Action PRINT
+PLUMED:   with label @6
+PLUMED:   with stride 1
+PLUMED:   with arguments d_ASN219_OD1_ROH426_HO1 d_0MA427_C1_WAT482_O d_GLU392_OE1_WAT482_H1
+PLUMED:   on file REACTION_QMMM_NVT1000_DMREUSE
+PLUMED:   with format  %f
+PLUMED: END FILE: plumed.dat
+PLUMED: Timestep: 0.001000
+PLUMED: KbT: 0.596158
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED:   [3] Cremer and Pople, J. Am. Chem. Soc. 97, 1354 (1975)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup
+PLUMED:                                               Cycles        Total      Average      Minimum      Maximum
+PLUMED:                                                    1     0.334259     0.334259     0.334259     0.334259
+PLUMED: 1 Prepare dependencies                          1001     0.003731     0.000004     0.000003     0.000011
+PLUMED: 2 Sharing data                                  1001     0.155099     0.000155     0.000116     0.009400
+PLUMED: 3 Waiting for data                              1001     0.005383     0.000005     0.000005     0.000012
+PLUMED: 4 Calculating (forward loop)                    1001     0.029165     0.000029     0.000025     0.000046
+PLUMED: 5 Applying (backward loop)                      1001     0.092963     0.000093     0.000090     0.000633
+PLUMED: 6 Update                                        1001     0.023921     0.000024     0.000019     0.000618
+sander return code: 0
+sander wall time:   4473.763608064 s
+{
+  "benchmark": "GH125 NVT1000 safe previous-density reuse",
+  "qm_evaluations": 1001,
+  "scf_converged": 1001,
+  "all_gradient": true,
+  "ps_day": 19.315,
+  "modes": {
+    "NEW_CONDITION": 1,
+    "CONTINUE": 1000
+  },
+  "density_guess_counts": {
+    "cold": 1,
+    "previous_dm": 1000
+  },
+  "fallback_count": 0,
+  "n_mm_change_count": 736,
+  "reuse_across_n_mm_change_count": 736,
+  "n_mm_min": 869,
+  "n_mm_max": 909,
+  "median_scf_cycles": 9.0,
+  "median_scf_s": 2.0129836089909077,
+  "median_compute_total_s": 2.8665750310756266,
+  "p95_compute_total_s": 3.0359240230172873,
+  "median_cycles_when_n_mm_changed": 9.0,
+  "median_cycles_when_n_mm_unchanged": 9.0,
+  "median_scf_s_when_n_mm_changed": 2.015387613326311,
+  "median_scf_s_when_n_mm_unchanged": 2.0078115214128047,
+  "gpu_free_mb_first": 22959.875,
+  "gpu_free_mb_last": 22473.875,
+  "cupy_pool_mb_first": 211.03515625,
+  "cupy_pool_mb_last": 690.09765625,
+  "sander_bomb": false,
+  "nan_in_mdout": false,
+  "puckering": {
+    "fields": [
+      "time",
+      "puck.phi",
+      "puck.theta",
+      "puck.amplitude"
+    ],
+    "rows": 1001,
+    "finite": true,
+    "first": [
+      0.0,
+      5.484718,
+      1.590531,
+      0.624866
+    ],
+    "last": [
+      0.999,
+      5.298371,
+      1.63705,
+      0.537338
+    ],
+    "time_start_ps": 0.0,
+    "time_end_ps": 0.999
+  },
+  "reaction_distances": {
+    "fields": [
+      "time",
+      "d_ASN219_OD1_ROH426_HO1",
+      "d_0MA427_C1_WAT482_O",
+      "d_GLU392_OE1_WAT482_H1"
+    ],
+    "rows": 1001,
+    "finite": true,
+    "first": [
+      0.0,
+      1.620392,
+      3.50898,
+      1.512957
+    ],
+    "last": [
+      0.999,
+      1.589147,
+      3.614333,
+      1.823131
+    ],
+    "time_start_ps": 0.0,
+    "time_end_ps": 0.999
+  }
+}
+GH125 NVT1000 EXHAUSTIVE PROFILE
+========================================================================
+Server requests: 1001 | client calls: 1001 | wrapper launches: 1001
+Sander RC: 0 | wall: 4473.764 s | wall ps/day: 19.313
+
+GLOBAL LAYER ACCOUNTING
+  Amber/sander wall                         4473.764 s
+  Sum complete EXTERN wrapper lifetimes     3525.208 s
+  Sum active server workers                 3037.082 s
+  Sum GPU4PySCF engine compute()             2912.920 s
+  Amber outside wrapper / MD step            0.9486 s
+  Wrapper outside active server / QM eval    0.4876 s
+  Server outside engine / QM eval            0.1240 s
+
+MEDIAN ENGINE COMPONENTS (s/evaluation)
+  scf_s                           2.0130   ( 70.2% of median engine)
+  qm_grad_s                       0.7711   ( 26.9% of median engine)
+  mm_grad_s                       0.0599   (  2.1% of median engine)
+  mol_build_s                     0.0046   (  0.2% of median engine)
+  mm_charge_setup_s               0.0025   (  0.1% of median engine)
+  make_rdm1_s                     0.0006   (  0.0% of median engine)
+  to_gpu_s                        0.0004   (  0.0% of median engine)
+  mf_setup_s                      0.0002   (  0.0% of median engine)
+  density_fit_wrap_s              0.0001   (  0.0% of median engine)
+  grad_object_s                   0.0000   (  0.0% of median engine)
+  settings_s                      0.0000   (  0.0% of median engine)
+  input_array_s                   0.0000   (  0.0% of median engine)
+  d2h_s                           0.0000   (  0.0% of median engine)
+  compute_total_s                 2.8666
+
+SERVER I/O / ORCHESTRATION
+  request_npz_write_s          median 0.03857 s
+  request_json_write_s         median 0.03215 s
+  result_json_write_s          median 0.04055 s
+  engine_init_or_update_s      median 0.00000 s
+  thread_start_delay_s         median 0.00029 s
+
+CLIENT / PROCESS
+  Full wrapper lifetime median               3.4980 s
+  Python body median                         3.2473 s
+  Shell+interpreter startup/import residual  n/a s
+  Input-file parsing median                   0.0477 s
+  HELLO roundtrip median                      0.0004 s
+  SUBMIT roundtrip median                     0.0010 s
+  Wait/result median                          3.0477 s
+  Poll count median                           61.0
+  Server STATUS polls total                   61215
+  Server RX STATUS decode time total          3046.2499 s
+  Server flushed RX STATUS print time total   8.4663 s
+  Server POLL STATUS send time total          6.7673 s
+  Added server-profile write median           0.02935 s/eval
+
+nMM CHANGE TEST
+  Changed / unchanged requests                736 / 264
+  Server median changed / unchanged           3.0085 / 3.0186 s
+  Engine median changed / unchanged           2.8722 / 2.8527 s
+  SCF median changed / unchanged              2.0154 / 2.0078 s
+  MM-charge setup changed / unchanged         0.00250 / 0.00251 s
+
+HYPOTHESIS INDICATORS
+  SCF fraction of engine                      0.702
+  (QM+MM gradients) / SCF                    0.413
+  D2H fraction of engine                      0.000
+  Diagnostic request/result file I/O          0.1113 s/eval
+  nMM-change server penalty ratio             0.997x
+  CuPy pool growth                            479.1 MB
+
+FILES
+  JSON summary: GH125_QMMM_NVT1000_PROFILE_731214_summary.json
+  Per-request merged table: GH125_QMMM_NVT1000_PROFILE_731214_merged.csv
+
+Wrote GH125_QMMM_NVT1000_PROFILE_731214_summary.json
+Wrote GH125_QMMM_NVT1000_PROFILE_731214_merged.csv
+Wrote GH125_QMMM_NVT1000_PROFILE_731214_report.txt
+
+=== Comparison to completed baseline job 705879 ===
+GH125 NVT1000 density-reuse benchmark
+======================================
+Baseline job:               705879
+Baseline ps/day:            17.437
+New ps/day:                 19.315
+Throughput speedup:          1.108x
+Throughput change:           +10.8%
+
+Baseline median SCF cycles: 13.0
+New median SCF cycles:      9.0
+Cycle reduction:             30.8%
+
+Baseline median QM eval:    3.633 s
+New median QM eval:         2.8665750310756266 s
+QM-eval speedup:             1.267x
+
+Baseline NEW_CONDITION:     737
+New NEW_CONDITION:          1
+New nMM changes:            736
+DM reused across nMM change:736
+Cold fallbacks:             0
+Median cycles (nMM change): 9.0
+Median cycles (same nMM):   9.0
+
+=== Main profile report ===
+GH125 NVT1000 EXHAUSTIVE PROFILE
+========================================================================
+Server requests: 1001 | client calls: 1001 | wrapper launches: 1001
+Sander RC: 0 | wall: 4473.764 s | wall ps/day: 19.313
+
+GLOBAL LAYER ACCOUNTING
+  Amber/sander wall                         4473.764 s
+  Sum complete EXTERN wrapper lifetimes     3525.208 s
+  Sum active server workers                 3037.082 s
+  Sum GPU4PySCF engine compute()             2912.920 s
+  Amber outside wrapper / MD step            0.9486 s
+  Wrapper outside active server / QM eval    0.4876 s
+  Server outside engine / QM eval            0.1240 s
+
+MEDIAN ENGINE COMPONENTS (s/evaluation)
+  scf_s                           2.0130   ( 70.2% of median engine)
+  qm_grad_s                       0.7711   ( 26.9% of median engine)
+  mm_grad_s                       0.0599   (  2.1% of median engine)
+  mol_build_s                     0.0046   (  0.2% of median engine)
+  mm_charge_setup_s               0.0025   (  0.1% of median engine)
+  make_rdm1_s                     0.0006   (  0.0% of median engine)
+  to_gpu_s                        0.0004   (  0.0% of median engine)
+  mf_setup_s                      0.0002   (  0.0% of median engine)
+  density_fit_wrap_s              0.0001   (  0.0% of median engine)
+  grad_object_s                   0.0000   (  0.0% of median engine)
+  settings_s                      0.0000   (  0.0% of median engine)
+  input_array_s                   0.0000   (  0.0% of median engine)
+  d2h_s                           0.0000   (  0.0% of median engine)
+  compute_total_s                 2.8666
+
+SERVER I/O / ORCHESTRATION
+  request_npz_write_s          median 0.03857 s
+  request_json_write_s         median 0.03215 s
+  result_json_write_s          median 0.04055 s
+  engine_init_or_update_s      median 0.00000 s
+  thread_start_delay_s         median 0.00029 s
+
+CLIENT / PROCESS
+  Full wrapper lifetime median               3.4980 s
+  Python body median                         3.2473 s
+  Shell+interpreter startup/import residual  n/a s
+  Input-file parsing median                   0.0477 s
+  HELLO roundtrip median                      0.0004 s
+  SUBMIT roundtrip median                     0.0010 s
+  Wait/result median                          3.0477 s
+  Poll count median                           61.0
+  Server STATUS polls total                   61215
+  Server RX STATUS decode time total          3046.2499 s
+  Server flushed RX STATUS print time total   8.4663 s
+  Server POLL STATUS send time total          6.7673 s
+  Added server-profile write median           0.02935 s/eval
+
+nMM CHANGE TEST
+  Changed / unchanged requests                736 / 264
+  Server median changed / unchanged           3.0085 / 3.0186 s
+  Engine median changed / unchanged           2.8722 / 2.8527 s
+  SCF median changed / unchanged              2.0154 / 2.0078 s
+  MM-charge setup changed / unchanged         0.00250 / 0.00251 s
+
+HYPOTHESIS INDICATORS
+  SCF fraction of engine                      0.702
+  (QM+MM gradients) / SCF                    0.413
+  D2H fraction of engine                      0.000
+  Diagnostic request/result file I/O          0.1113 s/eval
+  nMM-change server penalty ratio             0.997x
+  CuPy pool growth                            479.1 MB
+
+FILES
+  JSON summary: GH125_QMMM_NVT1000_PROFILE_731214_summary.json
+  Per-request merged table: GH125_QMMM_NVT1000_PROFILE_731214_merged.csv
+
+Results bundle: GH125_QMMM_NVT1000_EXHAUSTIVE_PROFILE_results_731214.tar.gz
+Upload THIS tar.gz back for analysis.
+GH125 QM/MM NVT1000 EXHAUSTIVE PROFILE: COMPLETED

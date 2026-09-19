@@ -1,0 +1,28 @@
+# NH3 + CH3Br Menshutkin reaction | 1D WT-MetaD | RESTART block 4
+# Continues the accumulated bias from the completed 0-75 ps history.
+# CV: xi = d(C-Br) - d(C-N)
+# Confirmed absolute atom indices: C=1, Br=2, N=6
+UNITS LENGTH=A ENERGY=kcal/mol TIME=ps
+
+cbr: DISTANCE ATOMS=1,2
+cn:  DISTANCE ATOMS=1,6
+xi:  COMBINE ARG=cbr,cn COEFFICIENTS=1.0,-1.0 PERIODIC=NO
+
+# Same soft path-retention walls as all previous blocks.
+wall_cn:  UPPER_WALLS ARG=cn  AT=4.00 KAPPA=100.0 EXP=2 EPS=1 OFFSET=0
+wall_cbr: UPPER_WALLS ARG=cbr AT=5.00 KAPPA=100.0 EXP=2 EPS=1 OFFSET=0
+
+mtd: METAD ...
+  ARG=xi
+  SIGMA=0.10
+  HEIGHT=1.00
+  PACE=150
+  BIASFACTOR=25
+  TEMP=300
+  FILE=HILLS_NH3_CH3Br
+  RESTART=YES
+... mtd:
+
+# Keep block-4 COLVAR separate; do not overwrite the 0-75 ps history.
+PRINT STRIDE=10 ARG=cbr,cn,xi,mtd.bias FILE=COLVAR_NH3_CH3Br_75_100PS
+FLUSH STRIDE=150

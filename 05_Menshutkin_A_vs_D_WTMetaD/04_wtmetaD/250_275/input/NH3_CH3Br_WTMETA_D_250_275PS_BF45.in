@@ -1,0 +1,41 @@
+NH3 + CH3Br | QM_eMMa D | PBE0/def2-SVPD | WT-MetaD restart 250 -> 275 ps | BF45
+&cntrl
+  imin=0,
+  irest=1,
+  ntx=5,
+  nstlim=25000,
+  dt=0.001,
+  ntc=1,
+  ntf=1,
+  ntb=1,
+  cut=9.0,
+  ntt=3,
+  gamma_ln=5.0,
+  temp0=300.0,
+  ig=24680,
+  ifqnt=1,
+  ntpr=100,
+  ntwx=10,
+  ntwr=5000,
+  ioutfm=1,
+  iwrap=1,
+  plumed=1,
+  plumedfile='plumed_NH3_CH3Br_wtmeta_restart.dat',
+/
+&qmmm
+  qmmask=':1-2',
+  qmcharge=0,
+  spin=1,
+  qm_theory='EXTERN',
+  qmcut=10.0,
+  qm_ewald=0,
+  qm_pme=1,
+  qmmm_int=1,
+  lnk_method=1,
+  adjust_q=2,
+  qmshake=0,
+  writepdb=1,
+/
+&tc
+  use_template=1,
+/

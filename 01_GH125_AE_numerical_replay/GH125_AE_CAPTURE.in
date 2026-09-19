@@ -1,0 +1,51 @@
+GH125 A-E SCF/grid benchmark capture: 70-step NVT prefix
+&cntrl
+  imin       = 0,
+  irest      = 0,
+  ntx        = 1,
+  ntxo       = 1,
+
+  nstlim     = 70,
+  dt         = 0.001,
+
+  ntpr       = 10,
+  ntwx       = 10,
+  ntwr       = 70,
+  ioutfm     = 1,
+
+  ntb        = 1,
+  cut        = 12.0,
+
+  ntc        = 1,
+  ntf        = 1,
+
+  ntt        = 3,
+  tempi      = 300.0,
+  temp0      = 300.0,
+  gamma_ln   = 2.0,
+  ig         = 71277,
+
+  ifqnt      = 1,
+
+  plumed     = 1,
+  plumedfile = 'plumed.dat',
+/
+&qmmm
+  qmmask    = ':426-427',
+  qmcharge  = 0,
+  spin      = 1,
+  qm_theory = 'EXTERN',
+
+  qmmm_int  = 1,
+  qmcut     = 10.0,
+  qm_ewald  = 0,
+
+  qmshake   = 0,
+  writepdb  = 0,
+  verbosity = 0,
+/
+&tc
+  method = 'pbe',
+  basis  = 'def2-svp',
+  debug  = 0,
+/

@@ -1,0 +1,230 @@
+{
+  "benchmark": "XccOpgD NPT1000 DEFAULT_D_v1",
+  "configuration_D": {
+    "conv_tol": 1e-09,
+    "grid_level": 2,
+    "max_cycle": 100,
+    "density_fitting": true,
+    "dm_predictor": "previous"
+  },
+  "qm_evaluations": 1020,
+  "md_records": 100,
+  "last_md_step": 1000,
+  "reported_per_step_ms": 49608.39,
+  "ps_day": 1.742,
+  "measured_sander_wall_s": 49610.193769,
+  "settings": {
+    "use_df": "1",
+    "dm_predictor": "previous",
+    "diis_space": "",
+    "sync_timing": "0",
+    "conv_tol": "1e-9",
+    "max_cycle": "100",
+    "grid_level": "2",
+    "expected_n_qm": "115"
+  },
+  "fallback_count": 0,
+  "n_qm_min": 115,
+  "n_qm_max": 115,
+  "n_mm_change_count": 886,
+  "n_mm_min": 2538,
+  "n_mm_max": 2616,
+  "median_scf_cycles": 11.0,
+  "mean_scf_cycles": 10.784313725490197,
+  "median_compute_total_s": 47.08971648756415,
+  "p95_compute_total_s": 47.60091260764748,
+  "median_daemon_request_total_s": 47.11033473582938,
+  "median_parse_input_s": 0.011733385734260082,
+  "median_molecule_update_s": 0.0002066679298877716,
+  "median_mf_setup_s": 0.006073425989598036,
+  "median_scf_s": 33.33988898945972,
+  "median_qm_grad_s": 12.727012373972684,
+  "median_mm_grad_s": 1.0205098355654627,
+  "median_d2h_s": 1.6859732568264008e-05,
+  "median_format_output_s": 0.006670324364677072,
+  "median_cycles_when_n_mm_changed": 11.0,
+  "median_cycles_when_n_mm_unchanged": 11.0,
+  "median_compute_when_n_mm_changed": 47.09077543579042,
+  "median_compute_when_n_mm_unchanged": 47.07638949435204,
+  "temperature_K": {
+    "n": 100,
+    "mean": 299.6879,
+    "sd": 0.6992323279746495,
+    "min": 297.85,
+    "max": 301.22,
+    "last": 299.85
+  },
+  "pressure": {
+    "n": 100,
+    "mean": -61.963,
+    "sd": 120.24260632050303,
+    "min": -603.1,
+    "max": 172.0,
+    "last": 35.1
+  },
+  "density": {
+    "n": 100,
+    "mean": 1.064435,
+    "sd": 0.000697234798067624,
+    "min": 1.0634,
+    "max": 1.0649,
+    "last": 1.0634
+  },
+  "volume_A3": {
+    "n": 100,
+    "mean": 1217536.569462,
+    "sd": 815.5928221202121,
+    "min": 1216992.6341,
+    "max": 1218747.2643,
+    "last": 1218747.2643
+  },
+  "Etot": {
+    "n": 100,
+    "mean": -2262308.087392,
+    "sd": 409.25471285656033,
+    "min": -2263152.3592,
+    "max": -2261327.5097,
+    "last": -2261327.5097
+  },
+  "EPtot": {
+    "n": 100,
+    "mean": -2375389.992092,
+    "sd": 362.62136294998663,
+    "min": -2376198.0443,
+    "max": -2374471.404,
+    "last": -2374471.404
+  },
+  "EXTERNESCF": {
+    "n": 100,
+    "mean": -1986643.9915389996,
+    "sd": 49.06044784380978,
+    "min": -1986801.3173,
+    "max": -1986533.5205,
+    "last": -1986651.8001
+  },
+  "sander_bomb": false,
+  "nan_in_mdout": false,
+  "plumed": {
+    "REACTION": {
+      "fields": [
+        "time",
+        "dx",
+        "dx1",
+        "dx2",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6",
+        "d71",
+        "d72",
+        "d81",
+        "d82",
+        "d91",
+        "d92",
+        "d101",
+        "d102",
+        "d11",
+        "dy",
+        "dy1",
+        "dy2"
+      ],
+      "rows": 1000,
+      "finite": true,
+      "first": [
+        0.0,
+        1.938257,
+        2.655802,
+        1.719421,
+        1.12145,
+        3.885391,
+        1.487652,
+        2.200828,
+        1.002492,
+        2.514945,
+        0.959908,
+        0.981823,
+        2.845064,
+        1.017381,
+        2.000833,
+        3.233989,
+        0.975015,
+        2.009226,
+        1.227835,
+        1.008614,
+        2.097691
+      ],
+      "last": [
+        0.999,
+        1.951037,
+        2.889975,
+        1.372716,
+        1.074692,
+        4.395463,
+        1.451006,
+        1.570685,
+        0.951951,
+        2.743605,
+        1.007055,
+        0.992055,
+        3.036909,
+        1.017058,
+        1.902515,
+        3.101216,
+        0.998606,
+        1.532167,
+        1.449684,
+        0.973176,
+        2.425932
+      ]
+    },
+    "PUCK": {
+      "fields": [
+        "time",
+        "puck.phi",
+        "puck.theta",
+        "puck.amplitude"
+      ],
+      "rows": 1000,
+      "finite": true,
+      "first": [
+        0.0,
+        1.982425,
+        1.364561,
+        0.407664
+      ],
+      "last": [
+        0.999,
+        2.545174,
+        1.760959,
+        0.724973
+      ]
+    },
+    "META": {
+      "fields": [
+        "time",
+        "cv1",
+        "cv2",
+        "cv3"
+      ],
+      "rows": 1000,
+      "finite": true,
+      "first": [
+        0.0,
+        0.816807,
+        2.397739,
+        0.972993
+      ],
+      "last": [
+        0.999,
+        0.876345,
+        2.944457,
+        0.121001
+      ]
+    }
+  },
+  "parser_note": "Thermodynamic statistics use instantaneous NSTEP blocks only; Amber final AVERAGES/RMS FLUCTUATIONS blocks are excluded.",
+  "wall_s_per_qm_eval": 48.637444871568626,
+  "wall_ps_day_from_timer": 1.7764091067725014,
+  "outside_daemon_per_eval_s": 1.9767518563136643
+}

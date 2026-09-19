@@ -1,0 +1,94 @@
+-I: Adding /software/amber20/dat/leap/prep to search path.
+-I: Adding /software/amber20/dat/leap/lib to search path.
+-I: Adding /software/amber20/dat/leap/parm to search path.
+-I: Adding /software/amber20/dat/leap/cmd to search path.
+-f: Source tleap_14A.in.
+
+Welcome to LEaP!
+(no leaprc in search path)
+Sourcing: ./tleap_14A.in
+----- Source: /software/amber20/dat/leap/cmd/leaprc.gaff2
+----- Source of /software/amber20/dat/leap/cmd/leaprc.gaff2 done
+Log file: ./leap.log
+Loading parameters: /software/amber20/dat/leap/parm/gaff2.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 2.11, May 2016)
+----- Source: /software/amber20/dat/leap/cmd/leaprc.water.tip3p
+----- Source of /software/amber20/dat/leap/cmd/leaprc.water.tip3p done
+Loading library: /software/amber20/dat/leap/lib/atomic_ions.lib
+Loading library: /software/amber20/dat/leap/lib/solvents.lib
+Loading parameters: /software/amber20/dat/leap/parm/frcmod.tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+This is the additional/replacement parameter set for TIP3P water
+Loading parameters: /software/amber20/dat/leap/parm/frcmod.ions1lm_126_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of monovalent ions for TIP3P water model (12-6 normal usage set)
+Loading parameters: /software/amber20/dat/leap/parm/frcmod.ionsjc_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Monovalent ion parameters for Ewald and TIP3P water from Joung & Cheatham JPCB (2008)
+Loading parameters: /software/amber20/dat/leap/parm/frcmod.ions234lm_126_tip3p
+Reading force field modification type file (frcmod)
+Reading title:
+Li/Merz ion parameters of divalent to tetravalent ions for TIP3P water model (12-6 normal usage set)
+Loading parameters: ./ch3br.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+Loading parameters: ./nh3.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+Loading Mol2 file: ./ch3br.mol2
+Reading MOLECULE named MBR
+Loading Mol2 file: ./nh3.mol2
+Reading MOLECULE named AMM
+Checking 'SYS'....
+Checking parameters for unit 'SYS'.
+Checking for bond parameters.
+Checking for angle parameters.
+Unit is OK.
+Writing pdb file: NH3_CH3Br_complex_dry.pdb
+  Solute vdw bounding box:              4.657 4.540 9.438
+  Total bounding box for atom centers:  32.657 32.540 37.438
+  Solvent unit box:                     18.774 18.774 18.774
+  Total vdw box size:                   36.005 35.411 40.136 angstroms.
+  Volume: 51171.581 A^3 
+  Total mass 21478.944 amu,  Density 0.697 g/cc
+  Added 1186 residues.
+Checking 'SYS'....
+Checking parameters for unit 'SYS'.
+Checking for bond parameters.
+Checking for angle parameters.
+Unit is OK.
+Total unperturbed charge:   0.000000
+Total perturbed charge:     0.000000
+Checking Unit.
+Building topology.
+Building atom parameters.
+Building bond parameters.
+Building angle parameters.
+Building proper torsion parameters.
+Building improper torsion parameters.
+ total 0 improper torsions applied
+Building H-Bond parameters.
+Incorporating Non-Bonded adjustments.
+Not Marking per-residue atom chain types.
+Marking per-residue atom chain types.
+  (Residues lacking connect0/connect1 - 
+   these don't have chain types marked:
+
+	res	total affected
+
+	AMM	1
+	MBR	1
+	WAT	1186
+  )
+ (no restraints)
+Writing pdb file: NH3_CH3Br_tip3p_14A.pdb
+   printing CRYST1 record to PDB file with box info
+	Quit
+
+Exiting LEaP: Errors = 0; Warnings = 0; Notes = 0.

@@ -1,0 +1,11 @@
+{
+  "source": "GH125 A-E SCF/grid study job 756266, 61 post-warmup paired frames",
+  "reference_A": {"conv_tol": 1e-10, "grid_level": 3},
+  "candidate_D": {"conv_tol": 1e-9, "grid_level": 2},
+  "D_vs_A": {
+    "median_total_speedup": 1.2799,
+    "relative_energy_centered_rms_kcal_mol": 0.002663,
+    "qm_gradient_rms_kcal_mol_A": 0.005513,
+    "md_tight_pass": true
+  }
+}

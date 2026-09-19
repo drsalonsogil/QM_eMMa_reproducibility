@@ -1,0 +1,17 @@
+NH3 + CH3Br | QM_eMMa D | PBE0/def2-SVPD | EQ5PS
+===================================================
+node                : methionine
+GPU                 : NVIDIA GeForce RTX 3090
+steps               : 5000
+dt                  : 0.001 ps
+target trajectory   : 5.000 ps
+wall time           : 10122.460 s = 2.812 h
+throughput          : 42.677 ps/day
+
+Simple wall-time projection at the same measured throughput:
+10 ps/window        : 5.624 h/window
+15 ps/window        : 8.435 h/window
+30 x 10 ps windows  : 168.708 GPU-h serial
+30 x 15 ps windows  : 253.061 GPU-h serial
+
+These are throughput projections only; US equilibration/analysis overhead is not included.

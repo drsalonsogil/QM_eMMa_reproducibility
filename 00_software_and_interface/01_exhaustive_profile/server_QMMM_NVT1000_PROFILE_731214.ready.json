@@ -1,0 +1,7 @@
+{
+  "host": "127.0.0.1",
+  "port": 37214,
+  "server": "GPU4PySCF Amber-EXTERN Persistent Server",
+  "protocol_version": 2,
+  "output": "/home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_NVT1000_EXHAUSTIVE_PROFILE_v2/server_QMMM_NVT1000_PROFILE_731214"
+}

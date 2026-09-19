@@ -1,0 +1,13 @@
+========================================================================
+qm_emma GH125 10-ps equilibration summary
+========================================================================
+steps: 10000/20000   simulated: 5.0000 ps
+wall: 11451.6 s   MD throughput: 37.724 ps/day
+QM requests: 10801
+SCF cycles median/mean/range: 8.0 / 8.30 / 1-13
+compute_total_s          median=0.6212 s  mean=0.6458 s
+scf_s                    median=0.4230 s  mean=0.4364 s
+qm_grad_s                median=0.1769 s  mean=0.1875 s
+mm_grad_s                median=0.0170 s  mean=0.0179 s
+Temperature mean/SD: 300.229 / 1.428 K
+clean completion: False

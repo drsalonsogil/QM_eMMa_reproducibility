@@ -1,0 +1,7 @@
+The four production physical inputs below are byte-identical to the supplied DMREUSE_SAFE_v1 package.
+
+SHA256
+c283292801222982c99fc56d163a61af369408456e9abc8dc2b040c48ae69b6e  GH125_M2_frame0.rst7
+94d3a4b62529eecf8e77ee2fe4912ede522ad5454851e2510006e2cb09a46fb1  GH125_QMMM_NVT1000_DMREUSE_SAFE.in
+8e06b27d364e2d4973be57ac219d1618c88ca49c57c3e061feaab3cbc2b78814  GH125_alpha_mannose_tip3p_oct.prmtop
+1ab0e2d50fa66fef82f952694d06d6097c77ca219aa2cda3e6d761e4afb5dcb3  plumed.dat

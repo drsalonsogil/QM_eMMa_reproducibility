@@ -1,0 +1,48 @@
+#!/bin/bash
+# Minimal Amber EXTERN shim. Heavy Python/NumPy/GPU4PySCF stay resident in the
+# direct daemon. This process performs only FIFO signaling plus one cat(1).
+set -euo pipefail
+
+: "${G4P_BRIDGE_REQ_FIFO:?G4P_BRIDGE_REQ_FIFO is not set}"
+: "${G4P_BRIDGE_RESULT_FIFO:?G4P_BRIDGE_RESULT_FIFO is not set}"
+: "${G4P_BRIDGE_DONE_FIFO:?G4P_BRIDGE_DONE_FIFO is not set}"
+: "${G4P_BRIDGE_PID:?G4P_BRIDGE_PID is not set}"
+TIMEOUT="${G4P_BRIDGE_TIMEOUT:-900}"
+
+kill -0 "$G4P_BRIDGE_PID" 2>/dev/null || {
+  echo "GPU4PySCF direct daemon is not alive (pid=$G4P_BRIDGE_PID)" >&2
+  exit 70
+}
+
+inp=""
+for a in "$@"; do
+  [[ "$a" == --* ]] && continue
+  if [[ -f "$a" ]]; then inp="$a"; break; fi
+done
+[[ -n "$inp" ]] || { echo "No TeraChem input deck found in argv: $*" >&2; exit 71; }
+
+token="${SLURM_JOB_ID:-noj}_$$"
+
+# Keep DONE open read/write so FIFO open never blocks and read -t can detect a
+# failed daemon. Only one EXTERN invocation exists at a time in this workflow.
+exec 9<>"$G4P_BRIDGE_DONE_FIFO"
+printf '%s\t%s\t%s\n' "$token" "$PWD" "$inp" > "$G4P_BRIDGE_REQ_FIFO"
+
+# The daemon opens RESULT only after the QM/MM evaluation is complete.  cat
+# streams the exact TeraChem-format output directly to Amber's tc_job.dat.
+cat "$G4P_BRIDGE_RESULT_FIFO"
+
+if ! IFS=$'\t' read -r -t "$TIMEOUT" done_token status <&9; then
+  echo "Timed out waiting for GPU4PySCF direct daemon completion status" >&2
+  exit 72
+fi
+exec 9>&-
+
+[[ "$done_token" == "$token" ]] || {
+  echo "Bridge token mismatch: expected $token got $done_token" >&2
+  exit 73
+}
+[[ "$status" == "OK" ]] || {
+  [[ -f "${G4P_BRIDGE_ERROR_FILE:-}" ]] && cat "$G4P_BRIDGE_ERROR_FILE" >&2
+  exit 74
+}

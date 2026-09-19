@@ -1,0 +1,18 @@
+{
+  "program": "qm_emma",
+  "system": "NH3+CH3Br explicit TIP3P",
+  "configuration": "D",
+  "target_method": "PBE0/def2-SVPD",
+  "node": "methionine",
+  "conv_tol": 1e-09,
+  "grid_level": 2,
+  "use_df": true,
+  "dm_predictor": "previous",
+  "wall_s": 10122.45982,
+  "sander_rc": 0,
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "cuda_visible_devices": "0",
+  "steps": 5000,
+  "dt_ps": 0.001,
+  "target_ps": 5.0
+}

@@ -1,0 +1,25 @@
+source leaprc.gaff2
+source leaprc.water.tip3p
+
+loadAmberParams ch3br.frcmod
+loadAmberParams nh3.frcmod
+
+MBR = loadMol2 ch3br.mol2
+AMM = loadMol2 nh3.mol2
+
+SYS = combine { MBR AMM }
+
+check SYS
+savePdb SYS NH3_CH3Br_complex_dry.pdb
+
+# Larger orthorhombic box to avoid pmemd.cuda small-box neighbor-list safeguard.
+# 14 A gives comfortable margin for a 9 A real-space cutoff.
+solvateBox SYS TIP3PBOX 14.0
+
+check SYS
+charge SYS
+
+saveAmberParm SYS NH3_CH3Br_tip3p_14A.prmtop NH3_CH3Br_tip3p_14A.rst7
+savePdb SYS NH3_CH3Br_tip3p_14A.pdb
+
+quit

@@ -1,0 +1,31 @@
+XccOpgD DEFAULT_D_v1
+
+UNCHANGED PHYSICAL INPUTS
+- XccOpgD.prod.rst
+- XccOpgD.top
+- XccOpgD_QMMM_NPT1000.in
+- plumed.dat
+- tc_job.tpl
+- PBE/def2-SVP, charge -1 / singlet, no dispersion
+- density fitting
+- NPT/thermostat/barostat/timestep
+- qmcut=12 A, qm_pme=1, qm_ewald=0
+- lnk_method=1, adjust_q=2, qxd=.true.
+- 107 real QM atoms; 8 boundary bonds; 115 expected electronic centers
+
+NUMERICAL CONFIGURATION CHANGED TO D
+- conv_tol: 1e-10 -> 1e-9
+- PySCF grid_level: 3 -> 2
+- max_cycle remains 100
+
+ARCHITECTURE RETAINED
+- persistent Python/GPU4PySCF daemon
+- local FIFO bridge
+- previous AO density reuse across compatible requests, including nMM changes
+- cold fallback
+- cached CPU Mole/basis with fresh MF/DF/QMMM object each geometry
+
+OTHER FIXES
+- removed explicit '#SBATCH --time=12:00:00'; no time directive is present
+- thermodynamic summary parser now excludes Amber final AVERAGES/RMS FLUCTUATIONS blocks
+- metrics JSON now explicitly records conv_tol, grid_level and max_cycle

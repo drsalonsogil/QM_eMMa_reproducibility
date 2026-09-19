@@ -1,0 +1,18 @@
+ML/MM eq-10ps source                 qm_emma GH125 EQ10PS
+----------------------------------   ---------------------------------------
+eq8_unrestrained_optional.rst        exact same file
+GH125...prmtop                       exact same file
+10 ps                                10 ps
+20000 steps                          20000 steps
+dt 0.5 fs                            dt 0.5 fs
+300 K                                300 K
+1 bar                                1 bar
+LangevinMiddle                       Amber Langevin (ntt=3)
+friction 20 ps^-1                    gamma_ln=20 ps^-1
+MC barostat interval 25              barostat=2, mcbarint=25
+seed 12345                           ig=12345, velocities regenerated
+constraints=None, rigidWater=True    no SHAKE (ntc=1, ntf=1, qmshake=0)
+nonbonded cutoff 10 A                cut=10 A
+ROH+0MA ML region                    :426-427 QM region
+PLUMED observational every step      same CVs observational every step
+MACE ML/MM                           PBE/def2-SVP qm_emma-D QM/MM

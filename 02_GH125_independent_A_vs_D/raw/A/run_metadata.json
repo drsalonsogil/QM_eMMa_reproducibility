@@ -1,0 +1,7 @@
+{
+  "branch": "A",
+  "conv_tol": 1e-10,
+  "grid_level": 3,
+  "wall_s": 3564.383099,
+  "sander_rc": 0
+}

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Amber EXTERN launcher.  This shell layer measures the complete external-QM
+# process lifetime, including Python interpreter startup and imports.
+set -u
+T0_NS=$(date +%s%N)
+PY="${G4P_PYTHON:-$HOME/venvs/gpu4pyscf-cu12/bin/python}"
+HERE="$(cd "$(dirname "$0")" && pwd)"
+
+set +e
+"$PY" "$HERE/terachem_client.py" "$@"
+RC=$?
+set -e
+
+T1_NS=$(date +%s%N)
+if [[ -n "${G4P_WRAPPER_PROFILE_LOG:-}" ]]; then
+  ELAPSED_NS=$((T1_NS-T0_NS))
+  # One append per sequential Amber EXTERN call; keep stdout completely clean.
+  printf '%s\t%s\t%s\t%s\t%s\n' "$$" "$T0_NS" "$T1_NS" "$ELAPSED_NS" "$RC" >> "$G4P_WRAPPER_PROFILE_LOG"
+fi
+exit "$RC"

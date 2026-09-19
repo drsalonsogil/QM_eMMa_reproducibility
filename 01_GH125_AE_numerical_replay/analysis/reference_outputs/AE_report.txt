@@ -1,0 +1,40 @@
+GH125 A-E SCF / DFT-grid benchmark
+==============================================================================
+Captured frames: 71; warm-up excluded: 10; analysis frames: 61
+
+CONFIGURATION SUMMARY
+------------------------------------------------------------------------------
+Cfg  tol       grid  cycles  total(s)  speedup[A]  dErel_RMS(kcal/mol)  QMgrad_RMS(kcal/mol/A)  MD-tight
+ A  1e-10     3      9.0     2.8096     1.0000            0.000000                0.000000        True
+ B  1e-09     3      9.0     2.7773     1.0582            0.000000                0.000246        True
+ C  1e-10     2      9.0     2.3327     1.2171            0.002663                0.005434        True
+ D  1e-09     2      9.0     2.2856     1.2799            0.002663                0.005513        True
+ E  1e-09     1      9.0     1.6775     1.7206            0.049781                0.111711       False
+
+PAIRED PERFORMANCE EFFECTS
+------------------------------------------------------------------------------
+B-A  Loosen SCF tolerance 1e-10 -> 1e-9 at grid 3: mean total saved=0.1252 s/frame (95% CI 0.0973..0.1527), median cycles saved=1.00, p=0.00005
+C-A  Grid 3 -> 2 at strict 1e-10 tolerance: mean total saved=0.5078 s/frame (95% CI 0.5003..0.5153), median cycles saved=0.00, p=0.00005
+D-C  Loosen SCF tolerance 1e-10 -> 1e-9 at grid 2: mean total saved=0.0969 s/frame (95% CI 0.0755..0.1190), median cycles saved=1.00, p=0.00005
+D-B  Grid 3 -> 2 at 1e-9 tolerance: mean total saved=0.4795 s/frame (95% CI 0.4725..0.4865), median cycles saved=0.00, p=0.00005
+E-D  Grid 2 -> 1 at 1e-9 tolerance: mean total saved=0.5922 s/frame (95% CI 0.5812..0.6027), median cycles saved=0.00, p=0.00005
+
+A-D FACTORIAL INTERACTION
+------------------------------------------------------------------------------
+Tolerance x grid interaction: mean=-0.02824 s/frame (95% CI -0.03796..-0.01835), p=0.00005
+
+AUTOMATIC ACCURACY-GATED RECOMMENDATIONS
+------------------------------------------------------------------------------
+ultra_strict: passing=A,B; fastest=B; median speedup vs A=1.0582
+md_tight: passing=A,B,C,D; fastest=D; median speedup vs A=1.2799
+
+INTERPRETATION
+------------------------------------------------------------------------------
+- A is the current validated GPU4PySCF reference: conv_tol=1e-10, PySCF grid level 3.
+- B uses conv_tol=1e-9, which gives a PySCF default orbital-gradient target near 3.2e-5; this is only approximately comparable to TeraChem convthre=3e-5, not mathematically identical.
+- PySCF grid levels and TeraChem dftgrid integers are not one-to-one mappings; C-E test numerical sensitivity empirically on identical GH125 frames.
+- Centered energy RMS removes a constant energy offset and therefore measures frame-to-frame relative-energy distortion, which is more relevant to dynamics than a constant shift.
+- Force differences remain the primary numerical safety signal for an MD protocol change.
+- This replay is a paired local numerical benchmark on a common A-generated trajectory; it does not by itself prove that a looser setting gives an indistinguishable long production trajectory. The fastest numerically safe candidate should next be validated in a short independent MD run.
+
+Use AE_summary.json and AE_config_summary.csv for the quantitative decision; the automatic gates are deliberately conservative and are not universal physical laws.

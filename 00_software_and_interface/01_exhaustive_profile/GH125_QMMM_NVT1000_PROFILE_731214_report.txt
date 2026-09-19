@@ -1,0 +1,70 @@
+GH125 NVT1000 EXHAUSTIVE PROFILE
+========================================================================
+Server requests: 1001 | client calls: 1001 | wrapper launches: 1001
+Sander RC: 0 | wall: 4473.764 s | wall ps/day: 19.313
+
+GLOBAL LAYER ACCOUNTING
+  Amber/sander wall                         4473.764 s
+  Sum complete EXTERN wrapper lifetimes     3525.208 s
+  Sum active server workers                 3037.082 s
+  Sum GPU4PySCF engine compute()             2912.920 s
+  Amber outside wrapper / MD step            0.9486 s
+  Wrapper outside active server / QM eval    0.4876 s
+  Server outside engine / QM eval            0.1240 s
+
+MEDIAN ENGINE COMPONENTS (s/evaluation)
+  scf_s                           2.0130   ( 70.2% of median engine)
+  qm_grad_s                       0.7711   ( 26.9% of median engine)
+  mm_grad_s                       0.0599   (  2.1% of median engine)
+  mol_build_s                     0.0046   (  0.2% of median engine)
+  mm_charge_setup_s               0.0025   (  0.1% of median engine)
+  make_rdm1_s                     0.0006   (  0.0% of median engine)
+  to_gpu_s                        0.0004   (  0.0% of median engine)
+  mf_setup_s                      0.0002   (  0.0% of median engine)
+  density_fit_wrap_s              0.0001   (  0.0% of median engine)
+  grad_object_s                   0.0000   (  0.0% of median engine)
+  settings_s                      0.0000   (  0.0% of median engine)
+  input_array_s                   0.0000   (  0.0% of median engine)
+  d2h_s                           0.0000   (  0.0% of median engine)
+  compute_total_s                 2.8666
+
+SERVER I/O / ORCHESTRATION
+  request_npz_write_s          median 0.03857 s
+  request_json_write_s         median 0.03215 s
+  result_json_write_s          median 0.04055 s
+  engine_init_or_update_s      median 0.00000 s
+  thread_start_delay_s         median 0.00029 s
+
+CLIENT / PROCESS
+  Full wrapper lifetime median               3.4980 s
+  Python body median                         3.2473 s
+  Shell+interpreter startup/import residual  n/a s
+  Input-file parsing median                   0.0477 s
+  HELLO roundtrip median                      0.0004 s
+  SUBMIT roundtrip median                     0.0010 s
+  Wait/result median                          3.0477 s
+  Poll count median                           61.0
+  Server STATUS polls total                   61215
+  Server RX STATUS decode time total          3046.2499 s
+  Server flushed RX STATUS print time total   8.4663 s
+  Server POLL STATUS send time total          6.7673 s
+  Added server-profile write median           0.02935 s/eval
+
+nMM CHANGE TEST
+  Changed / unchanged requests                736 / 264
+  Server median changed / unchanged           3.0085 / 3.0186 s
+  Engine median changed / unchanged           2.8722 / 2.8527 s
+  SCF median changed / unchanged              2.0154 / 2.0078 s
+  MM-charge setup changed / unchanged         0.00250 / 0.00251 s
+
+HYPOTHESIS INDICATORS
+  SCF fraction of engine                      0.702
+  (QM+MM gradients) / SCF                    0.413
+  D2H fraction of engine                      0.000
+  Diagnostic request/result file I/O          0.1113 s/eval
+  nMM-change server penalty ratio             0.997x
+  CuPy pool growth                            479.1 MB
+
+FILES
+  JSON summary: GH125_QMMM_NVT1000_PROFILE_731214_summary.json
+  Per-request merged table: GH125_QMMM_NVT1000_PROFILE_731214_merged.csv

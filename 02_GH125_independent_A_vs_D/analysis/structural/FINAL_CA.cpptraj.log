@@ -1,0 +1,80 @@
+
+CPPTRAJ: Trajectory Analysis. V6.4.4 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 09/02/26 16:49:33
+| Available memory: 180.416 GB
+
+INPUT: Reading input from '/home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/structural/FINAL_CA.cpptraj.in'
+  [parm /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/GH125_alpha_mannose_tip3p_oct.prmtop]
+	Reading '/home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/GH125_alpha_mannose_tip3p_oct.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/A/GH125_A.rst7]
+	Reading '/home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/A/GH125_A.rst7' as Amber Restart
+  [trajin /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/D/GH125_D.rst7]
+	Reading '/home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/D/GH125_D.rst7' as Amber Restart
+  [reference /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/A/GH125_A.rst7]
+	Reading '/home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/A/GH125_A.rst7' as Amber Restart
+	Setting active reference for distance-based masks: 'GH125_A.rst7'
+  [rms FINAL_CA @CA reference out /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/structural/FINAL_CA_A_vs_D.dat mass]
+    RMSD: (@CA), reference is "default_name" (@CA), mass-weighted.
+	Best-fit RMSD will be calculated, coords will be rotated and translated.
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: GH125_alpha_mannose_tip3p_oct.prmtop, 38311 atoms, 10919 res, box: Truncated octahedron, 10494 mol, 10473 solvent
+
+INPUT TRAJECTORIES (2 total):
+ 0: 'GH125_A.rst7' is an AMBER restart file with velocity info, Parm GH125_alpha_mannose_tip3p_oct.prmtop (Truncated octahedron box) (reading 1 of 1)
+ 1: 'GH125_D.rst7' is an AMBER restart file with velocity info, Parm GH125_alpha_mannose_tip3p_oct.prmtop (Truncated octahedron box) (reading 1 of 1)
+  Coordinate processing will occur on 2 frames.
+
+REFERENCE FRAMES (1 total):
+    0: GH125_A.rst7:1
+	Active reference frame for distance-based masks is 'default_name'
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTION SETUP FOR PARM 'GH125_alpha_mannose_tip3p_oct.prmtop' (1 actions):
+  0: [rms FINAL_CA @CA reference out /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/structural/FINAL_CA_A_vs_D.dat mass]
+	Target mask: [@CA](425)
+	Reference topology: GH125_alpha_mannose_tip3p_oct.prmtop
+	Reference mask: [@CA](425)
+----- GH125_A.rst7 (1-1, 1) -----
+ 0% 
+----- GH125_D.rst7 (1-1, 1) -----
+100% Complete.
+
+Read 2 frames and processed 2 frames.
+TIME: Avg. throughput= 894.0545 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+DATASETS (1 total):
+	FINAL_CA "FINAL_CA" (double, rms), size is 2 (0.016 kB)
+    Total data set memory usage is at least 0.016 kB
+
+DATAFILES (1 total):
+  FINAL_CA_A_vs_D.dat (Standard Data File):  FINAL_CA
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.09%)
+TIME:		Trajectory Process : 0.0022 s ( 10.95%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0178 s ( 87.10%)
+TIME:		Other              : 0.0004 s (  0.02%)
+TIME:	Run Total 0.0204 s
+---------- RUN END ---------------------------------------------------
+  [quit]
+TIME: Total execution time: 0.2058 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+

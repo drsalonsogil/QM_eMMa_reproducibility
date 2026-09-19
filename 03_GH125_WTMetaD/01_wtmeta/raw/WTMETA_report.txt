@@ -1,0 +1,32 @@
+{
+  "program": "qm_emma",
+  "configuration": "D",
+  "meta_protocol": {
+    "dt_fs": 1.0,
+    "target_ps": 150.0,
+    "height_kcal_mol": 0.5,
+    "sigma_rad": [
+      0.1,
+      0.1
+    ],
+    "pace_steps": 100,
+    "pace_ps": 0.1,
+    "biasfactor": 15.0,
+    "temperature_K": 300.0
+  },
+  "amber_last_ps_day": 55.317,
+  "last_nstep": 150000,
+  "last_amber_time_ps": 160.0,
+  "hills": 1499,
+  "expected_hills_at_completion": 1500,
+  "colvar_frames": 150000,
+  "metad_elapsed_ps": 149.999,
+  "phi_deg": {
+    "min": 0.0008594366926962349,
+    "max": 359.99717490671003
+  },
+  "theta_deg": {
+    "min": 0.02887707287459349,
+    "max": 133.79366657217906
+  }
+}

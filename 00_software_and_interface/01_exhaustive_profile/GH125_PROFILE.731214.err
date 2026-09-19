@@ -1,0 +1,2005 @@
+ERROR: Unknown option --version
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/software/PLUMED_2.8.0/lib/libplumedKernel.so" +++
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96791894115540 Eh cycles=13 time=6.354s mode=NEW_CONDITION
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96791894115267 Eh cycles=1 time=1.415s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96573811572671 Eh cycles=10 time=2.963s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96386714336711 Eh cycles=10 time=2.950s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96119910714015 Eh cycles=10 time=2.959s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96406313371619 Eh cycles=10 time=2.970s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96934138374411 Eh cycles=9 time=2.812s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97394353155585 Eh cycles=10 time=2.995s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98155342327482 Eh cycles=10 time=2.988s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98094320117616 Eh cycles=10 time=2.989s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98258950765978 Eh cycles=10 time=3.022s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98296327165576 Eh cycles=10 time=2.981s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99021694840792 Eh cycles=10 time=3.012s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98899759263406 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98618899470546 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98265731988602 Eh cycles=10 time=2.973s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98795261493046 Eh cycles=9 time=2.780s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99620817498305 Eh cycles=9 time=2.797s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00114720371880 Eh cycles=10 time=2.974s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00031855144107 Eh cycles=10 time=2.982s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00038232833492 Eh cycles=10 time=2.959s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99273651611281 Eh cycles=9 time=2.804s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99248001994226 Eh cycles=9 time=2.806s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98849919374425 Eh cycles=9 time=2.812s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99027340263808 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98601576167653 Eh cycles=9 time=2.793s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98668684071117 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98655665638182 Eh cycles=9 time=2.773s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99008876889502 Eh cycles=10 time=2.956s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99283545312414 Eh cycles=9 time=2.794s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99858506096120 Eh cycles=9 time=2.817s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00036207182336 Eh cycles=9 time=2.823s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99763052457581 Eh cycles=10 time=3.013s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99457853765682 Eh cycles=9 time=2.818s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99598537470706 Eh cycles=9 time=2.814s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00002685871902 Eh cycles=9 time=2.807s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00209945944903 Eh cycles=10 time=2.984s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00645035155458 Eh cycles=10 time=2.973s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00546975116333 Eh cycles=9 time=2.836s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00586508051776 Eh cycles=9 time=2.900s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01246667249438 Eh cycles=9 time=2.798s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01175821754373 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01352692698708 Eh cycles=10 time=2.949s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00765707987455 Eh cycles=9 time=2.759s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99563558699265 Eh cycles=10 time=2.997s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99751146023129 Eh cycles=9 time=2.828s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00301669783721 Eh cycles=9 time=2.786s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00307188139766 Eh cycles=9 time=2.769s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00021850238124 Eh cycles=9 time=2.775s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99801779507209 Eh cycles=9 time=2.774s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00093707911617 Eh cycles=10 time=3.015s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99862687677853 Eh cycles=9 time=2.808s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00106068095602 Eh cycles=9 time=2.808s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00274656487613 Eh cycles=9 time=2.813s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00159042246241 Eh cycles=9 time=2.821s mode=CONTINUE
+[g4p-extern] QM=24 MM=876 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99672317943930 Eh cycles=10 time=3.004s mode=CONTINUE
+[g4p-extern] QM=24 MM=874 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99563264434562 Eh cycles=10 time=3.047s mode=CONTINUE
+[g4p-extern] QM=24 MM=872 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99452907006423 Eh cycles=10 time=3.000s mode=CONTINUE
+[g4p-extern] QM=24 MM=872 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99576016970809 Eh cycles=10 time=3.002s mode=CONTINUE
+[g4p-extern] QM=24 MM=872 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99460663764751 Eh cycles=10 time=3.020s mode=CONTINUE
+[g4p-extern] QM=24 MM=876 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99430189103680 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98994238759735 Eh cycles=9 time=2.829s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99530211177648 Eh cycles=10 time=3.009s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00005547312651 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00686588357576 Eh cycles=10 time=3.008s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00566563723055 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00025324939782 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99991652436620 Eh cycles=10 time=2.983s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99974101099281 Eh cycles=10 time=3.042s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00053697951262 Eh cycles=9 time=2.813s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99343245185526 Eh cycles=10 time=2.976s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98949774059690 Eh cycles=9 time=2.817s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98568604601439 Eh cycles=10 time=2.963s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98898027370763 Eh cycles=9 time=2.920s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99337491273786 Eh cycles=9 time=2.837s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00032737818458 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00091725803827 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99649854510062 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99325268930818 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99649741845644 Eh cycles=9 time=2.814s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00237983436375 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00592344941958 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00509278266520 Eh cycles=10 time=2.971s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00219252427667 Eh cycles=9 time=2.806s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99964730518184 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00706743419607 Eh cycles=10 time=2.976s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00620694185034 Eh cycles=10 time=2.976s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00174108332919 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99437252115911 Eh cycles=10 time=2.965s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98678050897684 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98903741548258 Eh cycles=9 time=2.802s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99176904650881 Eh cycles=10 time=2.977s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98315992506252 Eh cycles=9 time=2.858s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97980352803916 Eh cycles=10 time=3.064s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97778999275056 Eh cycles=9 time=2.853s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97914736788027 Eh cycles=10 time=3.039s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98139233351219 Eh cycles=10 time=3.041s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98380555052040 Eh cycles=10 time=3.032s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98194751095946 Eh cycles=10 time=3.039s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98677484981772 Eh cycles=9 time=2.864s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97913968110618 Eh cycles=9 time=2.823s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97167107609641 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97169940480751 Eh cycles=10 time=2.993s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97803398999713 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97872179385297 Eh cycles=10 time=2.973s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97651416783833 Eh cycles=10 time=3.023s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97396866316649 Eh cycles=9 time=2.813s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97309789822305 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97413814248614 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97398081921710 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97301961317419 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96263046459023 Eh cycles=10 time=3.023s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.95914244664914 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.95859623879846 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96693794019563 Eh cycles=10 time=2.935s mode=CONTINUE
+[g4p-extern] QM=24 MM=906 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96596877912827 Eh cycles=10 time=2.974s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96883278336259 Eh cycles=10 time=2.972s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96814985818833 Eh cycles=9 time=2.834s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97501854149778 Eh cycles=10 time=3.010s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97897940895109 Eh cycles=10 time=3.042s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99141233952037 Eh cycles=10 time=3.028s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99092840445815 Eh cycles=10 time=2.994s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98746008109356 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98370802125362 Eh cycles=10 time=2.993s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98072881926396 Eh cycles=9 time=2.804s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98229767628186 Eh cycles=10 time=2.975s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98478472606621 Eh cycles=10 time=2.991s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98498111642527 Eh cycles=10 time=2.972s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97959242305421 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98075793624173 Eh cycles=10 time=3.044s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98675596557871 Eh cycles=10 time=2.969s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99102968628938 Eh cycles=10 time=2.972s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99444238898593 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99373679543112 Eh cycles=10 time=2.945s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98865447819185 Eh cycles=9 time=2.794s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99001909811875 Eh cycles=9 time=2.795s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99632154275400 Eh cycles=9 time=2.806s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99987554504355 Eh cycles=10 time=2.989s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99715587691560 Eh cycles=10 time=2.978s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98979519730767 Eh cycles=10 time=3.045s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98731956563279 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98995796431086 Eh cycles=9 time=2.813s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98604572807358 Eh cycles=10 time=2.963s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98549780803557 Eh cycles=9 time=2.778s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98476906467977 Eh cycles=9 time=2.795s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98302021094378 Eh cycles=9 time=2.822s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98015462297337 Eh cycles=9 time=2.833s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98479445257055 Eh cycles=10 time=3.004s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98763274894907 Eh cycles=9 time=2.851s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99233674658353 Eh cycles=10 time=2.983s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99062287041102 Eh cycles=9 time=2.809s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99058952341557 Eh cycles=10 time=2.972s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98723803159146 Eh cycles=9 time=2.793s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98574710884088 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98654711282495 Eh cycles=10 time=3.201s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98124449966133 Eh cycles=9 time=3.571s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97780604844672 Eh cycles=10 time=4.045s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97221515850208 Eh cycles=9 time=3.658s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96949007188027 Eh cycles=10 time=4.234s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96485677857640 Eh cycles=9 time=4.023s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96967001707810 Eh cycles=9 time=3.766s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97351501170840 Eh cycles=10 time=4.377s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97518745771174 Eh cycles=10 time=4.643s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97694102363266 Eh cycles=10 time=4.831s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98042937347304 Eh cycles=10 time=3.619s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98276826318317 Eh cycles=9 time=3.084s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98596143871316 Eh cycles=9 time=2.896s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98763423877006 Eh cycles=9 time=2.902s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98830803676788 Eh cycles=9 time=2.904s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98285409936648 Eh cycles=9 time=2.867s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97224718317932 Eh cycles=9 time=2.867s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97329449214112 Eh cycles=10 time=3.094s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97839920091940 Eh cycles=10 time=3.051s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98026258664061 Eh cycles=10 time=3.031s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97687389785926 Eh cycles=10 time=3.076s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97575838643604 Eh cycles=9 time=2.891s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97761926199780 Eh cycles=10 time=3.036s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97877990851077 Eh cycles=10 time=3.036s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98033704786053 Eh cycles=10 time=2.981s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98358029808003 Eh cycles=10 time=3.006s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98286413999710 Eh cycles=10 time=2.991s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98086118915091 Eh cycles=10 time=2.994s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98317596351512 Eh cycles=10 time=2.978s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98673490001750 Eh cycles=10 time=3.037s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98753989708621 Eh cycles=10 time=3.042s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98689732533785 Eh cycles=9 time=2.804s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98500007413031 Eh cycles=9 time=2.842s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98396955075316 Eh cycles=9 time=2.802s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98687312901575 Eh cycles=10 time=2.982s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98899281345348 Eh cycles=10 time=3.000s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98290385720406 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98345281257684 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98394751318324 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98637995143349 Eh cycles=10 time=3.035s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99056824308013 Eh cycles=9 time=2.844s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99621832034325 Eh cycles=9 time=2.873s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99616283399598 Eh cycles=9 time=2.895s mode=CONTINUE
+[g4p-extern] QM=24 MM=906 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99645579766957 Eh cycles=9 time=2.871s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99560380540879 Eh cycles=9 time=2.829s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99407024912171 Eh cycles=9 time=2.854s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98835408076093 Eh cycles=9 time=2.854s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98763117125407 Eh cycles=10 time=3.030s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98554281285624 Eh cycles=9 time=2.894s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98733435075155 Eh cycles=10 time=3.061s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98420618012415 Eh cycles=10 time=3.016s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98182444963970 Eh cycles=10 time=3.035s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98112474026550 Eh cycles=10 time=2.996s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98042303944430 Eh cycles=9 time=2.827s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98221835207084 Eh cycles=9 time=2.857s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98158414921352 Eh cycles=9 time=2.847s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98154680557946 Eh cycles=9 time=2.860s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98217278708466 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98832186011703 Eh cycles=9 time=2.829s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99457953681713 Eh cycles=10 time=2.961s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99611493798841 Eh cycles=10 time=3.000s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99603144135813 Eh cycles=9 time=2.843s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99508451827205 Eh cycles=9 time=2.812s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99800512830757 Eh cycles=10 time=2.971s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00156887327921 Eh cycles=10 time=2.969s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00718083920083 Eh cycles=10 time=2.966s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00816163203388 Eh cycles=10 time=2.986s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00475098866571 Eh cycles=10 time=2.994s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00580864772132 Eh cycles=9 time=2.834s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00646632785515 Eh cycles=9 time=2.844s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00710301578135 Eh cycles=9 time=2.823s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00555289302497 Eh cycles=9 time=2.849s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99893819398301 Eh cycles=9 time=2.813s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99667881827270 Eh cycles=9 time=2.863s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99437569931797 Eh cycles=9 time=2.838s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99426050872205 Eh cycles=9 time=2.840s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99155285972779 Eh cycles=9 time=2.828s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99526982296095 Eh cycles=9 time=2.837s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00229236491055 Eh cycles=10 time=3.015s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00228826666228 Eh cycles=10 time=3.029s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99142973163953 Eh cycles=10 time=3.070s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98840831573011 Eh cycles=10 time=3.005s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98860513971329 Eh cycles=10 time=3.014s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98965992049750 Eh cycles=9 time=2.822s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98722628644521 Eh cycles=9 time=2.807s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98679395653551 Eh cycles=10 time=2.997s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99130869345447 Eh cycles=10 time=2.988s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99257817829232 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99241953741432 Eh cycles=9 time=2.831s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99717812057429 Eh cycles=9 time=2.865s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00115713786136 Eh cycles=9 time=2.824s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00153407126936 Eh cycles=9 time=2.838s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00563036268591 Eh cycles=10 time=3.030s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00064512132735 Eh cycles=10 time=3.007s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99829595967617 Eh cycles=9 time=2.862s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99545380026655 Eh cycles=9 time=2.866s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99890014736377 Eh cycles=9 time=2.901s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00050439790857 Eh cycles=9 time=2.950s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99321049630282 Eh cycles=9 time=2.857s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99456270559722 Eh cycles=9 time=2.817s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99484579020918 Eh cycles=9 time=2.822s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99861802137434 Eh cycles=10 time=2.986s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99371946561951 Eh cycles=10 time=2.983s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99405507594952 Eh cycles=10 time=2.999s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99255189295673 Eh cycles=9 time=2.831s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99462023494993 Eh cycles=9 time=2.820s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99653779138509 Eh cycles=9 time=2.824s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99894490413328 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00200505702526 Eh cycles=9 time=2.841s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00566426879607 Eh cycles=9 time=2.833s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00535390534617 Eh cycles=9 time=2.833s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00925755759454 Eh cycles=9 time=2.841s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00576826779434 Eh cycles=9 time=2.854s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00688760376863 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00453087565302 Eh cycles=9 time=2.807s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00140606529862 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00026624654549 Eh cycles=10 time=3.077s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99102419104543 Eh cycles=10 time=2.991s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98779265220617 Eh cycles=9 time=2.836s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98539302987717 Eh cycles=9 time=2.821s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98900039437979 Eh cycles=9 time=2.837s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99450095856571 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99515609907371 Eh cycles=10 time=2.991s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99711210072189 Eh cycles=10 time=3.016s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00238049149812 Eh cycles=9 time=2.846s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00643844186266 Eh cycles=9 time=2.887s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01020004183545 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01378217116280 Eh cycles=10 time=2.965s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01277609660826 Eh cycles=9 time=2.804s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00946362004333 Eh cycles=10 time=2.947s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01249311852393 Eh cycles=10 time=2.950s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01166445940567 Eh cycles=10 time=2.974s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00544923202017 Eh cycles=10 time=2.960s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99943518343991 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99599050013808 Eh cycles=9 time=2.826s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99170392033898 Eh cycles=9 time=2.797s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98982291860307 Eh cycles=9 time=2.828s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98901126021428 Eh cycles=10 time=2.964s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98461457982523 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98344689564237 Eh cycles=9 time=2.897s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98969365874416 Eh cycles=9 time=2.820s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99344602928954 Eh cycles=9 time=2.842s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99518485060662 Eh cycles=10 time=3.019s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99978943866699 Eh cycles=10 time=3.005s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99243553519227 Eh cycles=10 time=3.022s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99160887776418 Eh cycles=10 time=2.997s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99713017104307 Eh cycles=10 time=3.006s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00145659884993 Eh cycles=10 time=3.043s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00219164205555 Eh cycles=10 time=3.004s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99703224232292 Eh cycles=9 time=2.838s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99099156746342 Eh cycles=9 time=2.844s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98830167469202 Eh cycles=9 time=2.843s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98738012990407 Eh cycles=10 time=3.037s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98216405006031 Eh cycles=10 time=3.063s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97840520728528 Eh cycles=10 time=3.020s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97706960134360 Eh cycles=9 time=2.828s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98097203662928 Eh cycles=10 time=3.002s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98739873523743 Eh cycles=10 time=3.028s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98792491442782 Eh cycles=10 time=3.000s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98712194910229 Eh cycles=10 time=3.034s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98243217667061 Eh cycles=10 time=3.006s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98207144770799 Eh cycles=10 time=3.006s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98366977645878 Eh cycles=10 time=2.997s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97820190932589 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97637476621878 Eh cycles=10 time=3.007s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97126558591526 Eh cycles=9 time=2.861s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.96980669416303 Eh cycles=9 time=2.887s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97313045059900 Eh cycles=10 time=2.949s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97701605027305 Eh cycles=10 time=2.999s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97645294880010 Eh cycles=10 time=2.983s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97664352170273 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97849144982888 Eh cycles=9 time=2.862s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98422576349788 Eh cycles=10 time=3.035s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98816439834729 Eh cycles=10 time=2.998s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98517728610307 Eh cycles=10 time=3.024s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98265946689571 Eh cycles=10 time=2.962s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98106947668327 Eh cycles=10 time=2.993s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98144781632720 Eh cycles=10 time=3.041s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98158835926438 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98503778925760 Eh cycles=10 time=2.988s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98905645790535 Eh cycles=10 time=3.009s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98502115967335 Eh cycles=10 time=2.993s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98402886178656 Eh cycles=10 time=2.979s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99086292269885 Eh cycles=9 time=2.797s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99616582483668 Eh cycles=10 time=3.007s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99790917957091 Eh cycles=10 time=2.959s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99737982693910 Eh cycles=9 time=2.783s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99507207511908 Eh cycles=10 time=2.956s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99679719921539 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99993267152104 Eh cycles=10 time=2.969s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99712419942534 Eh cycles=10 time=3.004s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99093927770878 Eh cycles=10 time=2.972s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98847648510616 Eh cycles=10 time=2.975s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98552781737135 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98230465772508 Eh cycles=10 time=2.991s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98213952503181 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98009132956679 Eh cycles=9 time=2.824s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97573014233126 Eh cycles=9 time=2.853s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97849012573693 Eh cycles=9 time=2.820s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98087055316182 Eh cycles=9 time=2.902s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98289475705735 Eh cycles=10 time=3.022s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98255736984288 Eh cycles=10 time=3.015s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98357137851826 Eh cycles=10 time=3.000s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98987433336208 Eh cycles=9 time=2.823s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00326345619612 Eh cycles=9 time=2.786s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00540471169813 Eh cycles=10 time=2.964s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00687874383448 Eh cycles=9 time=2.803s mode=CONTINUE
+[g4p-extern] QM=24 MM=877 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00970331189535 Eh cycles=10 time=2.970s mode=CONTINUE
+[g4p-extern] QM=24 MM=874 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01042746761641 Eh cycles=9 time=2.823s mode=CONTINUE
+[g4p-extern] QM=24 MM=873 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01461839562387 Eh cycles=9 time=2.856s mode=CONTINUE
+[g4p-extern] QM=24 MM=871 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01318723982365 Eh cycles=10 time=2.980s mode=CONTINUE
+[g4p-extern] QM=24 MM=872 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00897555885797 Eh cycles=10 time=2.986s mode=CONTINUE
+[g4p-extern] QM=24 MM=869 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00549886801946 Eh cycles=10 time=2.988s mode=CONTINUE
+[g4p-extern] QM=24 MM=869 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00569952211504 Eh cycles=9 time=2.834s mode=CONTINUE
+[g4p-extern] QM=24 MM=869 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00943622156478 Eh cycles=10 time=3.038s mode=CONTINUE
+[g4p-extern] QM=24 MM=871 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01560300238191 Eh cycles=10 time=3.033s mode=CONTINUE
+[g4p-extern] QM=24 MM=872 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01411575450868 Eh cycles=9 time=2.821s mode=CONTINUE
+[g4p-extern] QM=24 MM=872 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01457158035362 Eh cycles=10 time=2.984s mode=CONTINUE
+[g4p-extern] QM=24 MM=874 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01445142828379 Eh cycles=9 time=2.809s mode=CONTINUE
+[g4p-extern] QM=24 MM=872 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01476445883281 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=872 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01602250239591 Eh cycles=10 time=3.023s mode=CONTINUE
+[g4p-extern] QM=24 MM=873 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01204283813001 Eh cycles=10 time=3.022s mode=CONTINUE
+[g4p-extern] QM=24 MM=875 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00777359765675 Eh cycles=10 time=3.051s mode=CONTINUE
+[g4p-extern] QM=24 MM=876 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00782789333914 Eh cycles=9 time=2.829s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01371976097641 Eh cycles=10 time=2.996s mode=CONTINUE
+[g4p-extern] QM=24 MM=877 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01117239601308 Eh cycles=10 time=2.988s mode=CONTINUE
+[g4p-extern] QM=24 MM=877 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00609865740364 Eh cycles=10 time=3.015s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00550902754435 Eh cycles=10 time=2.983s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00672221128639 Eh cycles=10 time=3.012s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00859169566741 Eh cycles=10 time=3.023s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01011590436178 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00844914439460 Eh cycles=10 time=2.996s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01002293441718 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=877 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00876269927096 Eh cycles=10 time=2.996s mode=CONTINUE
+[g4p-extern] QM=24 MM=874 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01642846499351 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=871 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01430369830030 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=873 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01340818800713 Eh cycles=10 time=3.031s mode=CONTINUE
+[g4p-extern] QM=24 MM=873 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01318045540302 Eh cycles=10 time=3.055s mode=CONTINUE
+[g4p-extern] QM=24 MM=873 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01509453452593 Eh cycles=10 time=3.002s mode=CONTINUE
+[g4p-extern] QM=24 MM=875 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01562349250503 Eh cycles=10 time=3.011s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01629679403209 Eh cycles=10 time=3.006s mode=CONTINUE
+[g4p-extern] QM=24 MM=877 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01205857400885 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01033173649489 Eh cycles=10 time=3.006s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00666865444600 Eh cycles=10 time=2.953s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00764104102552 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00585995493157 Eh cycles=10 time=2.973s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00647846384049 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01015752413321 Eh cycles=10 time=2.963s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00944897118507 Eh cycles=10 time=2.957s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01029514854611 Eh cycles=10 time=2.965s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01488886548680 Eh cycles=10 time=3.002s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01893239033245 Eh cycles=10 time=2.982s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02726020545845 Eh cycles=10 time=2.982s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02623677119209 Eh cycles=10 time=3.025s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02900958516523 Eh cycles=10 time=3.011s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03087483772765 Eh cycles=10 time=3.009s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03360192587456 Eh cycles=10 time=3.044s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02378112379927 Eh cycles=10 time=3.011s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01670996827465 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01513565393282 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01684274539150 Eh cycles=9 time=2.842s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02030795710164 Eh cycles=9 time=2.843s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02111479641155 Eh cycles=10 time=3.034s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01383765243361 Eh cycles=10 time=3.025s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01458077223026 Eh cycles=9 time=2.843s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01877606032997 Eh cycles=9 time=2.889s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02795490387905 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02734991659588 Eh cycles=10 time=3.008s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02602746774812 Eh cycles=10 time=3.032s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02496707348996 Eh cycles=10 time=3.049s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02591297531524 Eh cycles=9 time=2.854s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02793207555521 Eh cycles=10 time=3.020s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02460801369011 Eh cycles=10 time=3.015s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02013739132144 Eh cycles=10 time=3.020s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01369264429843 Eh cycles=9 time=2.862s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01080440069620 Eh cycles=10 time=3.053s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01182152008562 Eh cycles=10 time=3.017s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01119757994240 Eh cycles=10 time=3.011s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01025276638370 Eh cycles=10 time=3.030s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01133997891657 Eh cycles=9 time=2.788s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01290444440372 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01126281237362 Eh cycles=9 time=2.843s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01247541831515 Eh cycles=9 time=2.827s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01238044863237 Eh cycles=9 time=2.827s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01115242847322 Eh cycles=9 time=2.825s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00792436527786 Eh cycles=9 time=2.807s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00244555485608 Eh cycles=10 time=2.963s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00072934919262 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00657446785783 Eh cycles=10 time=2.955s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00893759743383 Eh cycles=9 time=2.822s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01124749456699 Eh cycles=9 time=2.814s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01482066781534 Eh cycles=10 time=3.016s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01308947599159 Eh cycles=9 time=2.811s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01348200251209 Eh cycles=9 time=2.840s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01623674520033 Eh cycles=9 time=2.910s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01691146188659 Eh cycles=9 time=2.818s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01859388901630 Eh cycles=10 time=3.005s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01659251458796 Eh cycles=9 time=2.822s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01926192406017 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01783828196460 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01845337782061 Eh cycles=10 time=3.026s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01973006957758 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02134175892627 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02280151592231 Eh cycles=10 time=2.982s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02182714295259 Eh cycles=10 time=3.027s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02161194272037 Eh cycles=10 time=3.008s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02586138528250 Eh cycles=10 time=2.989s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02801247263915 Eh cycles=10 time=2.955s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02748920930105 Eh cycles=10 time=2.954s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02348418105453 Eh cycles=10 time=2.986s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02700567060810 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02746237711199 Eh cycles=9 time=2.792s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03128014182141 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02922620167988 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02910426280550 Eh cycles=10 time=2.997s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02745389583527 Eh cycles=9 time=2.833s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02919062440333 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03290805920585 Eh cycles=10 time=3.009s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03383200035694 Eh cycles=10 time=3.009s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03104964960107 Eh cycles=10 time=2.995s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02433690765963 Eh cycles=10 time=3.015s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02301331760123 Eh cycles=9 time=2.859s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02029000886648 Eh cycles=9 time=2.840s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02074759510970 Eh cycles=9 time=2.859s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01842031992510 Eh cycles=9 time=2.823s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01730606518095 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01945272608270 Eh cycles=9 time=2.819s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02254481784098 Eh cycles=9 time=2.821s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01906846699922 Eh cycles=10 time=2.996s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01747216561159 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01645074812188 Eh cycles=10 time=3.001s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00450722685287 Eh cycles=10 time=2.995s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99942518719399 Eh cycles=10 time=3.008s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99402340242239 Eh cycles=10 time=3.021s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99540240504371 Eh cycles=10 time=2.970s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99023609436836 Eh cycles=10 time=3.036s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99206655096862 Eh cycles=10 time=2.982s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98690636931508 Eh cycles=10 time=3.032s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98691508954164 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98932135258735 Eh cycles=10 time=2.966s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99173333918793 Eh cycles=10 time=2.979s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99332102874405 Eh cycles=10 time=2.996s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99467875771234 Eh cycles=10 time=3.050s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99912729694881 Eh cycles=10 time=3.053s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00611689368407 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00792627219857 Eh cycles=9 time=2.812s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00416896826948 Eh cycles=9 time=2.825s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00619328508492 Eh cycles=9 time=2.821s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00514476967089 Eh cycles=9 time=2.822s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00593510658916 Eh cycles=9 time=2.857s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00585492587265 Eh cycles=9 time=2.828s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99766418267257 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99398230327938 Eh cycles=9 time=2.844s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99609838163724 Eh cycles=9 time=2.807s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99970308143270 Eh cycles=9 time=2.802s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00129726433454 Eh cycles=9 time=2.829s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00569187985514 Eh cycles=9 time=2.790s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01007440782348 Eh cycles=9 time=2.789s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01041145245438 Eh cycles=9 time=2.798s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00994666452038 Eh cycles=10 time=2.944s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00827079299393 Eh cycles=9 time=2.765s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00743096008500 Eh cycles=9 time=2.814s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00843607236766 Eh cycles=9 time=2.911s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00488795044510 Eh cycles=10 time=2.974s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99953222511738 Eh cycles=10 time=2.998s mode=CONTINUE
+[g4p-extern] QM=24 MM=879 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99325050454797 Eh cycles=9 time=2.788s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99480330378356 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99562254410296 Eh cycles=10 time=2.971s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99572436505161 Eh cycles=10 time=2.982s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99385315640438 Eh cycles=10 time=3.015s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99137197832783 Eh cycles=10 time=3.019s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99164366282923 Eh cycles=10 time=3.063s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98921293847479 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99240336333821 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99483270408132 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99646325278059 Eh cycles=10 time=3.023s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99844387615485 Eh cycles=10 time=3.082s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00371888865493 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00954637490509 Eh cycles=9 time=2.845s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01193318487981 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01600882948617 Eh cycles=9 time=2.827s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01246145490893 Eh cycles=10 time=3.033s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00175081155942 Eh cycles=10 time=2.991s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99802720523485 Eh cycles=10 time=2.973s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99565665977684 Eh cycles=10 time=2.973s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99173853285424 Eh cycles=10 time=3.063s mode=CONTINUE
+[g4p-extern] QM=24 MM=878 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98784349786183 Eh cycles=9 time=2.813s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98492964434888 Eh cycles=9 time=2.878s mode=CONTINUE
+[g4p-extern] QM=24 MM=881 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98748207949370 Eh cycles=9 time=2.916s mode=CONTINUE
+[g4p-extern] QM=24 MM=880 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99773577759345 Eh cycles=10 time=2.944s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99993964928512 Eh cycles=10 time=3.026s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00144525278108 Eh cycles=10 time=3.005s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00137949575549 Eh cycles=9 time=2.901s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99109147639467 Eh cycles=9 time=2.851s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99171097032070 Eh cycles=9 time=2.936s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99177269276515 Eh cycles=9 time=2.852s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98990528929244 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98825303702256 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98593726668832 Eh cycles=10 time=2.966s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98271078574487 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98172476453237 Eh cycles=10 time=2.938s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97934833636748 Eh cycles=10 time=2.942s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97739262009804 Eh cycles=10 time=2.941s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97652055401068 Eh cycles=10 time=2.947s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97767133111381 Eh cycles=10 time=2.979s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97555516228692 Eh cycles=10 time=2.986s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98045643283308 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98572791138861 Eh cycles=10 time=2.999s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98658093752101 Eh cycles=10 time=2.980s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99134556442743 Eh cycles=10 time=3.026s mode=CONTINUE
+[g4p-extern] QM=24 MM=882 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99653489393222 Eh cycles=10 time=3.013s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99452145836813 Eh cycles=9 time=2.826s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99270868998042 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99056512694835 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98927761680932 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98911926390997 Eh cycles=9 time=2.828s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98939739466812 Eh cycles=9 time=2.806s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98801611744261 Eh cycles=9 time=2.822s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99146763284443 Eh cycles=10 time=2.991s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99518845085481 Eh cycles=10 time=2.961s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99261262252287 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99157077926748 Eh cycles=9 time=2.779s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99270084919976 Eh cycles=9 time=2.790s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99479156097220 Eh cycles=9 time=2.793s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99570226590902 Eh cycles=9 time=2.785s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99332484412798 Eh cycles=9 time=2.776s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99051149025843 Eh cycles=9 time=2.811s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98565286282053 Eh cycles=9 time=2.824s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97752232849200 Eh cycles=10 time=3.081s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97280332748630 Eh cycles=10 time=3.008s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97078129699435 Eh cycles=10 time=2.948s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97173061479464 Eh cycles=10 time=2.983s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97734656055752 Eh cycles=10 time=2.998s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98143837317480 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98229948244034 Eh cycles=10 time=2.995s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97543504291809 Eh cycles=9 time=2.781s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97573760820728 Eh cycles=10 time=2.970s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97626978075186 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98027674331718 Eh cycles=10 time=2.964s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98761359773141 Eh cycles=10 time=2.946s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98874650310006 Eh cycles=10 time=2.944s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98704709119272 Eh cycles=10 time=2.931s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98915659826332 Eh cycles=9 time=2.784s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98951004925550 Eh cycles=9 time=2.767s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98909826392696 Eh cycles=9 time=2.809s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98605842800578 Eh cycles=10 time=2.981s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98373129520496 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98105469318364 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97687079271770 Eh cycles=9 time=2.803s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97526548057692 Eh cycles=9 time=2.816s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97777802204121 Eh cycles=10 time=2.976s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97904957560013 Eh cycles=10 time=2.980s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98067030820448 Eh cycles=10 time=2.980s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98179283685306 Eh cycles=10 time=2.994s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98683057130222 Eh cycles=10 time=2.996s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98932433476352 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99055773489420 Eh cycles=9 time=2.853s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99120249088628 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99193079870793 Eh cycles=9 time=2.784s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98894672438632 Eh cycles=9 time=2.769s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98821575393765 Eh cycles=9 time=2.761s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98807609125481 Eh cycles=10 time=2.953s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98699716817589 Eh cycles=9 time=2.762s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98503783434842 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98704240518623 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99008176405619 Eh cycles=9 time=2.798s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99541831284887 Eh cycles=9 time=2.785s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99570568796037 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99445401645971 Eh cycles=9 time=2.754s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99496289726153 Eh cycles=9 time=2.776s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99110150344575 Eh cycles=9 time=2.773s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99410223234918 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99340018794635 Eh cycles=9 time=2.829s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99189026684712 Eh cycles=9 time=2.780s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98700162987745 Eh cycles=9 time=2.777s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98628726843162 Eh cycles=9 time=2.841s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98880729560983 Eh cycles=9 time=2.783s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99170375720053 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98931847084282 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98640656968985 Eh cycles=10 time=2.961s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98794382207348 Eh cycles=9 time=2.780s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99242777799452 Eh cycles=9 time=2.812s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99367387496341 Eh cycles=9 time=2.797s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99339414131464 Eh cycles=10 time=3.002s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99014913406040 Eh cycles=10 time=2.933s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98668080588709 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98525734467955 Eh cycles=9 time=2.795s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98285585283452 Eh cycles=9 time=2.835s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98501135857418 Eh cycles=10 time=2.963s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98589054250613 Eh cycles=10 time=2.976s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98370607446896 Eh cycles=10 time=2.987s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98338409527514 Eh cycles=10 time=2.961s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98549350981614 Eh cycles=9 time=2.811s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98609632759883 Eh cycles=9 time=2.840s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98769594934447 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98831544695918 Eh cycles=9 time=2.787s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98771510397978 Eh cycles=9 time=2.803s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98598845029528 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98578028558973 Eh cycles=9 time=2.794s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98504732237313 Eh cycles=9 time=2.802s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98466681803677 Eh cycles=9 time=2.786s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98355022218789 Eh cycles=9 time=2.803s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.97971779968600 Eh cycles=9 time=2.825s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98963326221042 Eh cycles=10 time=2.995s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98955511283839 Eh cycles=9 time=2.762s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98922604744507 Eh cycles=9 time=2.803s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98815658379465 Eh cycles=9 time=2.761s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98862988932035 Eh cycles=9 time=2.774s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98525313183700 Eh cycles=9 time=2.747s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98649325459633 Eh cycles=9 time=2.758s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98866173725355 Eh cycles=9 time=2.745s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99035799086801 Eh cycles=9 time=2.768s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99361563625632 Eh cycles=9 time=2.776s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99271430971123 Eh cycles=9 time=2.850s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99015713410995 Eh cycles=9 time=2.785s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98587634282978 Eh cycles=10 time=2.961s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98373547851224 Eh cycles=10 time=2.951s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98292061390441 Eh cycles=10 time=2.950s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98286993928275 Eh cycles=10 time=2.948s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98132450151638 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98277092655746 Eh cycles=10 time=2.981s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98579813076992 Eh cycles=10 time=2.961s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98739587204204 Eh cycles=9 time=2.814s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98855387044546 Eh cycles=9 time=2.781s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98857386925192 Eh cycles=9 time=2.818s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98843412796396 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.98955005974403 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99360013014586 Eh cycles=9 time=2.829s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99615596649699 Eh cycles=10 time=3.000s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00031784433304 Eh cycles=10 time=2.965s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00365598157521 Eh cycles=9 time=2.871s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00754364960244 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01124845843560 Eh cycles=10 time=3.065s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01212670484074 Eh cycles=9 time=2.767s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01418217071193 Eh cycles=9 time=2.762s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01089047235064 Eh cycles=9 time=2.764s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00922655641114 Eh cycles=9 time=2.764s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00966729562140 Eh cycles=9 time=2.760s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01002766059662 Eh cycles=9 time=2.773s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00743272156296 Eh cycles=9 time=2.751s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00810466118128 Eh cycles=9 time=2.777s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00525852597855 Eh cycles=9 time=2.765s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00622930408611 Eh cycles=9 time=2.843s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00921021912040 Eh cycles=9 time=2.797s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01127164333434 Eh cycles=9 time=2.781s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01220991864341 Eh cycles=9 time=2.844s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01537289037424 Eh cycles=9 time=2.790s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02165014709453 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03025454858937 Eh cycles=9 time=2.816s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02933618534917 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03255138245686 Eh cycles=9 time=2.802s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02756419488890 Eh cycles=9 time=2.918s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02348318805491 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01837677773938 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01633193162161 Eh cycles=9 time=2.811s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01309926696058 Eh cycles=10 time=2.984s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01194500586723 Eh cycles=9 time=2.811s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01246940741316 Eh cycles=9 time=2.855s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01548598113391 Eh cycles=9 time=2.814s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01792419247352 Eh cycles=9 time=2.844s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01359296236376 Eh cycles=10 time=3.076s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01706940409940 Eh cycles=9 time=2.816s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01856120692503 Eh cycles=10 time=2.953s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01739145118927 Eh cycles=10 time=3.010s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01710941522424 Eh cycles=10 time=2.975s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01218032499241 Eh cycles=9 time=2.784s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01216312045369 Eh cycles=10 time=2.958s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01228929208116 Eh cycles=10 time=2.979s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00698259553087 Eh cycles=10 time=2.940s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00494958952004 Eh cycles=10 time=2.956s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00432844562761 Eh cycles=9 time=2.868s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00425384205380 Eh cycles=9 time=2.776s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00360768458779 Eh cycles=10 time=2.956s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00044732523361 Eh cycles=10 time=2.948s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00644292149991 Eh cycles=9 time=2.787s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00830399999450 Eh cycles=9 time=2.777s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00940002589732 Eh cycles=9 time=2.846s mode=CONTINUE
+[g4p-extern] QM=24 MM=903 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00904343446473 Eh cycles=9 time=2.790s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00763426471974 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00836123111367 Eh cycles=9 time=2.837s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01073852496472 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01250460158440 Eh cycles=9 time=2.827s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01404044666697 Eh cycles=9 time=2.847s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00981938061386 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=906 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00960889894361 Eh cycles=9 time=2.814s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01037075791089 Eh cycles=9 time=2.823s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01321254661195 Eh cycles=9 time=2.816s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01654485672202 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01617067109055 Eh cycles=9 time=2.806s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01349050111321 Eh cycles=9 time=2.878s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00978771990640 Eh cycles=9 time=2.786s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01006854558921 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01114299451740 Eh cycles=9 time=2.802s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00943373523921 Eh cycles=9 time=2.792s mode=CONTINUE
+[g4p-extern] QM=24 MM=901 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00534205619772 Eh cycles=9 time=2.794s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00302409112066 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01224915946580 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01630372993498 Eh cycles=9 time=2.823s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01621575458273 Eh cycles=9 time=2.834s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01091147251407 Eh cycles=9 time=2.893s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00962719706376 Eh cycles=9 time=2.798s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01105916911604 Eh cycles=9 time=2.818s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01501204349665 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01957768744137 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01935917004437 Eh cycles=9 time=2.850s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02157072636328 Eh cycles=9 time=2.819s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01932872434634 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=906 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01858074237498 Eh cycles=9 time=2.809s mode=CONTINUE
+[g4p-extern] QM=24 MM=906 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02195042121957 Eh cycles=9 time=2.819s mode=CONTINUE
+[g4p-extern] QM=24 MM=907 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01913787128615 Eh cycles=9 time=2.779s mode=CONTINUE
+[g4p-extern] QM=24 MM=907 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01791348553422 Eh cycles=9 time=2.765s mode=CONTINUE
+[g4p-extern] QM=24 MM=909 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01277755832200 Eh cycles=9 time=2.772s mode=CONTINUE
+[g4p-extern] QM=24 MM=907 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00833907959293 Eh cycles=9 time=2.763s mode=CONTINUE
+[g4p-extern] QM=24 MM=907 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00582821582350 Eh cycles=9 time=2.765s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00338927228529 Eh cycles=9 time=2.825s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00382694317989 Eh cycles=9 time=2.766s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00245895602131 Eh cycles=9 time=2.750s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-685.99939843045161 Eh cycles=9 time=2.779s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00052736670273 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=904 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00689325948701 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=906 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00603354769976 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=905 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00305354167006 Eh cycles=10 time=2.964s mode=CONTINUE
+[g4p-extern] QM=24 MM=902 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00149138066206 Eh cycles=10 time=2.954s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00210098144373 Eh cycles=9 time=2.777s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00131999582641 Eh cycles=9 time=2.826s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00624699490731 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00594643662475 Eh cycles=9 time=2.834s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00476138870749 Eh cycles=9 time=2.855s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00180854771418 Eh cycles=9 time=2.798s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00434666468539 Eh cycles=9 time=2.813s mode=CONTINUE
+[g4p-extern] QM=24 MM=900 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00852085004624 Eh cycles=10 time=2.994s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00888130400574 Eh cycles=10 time=3.011s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00930393235535 Eh cycles=9 time=2.811s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01256603755269 Eh cycles=9 time=2.813s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01522877783486 Eh cycles=9 time=2.834s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01341414251397 Eh cycles=10 time=3.013s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01390635906932 Eh cycles=9 time=2.843s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01657422568962 Eh cycles=9 time=2.883s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01440735391554 Eh cycles=9 time=2.833s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01119955427794 Eh cycles=9 time=2.809s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00687674580058 Eh cycles=9 time=2.838s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01054824329447 Eh cycles=9 time=2.781s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01441090551907 Eh cycles=10 time=2.970s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01978807333751 Eh cycles=9 time=2.776s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02068573675547 Eh cycles=9 time=2.773s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02148766207972 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02355023787209 Eh cycles=10 time=3.051s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01834410544177 Eh cycles=10 time=2.949s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01602418509947 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01267857509959 Eh cycles=9 time=2.794s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01160201985465 Eh cycles=9 time=2.787s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01148724851691 Eh cycles=9 time=2.784s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01384694794081 Eh cycles=9 time=2.836s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01648434411959 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01658924430956 Eh cycles=10 time=2.966s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01432868869369 Eh cycles=9 time=2.821s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01546047932084 Eh cycles=9 time=2.886s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02142168193029 Eh cycles=9 time=2.820s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02667845522956 Eh cycles=9 time=2.891s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02945715253793 Eh cycles=10 time=2.969s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02758331980351 Eh cycles=10 time=2.958s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02994817931381 Eh cycles=10 time=2.970s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02386498872181 Eh cycles=10 time=2.963s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01978192869626 Eh cycles=10 time=2.966s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01899895069209 Eh cycles=10 time=3.004s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01504793120660 Eh cycles=9 time=2.778s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01172914320387 Eh cycles=9 time=2.816s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00656706247264 Eh cycles=10 time=2.962s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00181043134819 Eh cycles=10 time=2.948s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00318046026837 Eh cycles=10 time=2.953s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00527818862690 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00779434686331 Eh cycles=9 time=2.808s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00816870058588 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01551271451683 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01484281300395 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01603952797211 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01784370321673 Eh cycles=10 time=2.991s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01709969198328 Eh cycles=10 time=2.977s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01879831776694 Eh cycles=10 time=2.970s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01676307952857 Eh cycles=10 time=2.979s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01560196748733 Eh cycles=10 time=2.955s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01955943122061 Eh cycles=10 time=2.985s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01947457577648 Eh cycles=10 time=3.014s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01418574920183 Eh cycles=10 time=2.953s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00684371151613 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00481129822924 Eh cycles=9 time=2.772s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00747479197139 Eh cycles=9 time=2.772s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00935779161500 Eh cycles=9 time=2.771s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00822126159471 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00994916859793 Eh cycles=9 time=2.779s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01063896592700 Eh cycles=9 time=2.778s mode=CONTINUE
+[g4p-extern] QM=24 MM=897 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01257727289521 Eh cycles=10 time=2.934s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01468210205098 Eh cycles=10 time=2.934s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01591913697405 Eh cycles=10 time=2.954s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01560026483196 Eh cycles=10 time=2.935s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01487511604410 Eh cycles=10 time=2.997s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01597583011403 Eh cycles=10 time=2.928s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01599247616969 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01670785990700 Eh cycles=9 time=2.778s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02102235531811 Eh cycles=9 time=2.792s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02193038162272 Eh cycles=9 time=2.807s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02082806237001 Eh cycles=9 time=2.832s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01740822236843 Eh cycles=9 time=2.798s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01549738439144 Eh cycles=9 time=2.816s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01683581487532 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01897692487000 Eh cycles=9 time=2.794s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01814498686326 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02090281624862 Eh cycles=9 time=2.855s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02174813875240 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02202001756098 Eh cycles=9 time=2.789s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02411115691552 Eh cycles=9 time=2.822s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02858939236307 Eh cycles=9 time=2.837s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02921458085098 Eh cycles=9 time=2.809s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03100985517779 Eh cycles=9 time=2.846s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03356917711415 Eh cycles=9 time=2.870s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03216118285388 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03095331473457 Eh cycles=9 time=2.825s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02762682076457 Eh cycles=9 time=2.797s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02539401267256 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02247971470945 Eh cycles=9 time=2.805s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01720836734330 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01646142322545 Eh cycles=9 time=2.785s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02004250520781 Eh cycles=9 time=2.785s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02411667632293 Eh cycles=9 time=2.792s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01649520604872 Eh cycles=9 time=2.842s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01093011009539 Eh cycles=9 time=2.795s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01200133468683 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01899974648120 Eh cycles=9 time=2.828s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01898451017689 Eh cycles=9 time=2.781s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02012062407471 Eh cycles=9 time=2.783s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02658204953173 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03317331105666 Eh cycles=9 time=2.824s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03846379732840 Eh cycles=9 time=2.830s mode=CONTINUE
+[g4p-extern] QM=24 MM=883 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03523060180794 Eh cycles=9 time=2.848s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03137574984783 Eh cycles=9 time=2.873s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02637921022460 Eh cycles=9 time=2.821s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02356811335517 Eh cycles=10 time=2.988s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02125191810012 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01944983094052 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01819340414806 Eh cycles=9 time=2.842s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02277906209895 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02353624337024 Eh cycles=9 time=2.825s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02702051894278 Eh cycles=9 time=2.798s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02562442418264 Eh cycles=9 time=2.838s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02342674830822 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02078539298907 Eh cycles=9 time=2.817s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02302239313258 Eh cycles=10 time=2.941s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02344317128723 Eh cycles=9 time=2.773s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02243877088733 Eh cycles=10 time=2.946s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01947709786464 Eh cycles=10 time=2.960s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02060617522488 Eh cycles=10 time=2.943s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02337037463258 Eh cycles=9 time=2.818s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02787538209009 Eh cycles=10 time=2.970s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02681052784089 Eh cycles=10 time=2.974s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02707279177969 Eh cycles=10 time=2.952s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02237247703135 Eh cycles=9 time=2.770s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02196615580806 Eh cycles=10 time=2.954s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02305680824577 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02132754943591 Eh cycles=10 time=2.962s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02035129074420 Eh cycles=10 time=2.933s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02345538049258 Eh cycles=9 time=2.772s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02495882014341 Eh cycles=9 time=2.774s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02353221800479 Eh cycles=9 time=2.787s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02098747040895 Eh cycles=10 time=2.976s mode=CONTINUE
+[g4p-extern] QM=24 MM=896 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02086847099554 Eh cycles=9 time=2.795s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02486017851493 Eh cycles=9 time=2.787s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02656507347365 Eh cycles=9 time=2.799s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02693571497821 Eh cycles=9 time=2.795s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02719230905984 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02878638264281 Eh cycles=9 time=2.835s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03080826285077 Eh cycles=9 time=2.824s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03133294432030 Eh cycles=9 time=2.795s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02609148156091 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02759017687424 Eh cycles=9 time=2.804s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02839571752440 Eh cycles=9 time=2.788s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02934341161813 Eh cycles=9 time=2.803s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02798215183157 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02122230713144 Eh cycles=9 time=2.783s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02151148967368 Eh cycles=9 time=2.777s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02154539155561 Eh cycles=9 time=2.801s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02331249013946 Eh cycles=9 time=2.784s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02109602508347 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02070850737675 Eh cycles=9 time=2.796s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02338128160591 Eh cycles=9 time=2.859s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02804676080484 Eh cycles=10 time=2.975s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02887396238373 Eh cycles=9 time=2.792s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02850777190315 Eh cycles=10 time=2.977s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02479451700060 Eh cycles=10 time=2.964s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01928651440539 Eh cycles=10 time=2.971s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01888107080640 Eh cycles=9 time=2.794s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01864646083436 Eh cycles=9 time=2.792s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01309625392651 Eh cycles=10 time=2.955s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01234060114723 Eh cycles=10 time=2.960s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01277513327796 Eh cycles=9 time=2.808s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01282478887947 Eh cycles=9 time=2.798s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01312251371667 Eh cycles=9 time=2.802s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01438621886052 Eh cycles=9 time=2.795s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01217606344517 Eh cycles=9 time=2.826s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00763114007771 Eh cycles=9 time=2.785s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00788708987557 Eh cycles=9 time=2.783s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00867381791443 Eh cycles=9 time=2.819s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01322004756594 Eh cycles=10 time=3.029s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01496684732604 Eh cycles=10 time=2.939s mode=CONTINUE
+[g4p-extern] QM=24 MM=893 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01149244221540 Eh cycles=9 time=2.792s mode=CONTINUE
+[g4p-extern] QM=24 MM=892 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00910354925873 Eh cycles=9 time=2.773s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01260233772280 Eh cycles=9 time=2.797s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01137443853008 Eh cycles=9 time=2.775s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01079754367254 Eh cycles=10 time=2.939s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00982212871736 Eh cycles=10 time=2.967s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00890883053762 Eh cycles=9 time=2.775s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01229107927838 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01609574739223 Eh cycles=10 time=2.956s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01906672799669 Eh cycles=10 time=2.998s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01750831426671 Eh cycles=9 time=2.797s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01534984203727 Eh cycles=10 time=2.969s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01570391581708 Eh cycles=10 time=2.994s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01748206469688 Eh cycles=10 time=3.005s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02004711246559 Eh cycles=10 time=3.010s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01789078408967 Eh cycles=10 time=3.000s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01896995783500 Eh cycles=9 time=2.826s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02102555850479 Eh cycles=9 time=2.841s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02481312301325 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02768384172384 Eh cycles=10 time=2.980s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02561345809056 Eh cycles=10 time=2.988s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03151112327896 Eh cycles=10 time=2.992s mode=CONTINUE
+[g4p-extern] QM=24 MM=895 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03099804846772 Eh cycles=10 time=2.968s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02987678012869 Eh cycles=10 time=2.962s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02926655288786 Eh cycles=10 time=3.003s mode=CONTINUE
+[g4p-extern] QM=24 MM=898 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03355418851777 Eh cycles=10 time=2.950s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03139207147547 Eh cycles=10 time=2.953s mode=CONTINUE
+[g4p-extern] QM=24 MM=899 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03332165275549 Eh cycles=10 time=2.941s mode=CONTINUE
+[g4p-extern] QM=24 MM=894 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03126198894643 Eh cycles=10 time=2.958s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.03037323155979 Eh cycles=9 time=2.783s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02847261834313 Eh cycles=9 time=2.759s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02588318492451 Eh cycles=9 time=2.771s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02385763837538 Eh cycles=9 time=2.790s mode=CONTINUE
+[g4p-extern] QM=24 MM=891 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02275442923928 Eh cycles=9 time=2.791s mode=CONTINUE
+[g4p-extern] QM=24 MM=890 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.02081350111700 Eh cycles=9 time=2.821s mode=CONTINUE
+[g4p-extern] QM=24 MM=889 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01911129715540 Eh cycles=9 time=2.779s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01286516804157 Eh cycles=9 time=2.893s mode=CONTINUE
+[g4p-extern] QM=24 MM=887 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.01265567187545 Eh cycles=9 time=2.810s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00849707859618 Eh cycles=9 time=2.800s mode=CONTINUE
+[g4p-extern] QM=24 MM=884 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00824244351440 Eh cycles=9 time=2.815s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00556349809176 Eh cycles=9 time=2.827s mode=CONTINUE
+[g4p-extern] QM=24 MM=885 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00204290443867 Eh cycles=9 time=2.850s mode=CONTINUE
+[g4p-extern] QM=24 MM=886 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00416554915284 Eh cycles=9 time=2.842s mode=CONTINUE
+[g4p-extern] QM=24 MM=888 charge=0 mult=1 pbe/DEF2-SVP -> 127.0.0.1:37214
+[g4p-extern] E=-686.00178612504328 Eh cycles=9 time=2.842s mode=CONTINUE

@@ -1,0 +1,21 @@
+Changes relative to the supplied SAFE-DM-REUSE package
+=====================================================
+
+NO physical simulation parameter was changed.
+NO second SCF or gradient was added.
+NO density-reuse logic was changed.
+
+Instrumentation only:
+1. Fine-grained CUDA-synchronized timings inside GPU4PySCFEngine.compute().
+2. Explicit timing of device->host gradient transfer.
+3. Timing of request NPZ/JSON and result JSON writes.
+4. Timing of server thread/orchestration and socket transport.
+5. Complete per-call EXTERN wrapper lifetime via a shell launcher.
+6. Client timing of Python imports, input parsing, TCP operations and polling.
+7. One-second nvidia-smi utilization/memory sampling.
+8. Automatic cross-layer accounting and nMM-change analysis.
+
+Code-inspection finding:
+The current engine rebuilds mol/mf/density_fit/GPU/QMMM objects every request;
+only previous_dm is persistent. Therefore a stale reused DF auxmol is not the
+current risk, but object reconstruction is a performance hypothesis to test.

@@ -1,0 +1,82 @@
+{
+  "benchmark": "GH125 NVT1000 safe previous-density reuse",
+  "qm_evaluations": 1001,
+  "scf_converged": 1001,
+  "all_gradient": true,
+  "ps_day": 19.315,
+  "modes": {
+    "NEW_CONDITION": 1,
+    "CONTINUE": 1000
+  },
+  "density_guess_counts": {
+    "cold": 1,
+    "previous_dm": 1000
+  },
+  "fallback_count": 0,
+  "n_mm_change_count": 736,
+  "reuse_across_n_mm_change_count": 736,
+  "n_mm_min": 869,
+  "n_mm_max": 909,
+  "median_scf_cycles": 9.0,
+  "median_scf_s": 2.0129836089909077,
+  "median_compute_total_s": 2.8665750310756266,
+  "p95_compute_total_s": 3.0359240230172873,
+  "median_cycles_when_n_mm_changed": 9.0,
+  "median_cycles_when_n_mm_unchanged": 9.0,
+  "median_scf_s_when_n_mm_changed": 2.015387613326311,
+  "median_scf_s_when_n_mm_unchanged": 2.0078115214128047,
+  "gpu_free_mb_first": 22959.875,
+  "gpu_free_mb_last": 22473.875,
+  "cupy_pool_mb_first": 211.03515625,
+  "cupy_pool_mb_last": 690.09765625,
+  "sander_bomb": false,
+  "nan_in_mdout": false,
+  "puckering": {
+    "fields": [
+      "time",
+      "puck.phi",
+      "puck.theta",
+      "puck.amplitude"
+    ],
+    "rows": 1001,
+    "finite": true,
+    "first": [
+      0.0,
+      5.484718,
+      1.590531,
+      0.624866
+    ],
+    "last": [
+      0.999,
+      5.298371,
+      1.63705,
+      0.537338
+    ],
+    "time_start_ps": 0.0,
+    "time_end_ps": 0.999
+  },
+  "reaction_distances": {
+    "fields": [
+      "time",
+      "d_ASN219_OD1_ROH426_HO1",
+      "d_0MA427_C1_WAT482_O",
+      "d_GLU392_OE1_WAT482_H1"
+    ],
+    "rows": 1001,
+    "finite": true,
+    "first": [
+      0.0,
+      1.620392,
+      3.50898,
+      1.512957
+    ],
+    "last": [
+      0.999,
+      1.589147,
+      3.614333,
+      1.823131
+    ],
+    "time_start_ps": 0.0,
+    "time_end_ps": 0.999
+  }
+}

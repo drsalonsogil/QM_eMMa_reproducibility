@@ -1,0 +1,3 @@
+CuPy visible device 0: NVIDIA H200 NVL MIG 3g.71gb
+compute capability: 9 0
+totalGlobalMem: 74893492224

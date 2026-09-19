@@ -1,0 +1,31 @@
+# Heavy trajectories
+*.nc
+*.mdcrd
+*.dcd
+*.xtc
+*.trr
+
+# Bundled result archives
+*.tar.gz
+*.tgz
+
+# Python/cache/runtime
+__pycache__/
+*.pyc
+bridge/
+*.fifo
+
+# QM_eMMa/AMBER transient wrapper files
+tc_job.*
+old.tc_job.*
+ptchrg.xyz
+inpfile.xyz
+kk.pdb
+
+# Large duplicate per-request JSON streams/checkpoints
+engine_metrics.json
+engine_metrics_checkpoint.json
+engine_metrics_checkpoint.csv
+
+# Scheduler scratch
+slurm-*.out

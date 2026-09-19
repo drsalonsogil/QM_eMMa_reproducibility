@@ -1,0 +1,28 @@
+Relative to the validated GH125 OPTIMIZED_SAFE production setup:
+
+UNCHANGED PHYSICS / MD:
+- topology and starting restart
+- 1000 x 1 fs NVT at 300 K
+- Langevin gamma_ln=2.0 and fixed ig=71277
+- no SHAKE in the QM region
+- qmcut=10 A, qmmm_int=1, qm_ewald=0
+- PBE/def2-SVP and density fitting
+- previous converged density reuse with cold fallback
+- persistent daemon/FIFO EXTERN transport
+- observational PLUMED CV definitions
+
+A reference branch:
+- conv_tol=1e-10
+- PySCF grid level=3
+
+D candidate branch:
+- conv_tol=1e-9
+- PySCF grid level=2
+
+NEW ANALYSIS ONLY:
+- paired wall/per-request performance statistics
+- thermodynamic block-bootstrap summaries
+- PLUMED puckering/reactive-distance distribution comparisons
+- early-time paired CV divergence diagnostics
+- cpptraj C-alpha and QM-region RMSD comparisons
+- automatic hard gate + supportive similarity screen

@@ -1,0 +1,7 @@
+parm /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/GH125_alpha_mannose_tip3p_oct.prmtop
+trajin /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/A/GH125_A.rst7
+trajin /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/D/GH125_D.rst7
+reference /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/A/GH125_A.rst7
+rms FINAL_QM :426-427 reference out /home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_AD_DEFAULT_GATE_v1/AD_COMPARE_762146/structural/FINAL_QM_A_vs_D.dat mass
+run
+quit

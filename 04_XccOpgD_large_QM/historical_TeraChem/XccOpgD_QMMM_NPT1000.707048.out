@@ -1,0 +1,202 @@
+{
+  "status": "PASS",
+  "natom": 126588,
+  "restart_has_velocities_and_box": true,
+  "box": [
+    116.4939232,
+    116.4939232,
+    116.4939232,
+    109.471219,
+    109.471219,
+    109.471219
+  ],
+  "max_plumed_atom_index": 17613,
+  "failures": []
+}
+=== XccOpgD GPU4PySCF NPT1000 ===
+Start: XccOpgD.prod.rst (coordinates + velocities + box)
+NPT 300 K / 1 bar; 1000 x 1 fs = 1 ps; no SHAKE
+QM cutoff: 12.0 A; link atoms historically: 8
+Dispersion: none
+GPU 0: NVIDIA GeForce RTX 3090 (UUID: GPU-5377f045-7ba7-b45a-7e8d-d37d2719385a)
+GPU 1: NVIDIA GeForce RTX 3090 (UUID: GPU-1ac912af-ebb6-1104-d853-8044c025df8f)
+GPU 2: NVIDIA GeForce RTX 3090 (UUID: GPU-19d06d85-6552-594a-4b2a-337905b4091f)
+GPU 3: NVIDIA GeForce RTX 3090 (UUID: GPU-c2c78ce6-1738-90a5-30ad-29553f39fbc1)
+GPU 4: NVIDIA GeForce RTX 3090 (UUID: GPU-3db60642-ad8a-06a0-d108-935217115c05)
+GPU 5: NVIDIA GeForce RTX 3090 (UUID: GPU-945ccc96-f760-ce6b-f333-110c67ee8a9b)
+GPU 6: NVIDIA GeForce RTX 3090 (UUID: GPU-ad320433-ac78-adfb-dcbf-879efc500e59)
+GPU 7: NVIDIA GeForce RTX 3090 (UUID: GPU-de30abc1-14af-de63-5d56-41073fbfdf39)
+GPU 8: NVIDIA GeForce RTX 3090 (UUID: GPU-e622428c-8c3c-6bc7-7424-feb41634ccb0)
+GPU 9: NVIDIA GeForce RTX 3090 (UUID: GPU-88a9c58f-8948-922d-96e3-3547ecedc5bf)
+PLUMED: PLUMED is starting
+PLUMED: Version: 2.8.0 (git: Unknown) compiled on May 23 2022 at 17:46:17
+PLUMED: Please cite these papers when using PLUMED [1][2]
+PLUMED: For further information see the PLUMED web page at http://www.plumed.org
+PLUMED: Root: /software/PLUMED_2.8.0/lib/plumed
+PLUMED: For installed feature, see /software/PLUMED_2.8.0/lib/plumed/src/config/config.txt
+PLUMED: Molecular dynamics engine: amber
+PLUMED: Precision of reals: 8
+PLUMED: Running over 1 node
+PLUMED: Number of threads: 1
+PLUMED: Cache line size: 512
+PLUMED: Number of atoms: 126588
+PLUMED: File suffix: 
+PLUMED: FILE: plumed.dat
+PLUMED: Action UNITS
+PLUMED:   with label @0
+PLUMED:   length: A = 0.1 nm
+PLUMED:   energy: kcal/mol = 4.184 kj/mol
+PLUMED:   time: ps
+PLUMED:   charge: e
+PLUMED:   mass: amu
+PLUMED:   using physical units
+PLUMED:   inside PLUMED, Boltzmann constant is 0.0019872
+PLUMED: Action COM
+PLUMED:   with label com1
+PLUMED:   serial associated to this virtual atom is 126589
+PLUMED:   of atoms:
+PLUMED:  13367 13368
+PLUMED:   mass weighted
+PLUMED:   broken molecules will be rebuilt assuming atoms are in the proper order
+PLUMED: Action DISTANCE
+PLUMED:   with label dx
+PLUMED:   between atoms 126589 13369
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label dx1
+PLUMED:   between atoms 13367 13369
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label dx2
+PLUMED:   between atoms 13368 13369
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d2
+PLUMED:   between atoms 13369 15922
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d3
+PLUMED:   between atoms 15922 15923
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d4
+PLUMED:   between atoms 15923 16246
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d5
+PLUMED:   between atoms 16246 16247
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d6
+PLUMED:   between atoms 16247 17611
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d71
+PLUMED:   between atoms 17611 17612
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d72
+PLUMED:   between atoms 17611 17613
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d81
+PLUMED:   between atoms 17612 17209
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d82
+PLUMED:   between atoms 17613 17209
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d91
+PLUMED:   between atoms 17209 17210
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d92
+PLUMED:   between atoms 17209 17211
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d101
+PLUMED:   between atoms 17210 15935
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d102
+PLUMED:   between atoms 17211 15935
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label d11
+PLUMED:   between atoms 15935 15936
+PLUMED:   using periodic boundary conditions
+PLUMED: Action COM
+PLUMED:   with label com2
+PLUMED:   serial associated to this virtual atom is 126590
+PLUMED:   of atoms:
+PLUMED:  11968 11969
+PLUMED:   mass weighted
+PLUMED:   broken molecules will be rebuilt assuming atoms are in the proper order
+PLUMED: Action DISTANCE
+PLUMED:   with label dy
+PLUMED:   between atoms 15936 126590
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label dy1
+PLUMED:   between atoms 15936 11968
+PLUMED:   using periodic boundary conditions
+PLUMED: Action DISTANCE
+PLUMED:   with label dy2
+PLUMED:   between atoms 15936 11969
+PLUMED:   using periodic boundary conditions
+PLUMED: Action PUCKERING
+PLUMED:   with label puck
+PLUMED:   between atoms 15925 15923 15941 15937 15933 15926
+PLUMED:   added component to this action:  puck.qx 
+PLUMED:   added component to this action:  puck.qy 
+PLUMED:   added component to this action:  puck.qz 
+PLUMED:   added component to this action:  puck.phi 
+PLUMED:   added component to this action:  puck.theta 
+PLUMED:   added component to this action:  puck.amplitude 
+PLUMED:   Bibliography [3]
+PLUMED: Action COMBINE
+PLUMED:   with label cv1
+PLUMED:   with arguments dx d2
+PLUMED:   with coefficients: 1.000000 -1.000000
+PLUMED:   with parameters: 0.000000 0.000000
+PLUMED:   and powers: 1.000000 1.000000
+PLUMED: Action COMBINE
+PLUMED:   with label cv2
+PLUMED:   with arguments d3 d4
+PLUMED:   with coefficients: 1.000000 -1.000000
+PLUMED:   with parameters: 0.000000 0.000000
+PLUMED:   and powers: 1.000000 1.000000
+PLUMED: Action COMBINE
+PLUMED:   with label cv3
+PLUMED:   with arguments d5 dy
+PLUMED:   with coefficients: 1.000000 -1.000000
+PLUMED:   with parameters: 0.000000 0.000000
+PLUMED:   and powers: 1.000000 1.000000
+PLUMED: Action PRINT
+PLUMED:   with label @27
+PLUMED:   with stride 1
+PLUMED:   with arguments dx dx1 dx2 d2 d3 d4 d5 d6 d71 d72 d81 d82 d91 d92 d101 d102 d11 dy dy1 dy2
+PLUMED:   on file REACTION
+PLUMED:   with format  %f
+PLUMED: Action PRINT
+PLUMED:   with label @28
+PLUMED:   with stride 1
+PLUMED:   with arguments puck.phi puck.theta puck.amplitude
+PLUMED:   on file PUCK
+PLUMED:   with format  %f
+PLUMED: Action PRINT
+PLUMED:   with label @29
+PLUMED:   with stride 1
+PLUMED:   with arguments cv1 cv2 cv3
+PLUMED:   on file META
+PLUMED:   with format  %f
+PLUMED: END FILE: plumed.dat
+PLUMED: Timestep: 0.001000
+PLUMED: KbT: 0.596158
+PLUMED: Relevant bibliography:
+PLUMED:   [1] The PLUMED consortium, Nat. Methods 16, 670 (2019)
+PLUMED:   [2] Tribello, Bonomi, Branduardi, Camilloni, and Bussi, Comput. Phys. Commun. 185, 604 (2014)
+PLUMED:   [3] Cremer and Pople, J. Am. Chem. Soc. 97, 1354 (1975)
+PLUMED: Please read and cite where appropriate!
+PLUMED: Finished setup

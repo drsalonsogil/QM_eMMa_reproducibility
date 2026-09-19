@@ -1,0 +1,3 @@
+ERROR: Unknown option --version
++++ Loading the PLUMED kernel runtime +++
++++ PLUMED_KERNEL="/software/PLUMED_2.8.0/lib/libplumedKernel.so" +++

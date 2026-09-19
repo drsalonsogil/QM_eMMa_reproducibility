@@ -1,0 +1,13 @@
+GH125 A-vs-D paired default-gate study
+
+The production MD/QM-MM inputs in this package were copied byte-for-byte from
+the validated GH125 OPTIMIZED_SAFE setup:
+  GH125_M2_frame0.rst7
+  GH125_alpha_mannose_tip3p_oct.prmtop
+  GH125_QMMM_NVT1000_AD.in (renamed copy of GH125_QMMM_NVT1000_DMREUSE_SAFE.in)
+  plumed.dat
+
+A and D both start directly from GH125_M2_frame0.rst7 and use the same mdin.
+The only intended A/D differences are daemon environment variables:
+  A: G4P_CONV_TOL=1e-10, G4P_GRID_LEVEL=3
+  D: G4P_CONV_TOL=1e-9,  G4P_GRID_LEVEL=2

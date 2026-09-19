@@ -1,0 +1,6 @@
+{
+  "pid": 1753257,
+  "request_fifo": "/home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_NVT1000_OPTIMIZED_SAFE_v3/bridge_QMMM_NVT1000_OPT_731226/request.fifo",
+  "done_fifo": "/home/santi/tests_QMMM/gpu4pyscf_GH125_QMMM_NVT1000_OPTIMIZED_SAFE_v3/bridge_QMMM_NVT1000_OPT_731226/done.fifo",
+  "mode": "persistent_direct_fifo"
+}

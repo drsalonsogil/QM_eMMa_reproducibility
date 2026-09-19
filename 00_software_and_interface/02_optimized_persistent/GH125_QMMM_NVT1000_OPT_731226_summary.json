@@ -1,0 +1,85 @@
+{
+  "benchmark": "GH125 NVT1000 OPTIMIZED_SAFE_v3",
+  "qm_evaluations": 1001,
+  "ps_day": 21.699,
+  "measured_sander_wall_s": 3982.100554,
+  "settings": {
+    "use_df": "1",
+    "dm_predictor": "previous",
+    "diis_space": "",
+    "sync_timing": "0"
+  },
+  "fallback_count": 0,
+  "n_mm_change_count": 736,
+  "n_mm_min": 869,
+  "n_mm_max": 909,
+  "median_scf_cycles": 9.0,
+  "median_compute_total_s": 2.917769460938871,
+  "p95_compute_total_s": 3.341504903975874,
+  "median_daemon_request_total_s": 2.954840263351798,
+  "median_parse_input_s": 0.04645939776673913,
+  "median_molecule_update_s": 9.246915578842163e-05,
+  "median_mf_setup_s": 0.0027601737529039383,
+  "median_scf_s": 2.0904713720083237,
+  "median_qm_grad_s": 0.7675805347971618,
+  "median_mm_grad_s": 0.0595669480971992,
+  "median_d2h_s": 1.8402934074401855e-06,
+  "median_format_output_s": 0.0021397569216787815,
+  "median_cycles_when_n_mm_changed": 9.0,
+  "median_cycles_when_n_mm_unchanged": 9.0,
+  "median_compute_when_n_mm_changed": 2.9185877435375005,
+  "median_compute_when_n_mm_unchanged": 2.911070829955861,
+  "sander_bomb": false,
+  "nan_in_mdout": false,
+  "puckering": {
+    "fields": [
+      "time",
+      "puck.phi",
+      "puck.theta",
+      "puck.amplitude"
+    ],
+    "rows": 1001,
+    "finite": true,
+    "first": [
+      0.0,
+      5.484718,
+      1.590531,
+      0.624866
+    ],
+    "last": [
+      0.999,
+      5.29837,
+      1.63705,
+      0.537338
+    ],
+    "time_start_ps": 0.0,
+    "time_end_ps": 0.999
+  },
+  "reaction_distances": {
+    "fields": [
+      "time",
+      "d_ASN219_OD1_ROH426_HO1",
+      "d_0MA427_C1_WAT482_O",
+      "d_GLU392_OE1_WAT482_H1"
+    ],
+    "rows": 1001,
+    "finite": true,
+    "first": [
+      0.0,
+      1.620392,
+      3.50898,
+      1.512957
+    ],
+    "last": [
+      0.999,
+      1.589147,
+      3.614332,
+      1.823133
+    ],
+    "time_start_ps": 0.0,
+    "time_end_ps": 0.999
+  },
+  "wall_s_per_qm_eval": 3.9781224315684316,
+  "wall_ps_day_from_timer": 21.718788570802122,
+  "outside_daemon_per_eval_s": 0.9830867383301312
+}

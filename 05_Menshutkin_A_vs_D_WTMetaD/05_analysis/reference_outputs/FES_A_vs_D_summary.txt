@@ -1,0 +1,6 @@
+A vs D FES comparison
+=====================
+A minimum: xi=2.3555 A, F=0.0001 kcal/mol
+D minimum: xi=3.4550 A, F=0.0003 kcal/mol
+RMS(D-A) on common grid: 3.0992 kcal/mol
+max|D-A| on common grid: 6.7250 kcal/mol

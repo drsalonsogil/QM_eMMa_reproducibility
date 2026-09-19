@@ -1,0 +1,63 @@
+GH125 A vs D paired NVT1000 default gate
+================================================================================
+A: conv_tol=1e-10, grid=3   |   D: conv_tol=1e-9, grid=2
+Same GH125_M2_frame0.rst7, same mdin, same Langevin seed ig=71277.
+
+PERFORMANCE
+--------------------------------------------------------------------------------
+A wall: 3564.383 s; 24.264 ps/day; median compute 2.8218 s; median cycles 9.0
+D wall: 2898.178 s; 29.842 ps/day; median compute 2.2417 s; median cycles 9.0
+Wall-clock speedup D vs A: 1.2299x  (22.99% throughput gain)
+
+THERMODYNAMICS
+--------------------------------------------------------------------------------
+TEMP       A mean=296.856  D mean=296.854  D-A=-0.00247525  block95CI=[-0.0148515,0.0122772]  centered-W1=0.0146544
+Etot       A mean=-505544  D mean=-505546  D-A=-1.4165  block95CI=[-2.96286,-0.270275]  centered-W1=1.99309
+EKtot      A mean=33900.1  D mean=33899.8  D-A=-0.274429  block95CI=[-1.67299,1.3856]  centered-W1=1.64074
+EPtot      A mean=-539433  D mean=-539434  D-A=-1.13784  block95CI=[-3.84709,0.745123]  centered-W1=2.6869
+EXTERNESCF A mean=-426210  D mean=-426210  D-A=0.264105  block95CI=[-0.0921279,0.686758]  centered-W1=0.521409
+
+PLUMED / REACTIVE-GEOMETRY DIAGNOSTICS
+--------------------------------------------------------------------------------
+puck.phi                         circular mean diff=0.0028897; rotated-W1=0.003073; first100 angular RMSE=4.4069e-05
+puck.theta                       W1=0.0022387; SMD=-0.02964; first100 RMSE=2.4275e-05; corr(first100)=0.9999999913649977
+puck.amplitude                   W1=0.00055224; SMD=-0.000336; first100 RMSE=2.8507e-05; corr(first100)=0.9999999499772676
+d_ASN219_OD1_ROH426_HO1          W1=0.0014009; SMD=-0.006197; first100 RMSE=9.7732e-05; corr(first100)=0.9999994799816969
+d_0MA427_C1_WAT482_O             W1=0.0031341; SMD=0.007663; first100 RMSE=4.8898e-05; corr(first100)=0.9999994481099993
+d_GLU392_OE1_WAT482_H1           W1=0.0011164; SMD=-0.001828; first100 RMSE=1.2608e-05; corr(first100)=0.9999999981350398
+
+STRUCTURE
+--------------------------------------------------------------------------------
+CA RMSD-to-start: A mean=0.3622 A; D mean=0.3622 A; D-A=-0.0000 A; final A-vs-D=0.0092 A
+QM RMSD-to-start: A mean=0.2546 A; D mean=0.2545 A; D-A=-0.0000 A; final A-vs-D=0.0207 A
+
+GATES
+--------------------------------------------------------------------------------
+HARD  True   prior_same_frame_force_gate_D_md_tight
+HARD  True   A_completed_1000
+HARD  True   D_completed_1000
+HARD  True   A_no_nan_or_bomb
+HARD  True   D_no_nan_or_bomb
+HARD  True   D_wall_speedup_ge_1p05
+HARD  True   D_fallback_rate_le_1pct
+HARD  True   mean_temperatures_285_315K
+HARD  True   mean_temperature_difference_le_5K
+SCREEN True   puck.phi
+SCREEN True   puck.theta
+SCREEN True   puck.amplitude
+SCREEN True   d_ASN219_OD1_ROH426_HO1
+SCREEN True   d_0MA427_C1_WAT482_O
+SCREEN True   d_GLU392_OE1_WAT482_H1
+SCREEN True   CA_rmsd_mean_difference_le_0p3A
+SCREEN True   QM_rmsd_mean_difference_le_0p3A
+
+HARD GATE PASS: True
+SUPPORTIVE SCREEN PASS: True
+RECOMMENDATION: PROMOTE_D_AS_GH125_DEFAULT_WITH_A_RETAINED_AS_REFERENCE_FALLBACK
+
+NOTES
+--------------------------------------------------------------------------------
+- A and D start from the same coordinate restart, use the same positive Langevin seed, and use identical MD/QM-MM inputs except conv_tol/grid_level.
+- Because A and D use slightly different forces, deterministic trajectory separation is expected; late-time frame-by-frame coordinate equality is not a valid requirement.
+- The same-frame A-E replay is the primary force/energy-accuracy test. This paired MD test asks whether D remains stable, faster, and statistically consistent in thermodynamic/CV/structural observables.
+- The supportive similarity thresholds are screening heuristics, not universal physical laws. A failure there should trigger a longer or replicated validation rather than automatic rejection.

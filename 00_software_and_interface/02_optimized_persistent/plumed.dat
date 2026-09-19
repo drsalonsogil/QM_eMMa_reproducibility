@@ -1,0 +1,28 @@
+UNITS LENGTH=A ENERGY=kcal/mol TIME=ps
+
+# ============================================================
+# Puckering of alpha-mannose 0MA ring
+# Order: O5-C1-C2-C3-C4-C5
+# ============================================================
+
+puck: PUCKERING ATOMS=6867,6852,6854,6856,6858,6860
+
+# ============================================================
+# Distances of interest
+# ============================================================
+
+# ASN219:OD1 ... ROH426:HO1
+d_ASN219_OD1_ROH426_HO1: DISTANCE ATOMS=3556,6850
+
+# 0MA427:C1 ... WAT482:O
+d_0MA427_C1_WAT482_O: DISTANCE ATOMS=6852,6998
+
+# GLU392:OE1 ... WAT482:H1
+d_GLU392_OE1_WAT482_H1: DISTANCE ATOMS=6292,6999
+
+# ============================================================
+# Production output: every MD step, no bias
+# ============================================================
+
+PRINT ARG=puck.phi,puck.theta,puck.amplitude STRIDE=1 FILE=PUCK_QMMM_NVT1000_DMREUSE
+PRINT ARG=d_ASN219_OD1_ROH426_HO1,d_0MA427_C1_WAT482_O,d_GLU392_OE1_WAT482_H1 STRIDE=1 FILE=REACTION_QMMM_NVT1000_DMREUSE

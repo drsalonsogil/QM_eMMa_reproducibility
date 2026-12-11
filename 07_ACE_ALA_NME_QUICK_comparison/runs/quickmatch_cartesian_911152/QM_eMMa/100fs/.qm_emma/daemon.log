@@ -1,0 +1,3 @@
+QM_EMMA_DAEMON_READY pid=1907212 version=0.1.0
+QM_EMMA_STEP      1 nQM=  22 nMM=  823 dMM=None cycles=14 compute=5.359s request=5.367s
+QM_EMMA_DAEMON_STOPPED requests=2

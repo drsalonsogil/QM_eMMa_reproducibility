@@ -1,0 +1,21 @@
+# Reproducibility v2 — publication gate
+
+- [ ] Exact tag / Git commit of `drsalonsogil/QM_eMMa` recorded for every run.
+- [ ] AmberTools version, GPU4PySCF/PySCF/CUDA environment and SANDER binary provenance captured.
+- [ ] Both GPU devices recorded by model/UUID/MIG partition, plus CPU/memory/SLURM allocation.
+- [ ] Original GH125 topology and common coordinate/velocity restart hashes verified.
+- [ ] All QM0...QM4 masks, residue IDs, QM charges, link atoms and H-bond/interaction criteria documented.
+- [ ] Original sugar-only QM core independently verified to contain no QM/MM covalent cuts.
+- [ ] All five model sizes have completed 20-step smoke tests on both GPU configurations.
+- [ ] All 10 1-ps unbiased trajectories completed, validated with 1000 steps and no unrecovered SCF failures.
+- [ ] Raw `metrics.csv`, full AMBER output, daemon logs and environment captures archived.
+- [ ] Per-stage mean ± SD measured after same warm-up fraction; record fallback fraction and SCF cycles.
+- [ ] Full SANDER walltime and ps/day reported separately from daemon request timings.
+- [ ] Breakdowns do not sum totals and their subcomponents twice; residual timing terms labelled honestly.
+- [ ] Two GPU scaling figures and explanatory table regenerated directly from released data.
+- [ ] v1 Menshutkin `05_Menshutkin_A_vs_D_WTMetaD` dataset copied unchanged, old v1 remains accessible.
+- [ ] v2 alanine φ/ψ convergence tests and NVE/force tests added before claims are revised.
+- [ ] Updated 01–02 GH125 numerical, dynamic and all methods SI archived.
+- [ ] `FILE_INVENTORY.tsv` and `SHA256SUMS.txt` regenerated after all file changes and verified with `sha256sum -c`.
+- [ ] Point-by-point reviewer responses cite new figure/table/SI locations.
+- [ ] v2 release linked from revised Data Availability Statement; avoid claims about unpublished or unexecuted results.

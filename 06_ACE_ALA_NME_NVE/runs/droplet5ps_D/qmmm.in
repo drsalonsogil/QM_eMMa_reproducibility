@@ -1,0 +1,15 @@
+Ace-Ala-Nme isolated water droplet: NVE electrostatic QM/MM, 5 ps
+&cntrl
+ imin=0, irest=1, ntx=5, nstlim=10000, dt=0.0005,
+ ntb=0, ntp=0, ntt=0, gamma_ln=0.0, nscm=0,
+ cut=50.0, ntc=1, ntf=1,
+ ifqnt=1, ntpr=10, ntwx=0, ntwr=10000, ioutfm=1,
+/
+&qmmm
+ qmmask=':1-3', qmcharge=0, spin=1,
+ qm_theory='EXTERN', qmmm_int=1, qmcut=50.0, qm_ewald=0,
+ qmshake=0,
+/
+&tc
+ method='pbe', basis='def2-svp',
+/

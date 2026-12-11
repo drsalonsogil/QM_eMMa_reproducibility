@@ -1,0 +1,17 @@
+QM_eMMa vs QUICK matched-geometry force probe | ACE-ALA-NME PBE/def2-SVP | engine QM_eMMa
+&cntrl
+ imin=0, irest=0, ntx=1, nstlim=1, dt=0.000001,
+ ntb=1, ntp=0, ntt=0, gamma_ln=0.0, temp0=300.0, ig=14783,
+ cut=10.0, ntc=1, ntf=1,
+ ifqnt=1, ntpr=1, ntwx=1, ntwr=1, ioutfm=1,
+ tempi=0.0,
+ ntwf=1,
+/
+&qmmm
+ qmmask=':1-3', qmcharge=0, spin=1,
+ qm_theory='EXTERN', qmmm_int=1, qmcut=10.0, qm_ewald=0,
+ qmshake=0,
+/
+&tc
+ method='pbe', basis='def2-svp',
+/

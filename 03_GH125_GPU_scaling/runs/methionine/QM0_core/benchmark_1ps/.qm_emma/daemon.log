@@ -1,0 +1,13 @@
+QM_EMMA_DAEMON_READY pid=4163534 version=0.1.0
+QM_EMMA_STEP      1 nQM=  24 nMM=  899 dMM=None cycles=13 compute=6.026s request=6.035s
+QM_EMMA_STEP    100 nQM=  24 nMM=  893 dMM=4 cycles=9 compute=2.264s request=2.273s
+QM_EMMA_STEP    200 nQM=  24 nMM=  903 dMM=3 cycles=8 compute=2.113s request=2.121s
+QM_EMMA_STEP    300 nQM=  24 nMM=  883 dMM=-3 cycles=9 compute=2.304s request=2.313s
+QM_EMMA_STEP    400 nQM=  24 nMM=  885 dMM=1 cycles=9 compute=2.281s request=2.290s
+QM_EMMA_STEP    500 nQM=  24 nMM=  902 dMM=3 cycles=9 compute=2.273s request=2.282s
+QM_EMMA_STEP    600 nQM=  24 nMM=  905 dMM=-2 cycles=8 compute=2.147s request=2.155s
+QM_EMMA_STEP    700 nQM=  24 nMM=  893 dMM=2 cycles=9 compute=2.286s request=2.302s
+QM_EMMA_STEP    800 nQM=  24 nMM=  895 dMM=-1 cycles=8 compute=2.133s request=2.142s
+QM_EMMA_STEP    900 nQM=  24 nMM=  875 dMM=-1 cycles=8 compute=2.176s request=2.185s
+QM_EMMA_STEP   1000 nQM=  24 nMM=  891 dMM=0 cycles=8 compute=2.154s request=2.164s
+QM_EMMA_DAEMON_STOPPED requests=1000

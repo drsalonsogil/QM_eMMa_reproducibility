@@ -1,0 +1,19 @@
+
+ NSTEP =    10000   TIME(PS) =    1060.505  TEMP(K) =   324.34  PRESS =     0.0
+ Etot   =   -312703.4667  EKtot   =      1204.6171  EPtot      =   -313908.0838
+ BOND   =       654.1862  ANGLE   =         0.0000  DIHED      =         0.0000
+ 1-4 NB =         0.0000  1-4 EEL =         0.0000  VDWAALS    =       710.4368
+ EELEC  =     -4690.0767  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -310582.6300
+
+| Final Performance Info:
+| -----------------------------------------------------
+| Average timings for last      10 steps:
+|     Elapsed(s) =      21.05 Per Step(ms) =    2105.33
+|         ps/day =     20.519   seconds/ps =    4210.66
+|
+| Average timings for all steps:
+|     Elapsed(s) =   19337.96 Per Step(ms) =    1933.80
+|         ps/day =     22.339   seconds/ps =    3867.59
+| -----------------------------------------------------
+

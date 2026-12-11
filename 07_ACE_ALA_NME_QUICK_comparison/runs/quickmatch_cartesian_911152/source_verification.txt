@@ -1,0 +1,18 @@
+Engine source: /home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/QM_eMMa_cartesian_test/qm_emma/engine.py
+    def _prepare_mol(self, qm_coords):
+        coords = np.asarray(qm_coords, dtype=float)
+        t0 = time.perf_counter()
+        if self.mol is None:
+            self.mol = gto.M(
+                atom=[(s, xyz) for s, xyz in zip(self.symbols, coords)],
+                basis=self.basis,
+                cart=True,
+                charge=self.charge,
+                spin=self.spin,
+                unit="Angstrom",
+                verbose=self.verbose,
+            )
+        else:
+            self.mol.set_geom_(coords, unit="Angstrom", inplace=True)
+        return self.mol, time.perf_counter() - t0
+

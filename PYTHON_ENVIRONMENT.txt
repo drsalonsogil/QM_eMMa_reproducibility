@@ -1,4 +1,0 @@
-Python 3.12.13
-numpy 2.2.6
-pandas 3.0.6
-matplotlib 3.11.2

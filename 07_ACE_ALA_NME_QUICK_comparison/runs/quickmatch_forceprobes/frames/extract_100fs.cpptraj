@@ -1,0 +1,4 @@
+parm /home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/aa.prmtop
+trajin /home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/bench100fs_D/trajectory.nc 10 10 1
+trajout /home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/quickmatch_forceprobes/frames/frame_100fs.rst7 restart single
+run

@@ -1,0 +1,223 @@
+{
+  "model": "QM3_127",
+  "core_residues": [
+    426,
+    427
+  ],
+  "protein_sidechains": [
+    {
+      "index": 219,
+      "name": "ASN",
+      "sphere": 1,
+      "nearest_core_A": 2.531
+    },
+    {
+      "index": 64,
+      "name": "ASP",
+      "sphere": 1,
+      "nearest_core_A": 2.541
+    },
+    {
+      "index": 349,
+      "name": "HID",
+      "sphere": 1,
+      "nearest_core_A": 2.778
+    },
+    {
+      "index": 54,
+      "name": "THR",
+      "sphere": 1,
+      "nearest_core_A": 2.891
+    },
+    {
+      "index": 301,
+      "name": "ASN",
+      "sphere": 1,
+      "nearest_core_A": 2.947
+    },
+    {
+      "index": 404,
+      "name": "ARG",
+      "sphere": 1,
+      "nearest_core_A": 3.047
+    },
+    {
+      "index": 63,
+      "name": "ARG",
+      "sphere": 1,
+      "nearest_core_A": 3.096
+    },
+    {
+      "index": 61,
+      "name": "TRP",
+      "sphere": 1,
+      "nearest_core_A": 3.376
+    }
+  ],
+  "qm_mask": "@854-861,947-964,990-1007,1014-1019,3552-3559,4828-4835,5606-5616,6468-6485,6850-6873",
+  "qmcharge_assumed_formal": 1,
+  "n_real_qm_atoms": 119,
+  "n_link_atoms_predicted": 8,
+  "n_electronic_centers_predicted": 127,
+  "qm_atom_indices_1based": [
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    947,
+    948,
+    949,
+    950,
+    951,
+    952,
+    953,
+    954,
+    955,
+    956,
+    957,
+    958,
+    959,
+    960,
+    961,
+    962,
+    963,
+    964,
+    990,
+    991,
+    992,
+    993,
+    994,
+    995,
+    996,
+    997,
+    998,
+    999,
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1014,
+    1015,
+    1016,
+    1017,
+    1018,
+    1019,
+    3552,
+    3553,
+    3554,
+    3555,
+    3556,
+    3557,
+    3558,
+    3559,
+    4828,
+    4829,
+    4830,
+    4831,
+    4832,
+    4833,
+    4834,
+    4835,
+    5606,
+    5607,
+    5608,
+    5609,
+    5610,
+    5611,
+    5612,
+    5613,
+    5614,
+    5615,
+    5616,
+    6468,
+    6469,
+    6470,
+    6471,
+    6472,
+    6473,
+    6474,
+    6475,
+    6476,
+    6477,
+    6478,
+    6479,
+    6480,
+    6481,
+    6482,
+    6483,
+    6484,
+    6485,
+    6850,
+    6851,
+    6852,
+    6853,
+    6854,
+    6855,
+    6856,
+    6857,
+    6858,
+    6859,
+    6860,
+    6861,
+    6862,
+    6863,
+    6864,
+    6865,
+    6866,
+    6867,
+    6868,
+    6869,
+    6870,
+    6871,
+    6872,
+    6873
+  ],
+  "qm_mm_cut_bonds_1based": [
+    {
+      "qm": 854,
+      "mm": 852
+    },
+    {
+      "qm": 947,
+      "mm": 945
+    },
+    {
+      "qm": 990,
+      "mm": 988
+    },
+    {
+      "qm": 1014,
+      "mm": 1012
+    },
+    {
+      "qm": 3552,
+      "mm": 3550
+    },
+    {
+      "qm": 4828,
+      "mm": 4826
+    },
+    {
+      "qm": 5606,
+      "mm": 5604
+    },
+    {
+      "qm": 6468,
+      "mm": 6466
+    }
+  ],
+  "selected_residue_count": 8,
+  "first_sphere_cutoff_A": 4.0,
+  "second_sphere_cutoff_A": 4.0,
+  "topology_sha256": "8e06b27d364e2d4973be57ac219d1618c88ca49c57c3e061feaab3cbc2b78814",
+  "restart_sha256": "16e24abbecd266825bb5099afab54826f5787977eee468c0b72c3555925dd9d8",
+  "status": "REVIEW_REQUIRED: validate chemistry, qmmask, formal charge, link atom and embedding before 1ps production"
+}

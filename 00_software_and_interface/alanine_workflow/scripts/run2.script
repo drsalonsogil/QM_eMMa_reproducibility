@@ -1,0 +1,154 @@
+#!/usr/bin/env bash
+# ACE-ALA-NME: 100->200 ps QM/MM WT-MetaD continuation.
+# BF 10 -> 15 (dimensionless); HEIGHT=0.40 kcal/mol; LENGTH=A, TIME=ps.
+# Copy this file to <AA-project>/scripts/ and execute with bash.
+# Does not touch old simulation outputs and does not run MD on login nodes.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
+cd "$ROOT"
+
+OLD="runs/metad100_kcal_D"
+NEW="runs/metad100to200_bf15_D"
+NEW_IN="qmmm/02_metad_100ps_bf15_kcal.in"
+NEW_PLUMED="plumed_bf15_kcal.dat"
+
+for f in \
+  aa.prmtop classical/box_validated.ok \
+  "$OLD/qmmm.in" "$OLD/plumed.dat" "$OLD/end.rst7" \
+  "$OLD/HILLS" "$OLD/walltime.json" \
+  submit_gpu.slurm scripts/run_qmmm.sh; do
+  [[ -s "$f" ]] || { echo "ERROR: Missing/empty file: $f" >&2; exit 2; }
+done
+[[ ! -e "$NEW" ]] || { echo "ERROR: $NEW already exists; won't overwrite." >&2; exit 2; }
+[[ ! -e "$NEW_IN" && ! -e "$NEW_PLUMED" ]] || {
+  echo "ERROR: New inputs already exist; won't overwrite: $NEW_IN or $NEW_PLUMED" >&2; exit 2;
+}
+command -v sbatch >/dev/null || { echo 'ERROR: sbatch not found' >&2; exit 2; }
+grep -q 'PREVIOUS_HILLS' scripts/run_qmmm.sh || {
+  echo 'ERROR: run_qmmm.sh lacks PREVIOUS_HILLS support' >&2; exit 2;
+}
+grep -q "sed -i '1i RESTART' plumed.dat" scripts/run_qmmm.sh || {
+  echo 'ERROR: run_qmmm.sh does not insert PLUMED RESTART' >&2; exit 2;
+}
+
+
+# Keep PLUMED's UNITS directive before RESTART (important for kcal/mol inputs).
+# The old launcher inserted RESTART on line one; this small, safe patch makes it
+# insert RESTART immediately after UNITS, while retaining the legacy fallback.
+python3 - <<'PY_PATCH'
+from pathlib import Path
+p = Path('scripts/run_qmmm.sh')
+s = p.read_text()
+old = "    sed -i '1i RESTART' plumed.dat\n"
+new = (
+    "    if grep -Eq '^[[:space:]]*UNITS[[:space:]]' plumed.dat; then\n"
+    "      sed -i '/^[[:space:]]*UNITS[[:space:]]/a RESTART' plumed.dat\n"
+    "    else\n"
+    "      sed -i '1i RESTART' plumed.dat\n"
+    "    fi\n"
+)
+if old in s:
+    p.write_text(s.replace(old, new, 1))
+    print('[OK] Runner puts RESTART after UNITS')
+elif new in s:
+    print('[OK] Runner already puts RESTART after UNITS')
+else:
+    raise SystemExit('ERROR: runner RESTART directive has unexpected format')
+PY_PATCH
+bash -n scripts/run_qmmm.sh
+
+python3 - "$OLD/HILLS" "$OLD/plumed.dat" "$OLD/qmmm.in" "$NEW_PLUMED" "$NEW_IN" <<'PY'
+import math
+import re
+import sys
+from pathlib import Path
+
+old_hills, old_plumed, old_in, new_plumed, new_in = map(Path, sys.argv[1:])
+
+# Validate actual HILLS, including format, extent and BF from the finished 100 ps.
+fields = None
+first = last = None
+n = 0
+biasf = set()
+with old_hills.open() as f:
+    for line in f:
+        line = line.strip()
+        if line.startswith('#! FIELDS '):
+            fields = line.split()[2:]
+            continue
+        if not line or line.startswith('#'):
+            continue
+        if fields is None:
+            raise SystemExit('ERROR: HILLS lacks PLUMED FIELDS header')
+        parts = line.split()
+        if len(parts) != len(fields):
+            raise SystemExit(f'ERROR: malformed HILLS record #{n+1}')
+        row = dict(zip(fields, map(float, parts)))
+        if not all(math.isfinite(x) for x in row.values()):
+            raise SystemExit(f'ERROR: NaN/Inf in HILLS record #{n+1}')
+        if not {'time','phi','psi','height','biasf'} <= row.keys():
+            raise SystemExit('ERROR: missing expected HILLS columns')
+        if last is not None and row['time'] <= last:
+            raise SystemExit('ERROR: HILLS time is not strictly increasing')
+        first = row['time'] if first is None else first
+        last = row['time']
+        biasf.add(row['biasf'])
+        n += 1
+if not (950 <= n <= 1100 and first is not None and 99.0 <= last <= 101.0):
+    raise SystemExit(f'ERROR: Expected completed 100 ps HILLS; got {n} hills, t_last={last}')
+if biasf != {10.0}:
+    raise SystemExit(f'ERROR: Expected BF=10 HILLS, found {sorted(biasf)}')
+
+# Copy the *actual* executed AMBER input, not a possibly outdated template.
+md = old_in.read_text()
+for key, value in (('nstlim','100000'), ('dt','0.001'),
+                   ('irest','1'), ('ntx','5'), ('plumed','1')):
+    if not re.search(r'\b'+key+r'\s*=\s*'+re.escape(value)+r'(?![\d.])', md, flags=re.I):
+        raise SystemExit(f'ERROR: expected {key}={value} in actual first-run qmmm.in')
+
+# Copy the actual executed PLUMED input and switch BF, keeping explicit units.
+p = old_plumed.read_text()
+active = [line.strip() for line in p.splitlines()
+          if line.strip() and not line.lstrip().startswith('#')]
+if not active or active[0] != 'UNITS LENGTH=A ENERGY=kcal/mol TIME=ps':
+    raise SystemExit('ERROR: first active PLUMED line must specify A, kcal/mol and ps')
+if any(re.match(r'^RESTART\b', line) for line in active):
+    raise SystemExit('ERROR: original PLUMED file already has RESTART; inspect before proceeding')
+metad = [(i, s) for i, s in enumerate(p.splitlines())
+         if re.search(r'\bMETAD\b', s) and not s.lstrip().startswith('#')]
+if len(metad) != 1:
+    raise SystemExit('ERROR: expected exactly one METAD action')
+idx, line = metad[0]
+for token in ('ARG=phi,psi', 'HEIGHT=0.40', 'SIGMA=0.15,0.15',
+              'PACE=100', 'TEMP=300', 'FILE=HILLS'):
+    if token not in line:
+        raise SystemExit(f'ERROR: METAD parameter differs: {token}')
+newline, count = re.subn(r'\bBIASFACTOR\s*=\s*10(?:\.0+)?\b', 'BIASFACTOR=15', line)
+if count != 1:
+    raise SystemExit('ERROR: expected exactly one BIASFACTOR=10')
+lines = p.splitlines(keepends=True)
+lines[idx] = newline + ('\n' if lines[idx].endswith('\n') else '')
+new_plumed.write_text(''.join(lines))
+new_in.write_text(md.replace('100ps kcal/mol from 5ps equilibrium',
+                             '100ps continuation (100-200 ps), BF15, kcal/mol'))
+print(f'[OK] Original HILLS: {n} hills from {first:.2f} to {last:.2f} ps; BF=10')
+print('[OK] Continuation: 100,000 steps x 1 fs, BF=15, HEIGHT=0.40 kcal/mol')
+print('[OK] Units: LENGTH=A ENERGY=kcal/mol TIME=ps')
+PY
+
+mkdir -p continuation_provenance
+{
+  printf 'ACE-ALA-NME restart 100->200 ps; BF 10->15 (dimensionless); HEIGHT 0.40 kcal/mol\n'
+  printf 'Source run: %s\nDestination run: %s\n' "$OLD" "$NEW"
+  printf '\nSource SHA256:\n'
+  sha256sum "$OLD/HILLS" "$OLD/end.rst7" "$OLD/qmmm.in" "$OLD/plumed.dat"
+  printf '\nNew input SHA256:\n'
+  sha256sum "$NEW_IN" "$NEW_PLUMED"
+} > continuation_provenance/metad100to200_bf15_kcal.txt
+
+printf '\n[SUBMIT] methionine / 1 GPU / BF15 / 100 ps continuation\n'
+exec sbatch --nodelist=methionine --gres=gpu:1 --time=0 \
+  --export="ALL,JOB_LABEL=metad100to200_bf15,CONFIG=D,AMBER_IN=$NEW_IN,START_RST=$OLD/end.rst7,PLUMED_IN=$NEW_PLUMED,PREVIOUS_HILLS=$OLD/HILLS" \
+  submit_gpu.slurm
+

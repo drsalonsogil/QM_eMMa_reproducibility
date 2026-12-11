@@ -1,9 +1,0 @@
-qm_emma GH125 WT-MetaD block 1
-===============================
-Start restart: final 10-ps qm_emma-D equilibration (job 770250)
-MD: 150000 x 0.001 ps = 150 ps
-NPT 300 K, 1 bar; gamma_ln 20 ps^-1; MC barostat every 25 steps
-No restraints; no SHAKE/qmshake
-QM: :426-427, PBE/def2-SVP, DF, conv_tol 1e-9, grid 2, max_cycle 100
-WT-MetaD: puck.phi,puck.theta; HEIGHT 0.50 kcal/mol; SIGMA 0.1,0.1 rad; PACE 100; BIASFACTOR 15.0; TEMP 300 K
-Expected hills: 1500

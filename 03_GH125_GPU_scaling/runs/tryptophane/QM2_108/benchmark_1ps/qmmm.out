@@ -1,0 +1,559 @@
+
+          -------------------------------------------------------
+          Amber 22 SANDER                              2022
+          -------------------------------------------------------
+
+| Run on 11/21/2026 at 01:46:52
+
+|   Executable path: sander
+| Working directory: /home/santi/tests_QMMM/QM_eMMa_GH125_Scaling_v2_SLURM/runs/tryptophane/QM2_108/benchmark_1ps
+|          Hostname: tryptophane
+
+  [-O]verwriting output
+
+File Assignments:
+|  MDIN: qmmm.in                                                               
+| MDOUT: qmmm.out                                                              
+|INPCRD: start.rst7                                                            
+|  PARM: gh125.prmtop                                                          
+|RESTRT: end.rst7                                                              
+|  REFC: refc                                                                  
+| MDVEL: mdvel                                                                 
+| MDFRC: mdfrc                                                                 
+|  MDEN: mden                                                                  
+| MDCRD: trajectory.nc                                                         
+|MDINFO: qmmm.mdinfo                                                           
+|  MTMD: mtmd                                                                  
+|INPDIP: inpdip                                                                
+|RSTDIP: rstdip                                                                
+|INPTRA: inptraj                                                               
+
+
+ Here is the input file:
+
+GH125 QM_eMMa QM2_108, 300K NVT, 1000 x 1fs; PBE/def2-SVP                      
+&cntrl                                                                         
+ imin=0, irest=1, ntx=5, nstlim=1000, dt=0.001,                                
+ ntb=1, ntp=0, ntt=3, gamma_ln=2.0, temp0=300.0, ig=71277,                     
+ cut=10.0, ntc=1, ntf=1,                                                       
+ ifqnt=1, ntpr=100, ntwx=1000, ntwr=1000, ioutfm=1,                            
+/                                                                              
+&qmmm                                                                          
+ qmmask='@854-861,990-1007,1014-1019,3552-3559,4828-4835,5606-5616,6468-6485,6850-6873', qmcharge=1, spin=1,
+ qm_theory='EXTERN', qmmm_int=1, qmcut=10.0, qm_ewald=0,                       
+ qmshake=0, lnk_method=1, adjust_q=2,                                          
+/                                                                              
+&tc                                                                            
+ method='pbe', basis='def2-svp',                                               
+/                                                                              
+
+--------------------------------------------------------------------------------
+   1.  RESOURCE   USE: 
+--------------------------------------------------------------------------------
+
+| Flags:                                                                        
+ getting new box info from bottom of inpcrd
+|  INFO: Old style inpcrd file read
+
+| peek_ewald_inpcrd: Box info found
+|Largest sphere to fit in unit cell has radius =    32.190
+| New format PARM file being parsed.
+| Version =    1.000 Date = 05/05/26 Time = 09:12:52
+ NATOM  =   38311 NTYPES =      22 NBONH =   34785 MBONA  =    3599
+ NTHETH =    7678 MTHETA =    4871 NPHIH =   15641 MPHIA  =   15354
+ NHPARM =       0 NPARM  =       0 NNB   =   79920 NRES   =   10919
+ NBONA  =    3599 NTHETA =    4871 NPHIA =   15354 NUMBND =      82
+ NUMANG =     191 NPTRA  =     220 NATYP =      43 NPHB   =       1
+ IFBOX  =       2 NMXRS  =      24 IFCAP =       0 NEXTRA =       0
+ NCOPY  =       0
+
+| CMAP information read from topology file: 
+
+|     Memory Use     Allocated
+|     Real             3115622
+|     Hollerith         125854
+|     Integer          2379557
+|     Max Pairs       22067136
+|     nblistReal        459732
+|     nblist Int       1368558
+|       Total           129264 kbytes
+
+| Note: 1-4 EEL scale factors are being read from the topology file.
+
+| Note: 1-4 VDW scale factors are being read from the topology file.
+| Duplicated    0 dihedrals
+| Duplicated    0 dihedrals
+|CMAP: Reticulating splines.
+LOADING THE QUANTUM ATOMS AS GROUPS
+     Mask @854-861,990-1007,1014-1019,3552-3559,4828-4835,5606-5616,6468-6485,6850-6873; matches   101 atoms
+
+     BOX TYPE: TRUNCATED OCTAHEDRON
+
+--------------------------------------------------------------------------------
+   2.  CONTROL  DATA  FOR  THE  RUN
+--------------------------------------------------------------------------------
+
+default_name                                                                    
+
+General flags:
+     imin    =       0, nmropt  =       0
+
+Nature and format of input:
+     ntx     =       5, irest   =       1, ntrx    =       1
+
+Nature and format of output:
+     ntxo    =       2, ntpr    =     100, ntrx    =       1, ntwr    =    1000
+     iwrap   =       0, ntwx    =    1000, ntwv    =       0, ntwe    =       0
+     ioutfm  =       1, ntwprt  =       0, idecomp =       0, rbornstat=      0
+
+Potential function:
+     ntf     =       1, ntb     =       1, igb     =       0, nsnb    =      25
+     ipol    =       0, gbsa    =       0, iesp    =       0
+     dielc   =   1.00000, cut     =  10.00000, intdiel =   1.00000
+
+Frozen or restrained atoms:
+     ibelly  =       0, ntr     =       0
+
+Molecular dynamics:
+     nstlim  =      1000, nscm    =      1000, nrespa  =         1
+     t       =   0.00000, dt      =   0.00100, vlimit  =  20.00000
+
+Langevin dynamics temperature regulation:
+     ig      =   71277
+     temp0   = 300.00000, tempi   =   0.00000, gamma_ln=   2.00000
+
+Ewald parameters:
+     verbose =       0, ew_type =       0, nbflag  =       1, use_pme =       1
+     vdwmeth =       1, eedmeth =       1, netfrc  =       1
+     Box X =   78.850   Box Y =   78.850   Box Z =   78.850
+     Alpha =  109.471   Beta  =  109.471   Gamma =  109.471
+     NFFT1 =   80       NFFT2 =   80       NFFT3 =   80
+     Cutoff=   10.000   Tol   =0.100E-04
+     Ewald Coefficient =  0.27511
+     Interpolation order =    4
+
+QMMM options:
+             ifqnt = True       nquant =      101
+              qmgb =        0  qmcharge =        1   adjust_q =        2
+              spin =        1     qmcut =  10.0000    qmshake =        0
+          qmmm_int =        1
+     lnk_atomic_no =        1   lnk_dis =   1.0900 lnk_method =        1
+          qm_theory =     EXTERN verbosity =        0
+            qmqmdx = Analytical
+          qm_ewald =        0 qm_pme = False 
+
+--------------------------------------------------------------------------------
+   3.  ATOMIC COORDINATES AND VELOCITIES
+--------------------------------------------------------------------------------
+
+Cpptraj Generated Restart                                                       
+ begin time read from input coords =  1220.000 ps
+
+ Number of triangulated 3-point waters found:    10473
+
+     Sum of charges from parm topology file =  -0.00000020
+     Forcing neutrality...
+QMMM: ADJUSTING CHARGES
+QMMM: ----------------------------------------------------------------------
+QMMM: adjust_q = 2
+QMMM: Uniformly adjusting the charge of MM atoms to conserve total charge.
+QMMM:                             qm_charge =    1
+QMMM: QM atom RESP charge sum (inc MM link) =    0.784
+QMMM: Adjusting each MM atom resp charge by =   -0.000
+QMMM:          Sum of MM + QM region is now =   -0.000
+QMMM: ----------------------------------------------------------------------
+|  # of SOLUTE  degrees of freedom (RNDFP):  114933.
+|  # of SOLVENT degrees of freedom (RNDFS):       0.
+|  QMSHAKE_NOSHAKEMASK_OVERLAP =      0
+|  NDFMIN =  114933.     NUM_NOSHAKE =      0     CORRECTED RNDFP =  114933.
+|  TOTAL # of degrees of freedom (RNDF) =  114933.
+ ---------------------------------------------------
+ APPROXIMATING switch and d/dx switch using CUBIC SPLINE INTERPOLATION
+ using   5000.0 points per unit in tabled values
+ TESTING RELATIVE ERROR over r ranging from 0.0 to cutoff
+| CHECK switch(x): max rel err =   0.2738E-14   at   2.422500
+| CHECK d/dx switch(x): max rel err =   0.8314E-11   at   2.736960
+ ---------------------------------------------------
+| Local SIZE OF NONBOND LIST =   14005793
+| TOTAL SIZE OF NONBOND LIST =   14005793
+
+QMMM: Link Atom Information
+QMMM: ------------------------------------------------------------------------
+QMMM:  nlink =     7                   Link Coords              Resp Charges
+QMMM:    MM(typ)  -  QM(typ)      X         Y         Z         MM        QM
+QMMM:   852 XC      854 3C      -0.878     6.793    -3.850    -0.039     0.365
+QMMM:   988 XC      990 C8       7.473     2.183    -4.164    -0.264    -0.001
+QMMM:  1012 XC     1014 2C       3.860     3.965    -5.471     0.038    -0.030
+QMMM:  3550 XC     3552 2C       3.575    -2.743     4.394     0.014    -0.204
+QMMM:  4826 XC     4828 2C       3.342    -6.240    -3.928     0.014    -0.204
+QMMM:  5604 XC     5606 CT      -2.372    -6.890     2.749     0.019    -0.046
+QMMM:  6466 XC     6468 C8      -9.234     0.105    -3.285    -0.264    -0.001
+QMMM: ------------------------------------------------------------------------
+
+  QMMM: QM Region Cartesian Coordinates (*=link atom) 
+  QMMM: QM_NO.   MM_NO.  ATOM         X         Y         Z
+  QMMM:     1      854      C       -0.8237    6.0707   -3.0354
+  QMMM:     2      855      H        0.1404    5.9676   -2.5375
+  QMMM:     3      856      C       -1.7840    6.4393   -1.9530
+  QMMM:     4      857      H       -2.8429    6.3175   -2.1810
+  QMMM:     5      858      H       -1.6986    5.7407   -1.1206
+  QMMM:     6      859      H       -1.4927    7.3751   -1.4760
+  QMMM:     7      860      O       -1.2052    4.7953   -3.4586
+  QMMM:     8      861      H       -0.3896    4.3387   -3.6776
+  QMMM:     9      990      C        7.1452    1.3826   -3.5004
+  QMMM:    10      991      H        8.0018    1.0587   -2.9092
+  QMMM:    11      992      H        6.4255    1.8510   -2.8290
+  QMMM:    12      993      C        6.4616    0.2275   -4.1903
+  QMMM:    13      994      H        5.4211    0.5097   -4.3512
+  QMMM:    14      995      H        6.8956   -0.0138   -5.1606
+  QMMM:    15      996      C        6.4686   -1.0477   -3.3331
+  QMMM:    16      997      H        5.8714   -1.8874   -3.6887
+  QMMM:    17      998      H        7.5167   -1.2936   -3.1628
+  QMMM:    18      999      N        5.8134   -0.7952   -2.0714
+  QMMM:    19     1000      H        4.8090   -0.6989   -2.1164
+  QMMM:    20     1001      C        6.3415   -0.5634   -0.8978
+  QMMM:    21     1002      N        5.5889   -0.5239    0.0750
+  QMMM:    22     1003      H        4.6485   -0.8779   -0.0277
+  QMMM:    23     1004      H        6.0555   -0.6001    0.9675
+  QMMM:    24     1005      N        7.5643   -0.3548   -0.6041
+  QMMM:    25     1006      H        8.2697   -0.4270   -1.3233
+  QMMM:    26     1007      H        7.8333   -0.2289    0.3612
+  QMMM:    27     1014      C        3.0383    4.2761   -4.8263
+  QMMM:    28     1015      H        3.4805    4.9540   -4.0962
+  QMMM:    29     1016      H        2.3899    4.8507   -5.4877
+  QMMM:    30     1017      C        2.3454    3.1443   -4.1033
+  QMMM:    31     1018      O        2.9910    2.1609   -3.6247
+  QMMM:    32     1019      O        1.0965    3.2414   -4.0206
+  QMMM:    33     3552      C        2.9190   -1.8791    4.5028
+  QMMM:    34     3553      H        1.8538   -2.1072    4.4645
+  QMMM:    35     3554      H        3.1935   -1.5013    5.4877
+  QMMM:    36     3555      C        3.1513   -0.8019    3.4721
+  QMMM:    37     3556      O        2.1784   -0.2481    2.9936
+  QMMM:    38     3557      N        4.3586   -0.4836    3.0727
+  QMMM:    39     3558      H        4.5148    0.0766    2.2469
+  QMMM:    40     3559      H        5.1401   -0.8927    3.5645
+  QMMM:    41     4828      C        3.2233   -5.8443   -2.9195
+  QMMM:    42     4829      H        3.6000   -6.5624   -2.1911
+  QMMM:    43     4830      H        3.8169   -4.9502   -2.7291
+  QMMM:    44     4831      C        1.7913   -5.5351   -2.5754
+  QMMM:    45     4832      O        1.4651   -4.3176   -2.5563
+  QMMM:    46     4833      N        0.7790   -6.3785   -2.4503
+  QMMM:    47     4834      H       -0.1661   -6.0542   -2.5972
+  QMMM:    48     4835      H        0.8656   -7.3751   -2.3106
+  QMMM:    49     5606      C       -1.8867   -6.1226    2.1465
+  QMMM:    50     5607      H       -0.7976   -6.0874    2.1740
+  QMMM:    51     5608      H       -1.9735   -6.3596    1.0862
+  QMMM:    52     5609      C       -2.4396   -4.7061    2.3636
+  QMMM:    53     5610      N       -2.2172   -3.6115    1.5516
+  QMMM:    54     5611      H       -1.7383   -3.6396    0.6628
+  QMMM:    55     5612      C       -2.8171   -2.5403    2.1508
+  QMMM:    56     5613      H       -2.8771   -1.5544    1.7141
+  QMMM:    57     5614      N       -3.4529   -2.8909    3.2949
+  QMMM:    58     5615      C       -3.1621   -4.2744    3.4534
+  QMMM:    59     5616      H       -3.4637   -4.9186    4.2661
+  QMMM:    60     6468      C       -8.2394   -0.0971   -2.8884
+  QMMM:    61     6469      H       -8.2697   -0.4256   -1.8495
+  QMMM:    62     6470      H       -7.7981   -0.7658   -3.6275
+  QMMM:    63     6471      C       -7.3252    1.1245   -2.7742
+  QMMM:    64     6472      H       -7.4831    1.6783   -3.6997
+  QMMM:    65     6473      H       -7.5365    1.7802   -1.9296
+  QMMM:    66     6474      C       -5.8276    0.8122   -2.6166
+  QMMM:    67     6475      H       -5.6578    0.1189   -1.7928
+  QMMM:    68     6476      H       -5.5336    0.4885   -3.6150
+  QMMM:    69     6477      N       -5.2300    2.1371   -2.3251
+  QMMM:    70     6478      H       -5.9172    2.8772   -2.3177
+  QMMM:    71     6479      C       -3.9356    2.4574   -2.3837
+  QMMM:    72     6480      N       -3.6998    3.7353   -2.3098
+  QMMM:    73     6481      H       -4.5268    4.3119   -2.2498
+  QMMM:    74     6482      H       -2.7631    4.0826   -2.4589
+  QMMM:    75     6483      N       -2.9072    1.7477   -2.7143
+  QMMM:    76     6484      H       -3.1318    0.7631   -2.7273
+  QMMM:    77     6485      H       -1.9798    2.1027   -2.5298
+  QMMM:    78     6850      H        0.7372   -0.4282    2.2562
+  QMMM:    79     6851      O       -0.1573   -0.7650    2.1672
+  QMMM:    80     6852      C       -0.3313   -0.8542    0.7421
+  QMMM:    81     6853      H       -1.3010   -1.1306    0.3282
+  QMMM:    82     6854      C        0.6233   -1.8523    0.0326
+  QMMM:    83     6855      H        1.5254   -1.8646    0.6443
+  QMMM:    84     6856      C        0.9633   -1.4771   -1.4598
+  QMMM:    85     6857      H        1.7699   -2.1227   -1.8072
+  QMMM:    86     6858      C        1.4246    0.0049   -1.6776
+  QMMM:    87     6859      H        0.8311    0.4031   -2.5006
+  QMMM:    88     6860      C        1.0828    0.9519   -0.4585
+  QMMM:    89     6861      H        1.9139    0.8295    0.2361
+  QMMM:    90     6862      C        0.9481    2.4008   -0.9454
+  QMMM:    91     6863      H        0.8236    3.0812   -0.1030
+  QMMM:    92     6864      H        1.9088    2.7591   -1.3151
+  QMMM:    93     6865      O       -0.1176    2.6370   -1.8723
+  QMMM:    94     6866      H        0.3255    2.6620   -2.7235
+  QMMM:    95     6867      O       -0.0935    0.5352    0.2641
+  QMMM:    96     6868      O        2.8397    0.0591   -1.9710
+  QMMM:    97     6869      H        2.9013    0.8407   -2.5250
+  QMMM:    98     6870      O       -0.0621   -1.8030   -2.3788
+  QMMM:    99     6871      H        0.2552   -2.6599   -2.6733
+  QMMM:   100     6872      O        0.1167   -3.2717    0.0842
+  QMMM:   101     6873      H        0.7744   -3.7150   -0.4568
+  QMMM:   102              *H       -0.8780    6.7928   -3.8501
+  QMMM:   103              *H        7.4726    2.1831   -4.1638
+  QMMM:   104              *H        3.8602    3.9649   -5.4710
+  QMMM:   105              *H        3.5747   -2.7430    4.3943
+  QMMM:   106              *H        3.3420   -6.2403   -3.9280
+  QMMM:   107              *H       -2.3725   -6.8901    2.7491
+  QMMM:   108              *H       -9.2344    0.1052   -3.2849
+
+--------------------------------------------------------------------------------
+  3.1 QM CALCULATION INFO
+--------------------------------------------------------------------------------
+
+| Please also cite the following work for the use of the QM/MM interface:
+
+| A. W. G"otz, M. A. Clark, R. C. Walker
+| "An extensible interface for ab initio QM/MM molecular dynamics simulations
+|  with AMBER"
+| J. Comput. Chem. 35 (2014) 95-108.
+| DOI: 10.1002/jcc.23444
+
+| C. M. Isborn , A. W. G"otz , M. A. Clark , R. C. Walker, T. J. Martinez
+| "Electronic Absorption Spectra from MM and ab initio QM/MM Molecular Dynamics:
+|  Environmental Effects on the Absorption Spectrum of Photoactive Yellow Protein"
+| J. Chem. Theory Comput. 8 (2012) 5092-5106
+| DOI: 10.1021/ct3006826
+
+ Constants for unit conversion taken from
+ Mohr, Taylor, Newell, Rev. Mod. Phys. 80 (2008) 633-730
+ and using the thermochemical calorie (1 cal = 4.184 J):
+
+ A_TO_BOHRS  =  1.889726132873E+00
+ AU_TO_KCAL  =  6.2750946943E+02
+ AU_TO_DEBYE =  2.54174623E+00
+
+   >>> Running QM calculation with TeraChem <<<
+
+| Program terachem found!
+| Executable location: /home/santi/tests_QMMM/QM_eMMa_GH125_Scaling_v2_SLURM/runs/tryptophane/QM2_108/b
+
+
+| &tc
+|   basis           = DEF2-SVP            
+|   method          = pbe                 
+|   dftd            = no                  
+|   precision       = mixed               
+|   executable      = terachem            
+|   guess           = scr/c0                                                                                                                                                
+|   scrdir          = scr                                                                                                                                                   
+|   keep_scr        = yes                 
+|   cis             = no                  
+|   charge_analysis = NONE                
+|   threall         =   1.00E-11
+|   convthre        =   3.00E-05
+|   maxit           =  100
+|   dftgrid         =    1
+|   ngpus           =    0
+|   cisnumstates    =    1
+|   cistarget       =    1
+|   ntpr            = 100
+|   debug           =  0
+|   dipole          = F
+|   use_template    = F
+| /
+--------------------------------------------------------------------------------
+   4.  RESULTS
+--------------------------------------------------------------------------------
+
+ NSTEP =      100   TIME(PS) =    1220.100  TEMP(K) =   251.59  PRESS =     0.0
+ Etot   =  -1593405.5809  EKtot   =     28731.2150  EPtot      =  -1622136.7958
+ BOND   =     24152.4523  ANGLE   =      3236.6056  DIHED      =      2369.4270
+ 1-4 NB =      1604.5783  1-4 EEL =     21063.6125  VDWAALS    =     14209.9566
+ EELEC  =   -184493.0020  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504691.2189
+ CMAP   =       410.7927
+ Ewald error estimate:   0.8816E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =      200   TIME(PS) =    1220.200  TEMP(K) =   270.48  PRESS =     0.0
+ Etot   =  -1591763.5654  EKtot   =     30888.5477  EPtot      =  -1622652.1132
+ BOND   =     12769.9940  ANGLE   =      3227.7578  DIHED      =      2345.5055
+ 1-4 NB =      1591.1718  1-4 EEL =     21026.5641  VDWAALS    =     14739.2187
+ EELEC  =   -173844.8489  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504906.7665
+ CMAP   =       399.2903
+ Ewald error estimate:   0.1811E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =      300   TIME(PS) =    1220.300  TEMP(K) =   278.39  PRESS =     0.0
+ Etot   =  -1590020.0309  EKtot   =     31790.8222  EPtot      =  -1621810.8530
+ BOND   =     17973.8203  ANGLE   =      3194.0009  DIHED      =      2339.0591
+ 1-4 NB =      1604.7854  1-4 EEL =     21014.2421  VDWAALS    =     15024.5138
+ EELEC  =   -178613.5954  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504750.4165
+ CMAP   =       402.7373
+ Ewald error estimate:   0.3888E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =      400   TIME(PS) =    1220.400  TEMP(K) =   282.30  PRESS =     0.0
+ Etot   =  -1588471.5402  EKtot   =     32237.6710  EPtot      =  -1620709.2112
+ BOND   =     17370.5058  ANGLE   =      3258.4917  DIHED      =      2396.5083
+ 1-4 NB =      1610.9692  1-4 EEL =     21087.3013  VDWAALS    =     15078.9873
+ EELEC  =   -177187.4974  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504716.1530
+ CMAP   =       391.6755
+ Ewald error estimate:   0.6235E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =      500   TIME(PS) =    1220.500  TEMP(K) =   286.67  PRESS =     0.0
+ Etot   =  -1587747.8005  EKtot   =     32736.7168  EPtot      =  -1620484.5174
+ BOND   =     17950.1997  ANGLE   =      3256.2853  DIHED      =      2347.2850
+ 1-4 NB =      1636.7435  1-4 EEL =     21109.3872  VDWAALS    =     15290.6099
+ EELEC  =   -177605.8301  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504863.4326
+ CMAP   =       394.2347
+ Ewald error estimate:   0.2073E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =      600   TIME(PS) =    1220.600  TEMP(K) =   287.43  PRESS =     0.0
+ Etot   =  -1587014.5789  EKtot   =     32823.2919  EPtot      =  -1619837.8708
+ BOND   =     20636.1861  ANGLE   =      3259.7435  DIHED      =      2360.2739
+ 1-4 NB =      1608.5078  1-4 EEL =     21072.1720  VDWAALS    =     15523.5459
+ EELEC  =   -179808.7298  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504893.3888
+ CMAP   =       403.8186
+ Ewald error estimate:   0.1325E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =      700   TIME(PS) =    1220.700  TEMP(K) =   289.80  PRESS =     0.0
+ Etot   =  -1586481.1991  EKtot   =     33093.7844  EPtot      =  -1619574.9835
+ BOND   =     19346.7230  ANGLE   =      3283.3112  DIHED      =      2350.3648
+ 1-4 NB =      1581.9852  1-4 EEL =     21000.6651  VDWAALS    =     15656.3414
+ EELEC  =   -178386.2179  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504822.2919
+ CMAP   =       414.1356
+ Ewald error estimate:   0.6328E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =      800   TIME(PS) =    1220.800  TEMP(K) =   292.99  PRESS =     0.0
+ Etot   =  -1586036.6080  EKtot   =     33458.1369  EPtot      =  -1619494.7448
+ BOND   =     20363.5152  ANGLE   =      3230.6099  DIHED      =      2386.1312
+ 1-4 NB =      1609.4857  1-4 EEL =     21044.5230  VDWAALS    =     15674.8701
+ EELEC  =   -179359.9683  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504842.1482
+ CMAP   =       398.2366
+ Ewald error estimate:   0.2647E-04
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =      900   TIME(PS) =    1220.900  TEMP(K) =   295.52  PRESS =     0.0
+ Etot   =  -1585801.3369  EKtot   =     33747.9648  EPtot      =  -1619549.3017
+ BOND   =     20307.4981  ANGLE   =      3298.5524  DIHED      =      2339.3479
+ 1-4 NB =      1613.7540  1-4 EEL =     21008.6975  VDWAALS    =     15968.7094
+ EELEC  =   -179680.6935  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504803.1943
+ CMAP   =       398.0269
+ Ewald error estimate:   0.4735E-05
+ ------------------------------------------------------------------------------
+
+
+ NSTEP =     1000   TIME(PS) =    1221.000  TEMP(K) =   294.99  PRESS =     0.0
+ Etot   =  -1585678.4556  EKtot   =     33687.2952  EPtot      =  -1619365.7509
+ BOND   =     20962.5097  ANGLE   =      3270.0768  DIHED      =      2334.5636
+ 1-4 NB =      1633.5067  1-4 EEL =     21076.5198  VDWAALS    =     15978.2094
+ EELEC  =   -180183.0863  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504827.9569
+ CMAP   =       389.9064
+ Ewald error estimate:   0.1931E-04
+ ------------------------------------------------------------------------------
+
+
+      A V E R A G E S   O V E R    1000 S T E P S
+
+
+ NSTEP =     1000   TIME(PS) =    1221.000  TEMP(K) =   281.05  PRESS =     0.0
+ Etot   =  -1588734.9544  EKtot   =     32094.5668  EPtot      =  -1620829.5212
+ BOND   =     18107.3285  ANGLE   =      3270.8194  DIHED      =      2355.3175
+ 1-4 NB =      1605.5839  1-4 EEL =     21041.9506  VDWAALS    =     15067.7775
+ EELEC  =   -177862.7438  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=  -1504816.0853
+ CMAP   =       400.5306
+ Ewald error estimate:   0.4340E-04
+ ------------------------------------------------------------------------------
+
+
+      R M S  F L U C T U A T I O N S
+
+
+ NSTEP =     1000   TIME(PS) =    1221.000  TEMP(K) =    14.76  PRESS =     0.0
+ Etot   =      2919.2911  EKtot   =      1685.2298  EPtot      =      1470.7158
+ BOND   =      4008.3582  ANGLE   =        51.8138  DIHED      =        20.9499
+ 1-4 NB =        16.9028  1-4 EEL =        34.2493  VDWAALS    =       945.3223
+ EELEC  =      3599.0581  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=        60.1793
+ CMAP   =         7.2728
+ Ewald error estimate:   0.3496E-04
+ ------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------
+   5.  TIMINGS
+--------------------------------------------------------------------------------
+
+|                Build the list            16.69 (99.59% of List )
+|                Other                      0.07 ( 0.41% of List )
+|             List time                 16.76 ( 7.12% of Nonbo)
+|                   Short_ene time           184.63 (98.49% of Direc)
+|                   Other                      2.83 ( 1.51% of Direc)
+|                Direct Ewald time        187.46 (85.75% of Ewald)
+|                Adjust Ewald time          1.31 ( 0.60% of Ewald)
+|                   Fill Bspline coeffs        1.59 ( 5.39% of Recip)
+|                   Fill charge grid           3.74 (12.70% of Recip)
+|                   Scalar sum                 9.48 (32.17% of Recip)
+|                   Grad sum                   6.97 (23.64% of Recip)
+|                   FFT time                   7.56 (25.65% of Recip)
+|                   Other                      0.13 ( 0.45% of Recip)
+|                Recip Ewald time          29.47 (13.48% of Ewald)
+|                Force Adjust               0.01 ( 0.01% of Ewald)
+|                Virial junk                0.08 ( 0.04% of Ewald)
+|                Other                      0.26 ( 0.12% of Ewald)
+|             Ewald time               218.60 (92.88% of Nonbo)
+|          Nonbond force            235.36 ( 6.34% of Force)
+|             QMMM list build            1.97 ( 0.06% of QMMM )
+|             QMMM prep coords           1.17 ( 0.03% of QMMM )
+|             Other                   3472.27 (100.0% of QMMM )
+|          QMMM                    3475.45 (93.57% of Force)
+|          Bond/Angle/Dihedral        3.61 ( 0.10% of Force)
+|       Force time              3714.43 (99.72% of Runmd)
+|       Verlet update time        10.21 ( 0.27% of Runmd)
+|    Runmd Time              3724.70 (100.0% of Total)
+|    Other                      0.23 ( 0.01% of Total)
+| Total time              3724.96 (100.0% of ALL  )
+
+| Number of list builds   :         58
+
+| Highest rstack allocated:    2130259
+| Highest istack allocated:      38311
+
+| Final Performance Info:
+| -----------------------------------------------------
+| Average timings for all steps:
+|     Elapsed(s) =    3724.70 Per Step(ms) =    3724.70
+|         ps/day =     23.196   seconds/ps =    3724.70
+| -----------------------------------------------------
+
+|           Job began  at 01:46:52.037  on 11/21/2026
+|           Setup done at 01:46:52.303  on 11/21/2026
+|           Run   done at 02:48:57.001  on 11/21/2026
+|     wallclock() was called   54139 times
+
+|3D-RISM memory allocation summary
+|Type          Maximum        Current   
+|Integer       0.00000 GB     0.00000 GB
+|Real          0.00000 GB     0.00000 GB
+|Logical       0.00000 GB     0.00000 GB
+|Character     0.00000 GB     0.00000 GB
+|---------------------------------------
+|Total         0.00000 GB     0.00000 GB

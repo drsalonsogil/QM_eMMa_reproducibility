@@ -1,0 +1,267 @@
+{
+  "parameters": {
+    "prmtop": "inputs/gh125.prmtop",
+    "restart": "inputs/gh125_start.rst7",
+    "core": "426,427",
+    "core_charge": 0,
+    "first_cutoff": 4.0,
+    "second_cutoff": 4.0,
+    "targets": "70,95,120,150",
+    "max_overshoot": 15,
+    "out": "regions"
+  },
+  "first_sphere_candidates": [
+    54,
+    61,
+    63,
+    64,
+    219,
+    301,
+    349,
+    356,
+    404,
+    407,
+    409
+  ],
+  "second_sphere_candidates": [
+    56,
+    57,
+    67,
+    68,
+    104,
+    105,
+    127,
+    130,
+    132,
+    134,
+    135,
+    138,
+    299,
+    300,
+    347,
+    350,
+    358,
+    392,
+    410,
+    413
+  ],
+  "excluded": [
+    [
+      15,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      20,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      48,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      55,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      58,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      74,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      80,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      88,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      101,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      110,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      112,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      124,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      139,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      151,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      200,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      202,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      204,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      209,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      214,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      217,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      225,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      229,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      273,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      279,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      281,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      290,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      292,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      303,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      309,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      315,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      339,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      344,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      346,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      348,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      351,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      364,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      386,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      388,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      393,
+      "GLY",
+      "proline ring / no sidechain anchor"
+    ],
+    [
+      399,
+      "PRO",
+      "proline ring / no sidechain anchor"
+    ]
+  ],
+  "models": [
+    "QM0_core",
+    "QM1_070",
+    "QM2_108",
+    "QM3_127",
+    "QM4_161"
+  ],
+  "topology_atom_count": 38311,
+  "reference_has_velocities": true,
+  "periodic_box": [
+    78.8501558,
+    78.8501558,
+    78.8501558,
+    109.471219,
+    109.471219,
+    109.471219
+  ]
+}

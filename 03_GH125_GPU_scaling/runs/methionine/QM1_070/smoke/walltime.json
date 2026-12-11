@@ -1,0 +1,7 @@
+{
+  "sander_wall_s": 302.950341175,
+  "expected_steps": 20,
+  "expected_ps": 0.02,
+  "wall_ps_per_day": 5.703905112956504,
+  "completed_steps_must_be_checked": true
+}

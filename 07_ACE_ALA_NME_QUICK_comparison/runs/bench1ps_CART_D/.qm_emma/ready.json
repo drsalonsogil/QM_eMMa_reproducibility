@@ -1,0 +1,8 @@
+{
+  "program": "qm_emma",
+  "version": "0.1.0",
+  "pid": 1907715,
+  "request_fifo": "/home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/bench1ps_CART_D/.qm_emma/request.fifo",
+  "done_fifo": "/home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/bench1ps_CART_D/.qm_emma/done.fifo",
+  "mode": "persistent_direct_fifo"
+}

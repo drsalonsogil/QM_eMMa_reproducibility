@@ -1,0 +1,19 @@
+{
+  "time_utc": "2026-11-21T01:48:59Z",
+  "node": "tryptophane",
+  "job_id": "908630",
+  "visible_gpus": "1",
+  "gpu_list": "GPU 0: NVIDIA H200 NVL (UUID: GPU-11388875-c5ec-76f8-f0c0-fbd36f43b7b1)\nGPU 1: NVIDIA H200 NVL (UUID: GPU-deb14818-b19d-b72b-31f3-691e4300e3ca)\nGPU 2: NVIDIA H200 NVL (UUID: GPU-791cf7d2-41d2-b814-31dc-12e3e64043fe)\n  MIG 3g.71gb     Device  0: (UUID: MIG-ecc69eff-eef6-58ef-9bd1-d373250105dd)\n  MIG 2g.35gb     Device  1: (UUID: MIG-0dd9c475-14d5-5dde-9f5f-94146b01274c)\n  MIG 2g.35gb     Device  2: (UUID: MIG-c005e8f4-3f7f-58d1-86d6-4e8c11dbab24)",
+  "gpu_details": "NVIDIA H200 NVL, GPU-11388875-c5ec-76f8-f0c0-fbd36f43b7b1, 143771 MiB, 595.71.05\nNVIDIA H200 NVL, GPU-deb14818-b19d-b72b-31f3-691e4300e3ca, 143771 MiB, 595.71.05\nNVIDIA H200 NVL, GPU-791cf7d2-41d2-b814-31dc-12e3e64043fe, 143771 MiB, 595.71.05",
+  "amber_path": "/software/amber22/bin/sander",
+  "qm_emma_path": "/home/santi/PeOpgD/qmmm/QM_eMMa-main",
+  "qm_emma_commit": "",
+  "settings": {
+    "QM_EMMA_CONV_TOL": "1e-9",
+    "QM_EMMA_GRID_LEVEL": "2",
+    "QM_EMMA_MAX_CYCLE": "200",
+    "QM_EMMA_USE_DF": "1",
+    "QM_EMMA_DM_PREDICTOR": "previous",
+    "QM_EMMA_SYNC_TIMING": "0"
+  }
+}

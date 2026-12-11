@@ -1,0 +1,21 @@
+
+ NSTEP =   100000   TIME(PS) =    1155.005  TEMP(K) =   301.55  PRESS =     0.0
+ Etot   =   -333268.9456  EKtot   =      8896.8698  EPtot      =   -342165.8154
+ BOND   =      6361.4118  ANGLE   =         0.0000  DIHED      =         0.0000
+ 1-4 NB =         0.0000  1-4 EEL =         0.0000  VDWAALS    =      6728.5061
+ EELEC  =    -44630.8118  EHBOND  =         0.0000  RESTRAINT  =         0.0000
+ EXTERNESCF=   -310624.5451
+ CMAP   =        -0.3763
+ Ewald error estimate:   0.2318E-03
+
+| Final Performance Info:
+| -----------------------------------------------------
+| Average timings for last     100 steps:
+|     Elapsed(s) =     208.62 Per Step(ms) =    2086.20
+|         ps/day =     41.415   seconds/ps =    2086.20
+|
+| Average timings for all steps:
+|     Elapsed(s) =  205455.77 Per Step(ms) =    2054.56
+|         ps/day =     42.053   seconds/ps =    2054.56
+| -----------------------------------------------------
+

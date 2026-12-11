@@ -1,0 +1,18 @@
+hostname=methionine
+job=911153
+model=ACE-ALA-NME
+config=D
+input=qmmm/benchmark_1ps_QMEMMA.in
+start=runs/equil_D/end.rst7
+gpu_alloc=1
+qm_emma_source=/home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/QM_eMMa_cartesian_test
+GPU 0: NVIDIA GeForce RTX 3090 (UUID: GPU-5377f045-7ba7-b45a-7e8d-d37d2719385a)
+GPU 1: NVIDIA GeForce RTX 3090 (UUID: GPU-1ac912af-ebb6-1104-d853-8044c025df8f)
+GPU 2: NVIDIA GeForce RTX 3090 (UUID: GPU-19d06d85-6552-594a-4b2a-337905b4091f)
+GPU 3: NVIDIA GeForce RTX 3090 (UUID: GPU-c2c78ce6-1738-90a5-30ad-29553f39fbc1)
+GPU 4: NVIDIA GeForce RTX 3090 (UUID: GPU-3db60642-ad8a-06a0-d108-935217115c05)
+GPU 5: NVIDIA GeForce RTX 3090 (UUID: GPU-945ccc96-f760-ce6b-f333-110c67ee8a9b)
+GPU 6: NVIDIA GeForce RTX 3090 (UUID: GPU-ad320433-ac78-adfb-dcbf-879efc500e59)
+GPU 7: NVIDIA GeForce RTX 3090 (UUID: GPU-de30abc1-14af-de63-5d56-41073fbfdf39)
+GPU 8: NVIDIA GeForce RTX 3090 (UUID: GPU-e622428c-8c3c-6bc7-7424-feb41634ccb0)
+GPU 9: NVIDIA GeForce RTX 3090 (UUID: GPU-88a9c58f-8948-922d-96e3-3547ecedc5bf)

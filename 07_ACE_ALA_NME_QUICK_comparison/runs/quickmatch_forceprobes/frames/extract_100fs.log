@@ -1,0 +1,59 @@
+
+CPPTRAJ: Trajectory Analysis. V6.4.4 (AmberTools)
+    ___  ___  ___  ___
+     | \/ | \/ | \/ | 
+    _|_/\_|_/\_|_/\_|_
+
+| Date/time: 12/11/26 21:03:42
+| Available memory: 237.008 GB
+
+INPUT: Reading input from '/home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/quickmatch_forceprobes/frames/extract_100fs.cpptraj'
+  [parm /home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/aa.prmtop]
+	Reading '/home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/aa.prmtop' as Amber Topology
+	Radius Set: modified Bondi radii (mbondi)
+  [trajin /home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/bench100fs_D/trajectory.nc 10 10 1]
+	Reading '/home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/bench100fs_D/trajectory.nc' as Amber NetCDF
+  [trajout /home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/quickmatch_forceprobes/frames/frame_100fs.rst7 restart single]
+	Writing '/home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/quickmatch_forceprobes/frames/frame_100fs.rst7' as Amber Restart
+  [run]
+---------- RUN BEGIN -------------------------------------------------
+
+PARAMETER FILES (1 total):
+ 0: aa.prmtop, 9898 atoms, 3295 res, box: Truncated octahedron, 3293 mol, 3292 solvent
+
+INPUT TRAJECTORIES (1 total):
+ 0: 'trajectory.nc' is a NetCDF AMBER trajectory with coordinates, time, box, Parm aa.prmtop (Truncated octahedron box) (reading 1 of 10)
+  Coordinate processing will occur on 1 frames.
+
+OUTPUT TRAJECTORIES (1 total):
+  'frame_100fs.rst7' (1 frames) is an AMBER restart file
+
+BEGIN TRAJECTORY PROCESSING:
+.....................................................
+ACTIVE OUTPUT TRAJECTORIES (1):
+  /home/santi/tests_QMMM/QM_eMMa_Revision_Phase1_LargeBox20_GPU/runs/quickmatch_forceprobes/frames/frame_100fs.rst7 (coordinates, time, box)
+----- trajectory.nc (10-10, 1) -----
+100% Complete.
+
+Read 1 frames and processed 1 frames.
+TIME: Avg. throughput= 54.0219 frames / second.
+
+ACTION OUTPUT:
+TIME: Analyses took 0.0000 seconds.
+
+RUN TIMING:
+TIME:		Init               : 0.0000 s (  0.05%)
+TIME:		Trajectory Process : 0.0185 s ( 99.68%)
+TIME:		Action Post        : 0.0000 s (  0.00%)
+TIME:		Analysis           : 0.0000 s (  0.00%)
+TIME:		Data File Write    : 0.0000 s (  0.00%)
+TIME:		Other              : 0.0000 s (  0.00%)
+TIME:	Run Total 0.0186 s
+---------- RUN END ---------------------------------------------------
+TIME: Total execution time: 0.0288 seconds.
+--------------------------------------------------------------------------------
+To cite CPPTRAJ use:
+Daniel R. Roe and Thomas E. Cheatham, III, "PTRAJ and CPPTRAJ: Software for
+  Processing and Analysis of Molecular Dynamics Trajectory Data". J. Chem.
+  Theory Comput., 2013, 9 (7), pp 3084-3095.
+
